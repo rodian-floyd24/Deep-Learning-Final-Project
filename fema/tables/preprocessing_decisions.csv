@@ -1,0 +1,14 @@
+decision,implementation,reason
+split before fit,2000–2018 train / 2019–2020 validation / 2021–2023 test,chronological prospective stress test
+coverage log1p,"log1p(2025-dollar coverage), then standardize",predeclared nonnegative monetary scale compression; missing/negative flagged
+numeric missingness,"training median, explicit indicators for each numeric predictor",retain incomplete claims without imputing target
+categories,"training vocabulary and rare pooling; conceptual missing, documentation-unknown, unseen and rare states; all training-all-zero columns removed from NN",unsupported categories cannot activate an untrained coefficient; distinctions retained in separate diagnostics
+occupancy coding regimes,common residential/nonresidential occupancy_group from documented raw-code meanings; raw occupancyType preserved,project-defined coarse semantic grouping supplies training support for RR2 codes without an arithmetic or purported official one-to-one crosswalk
+floors,categorical one-hot,code 4 split-level and 5 mobile home are not ordered floor counts
+pre/post FIRM,exclude preFirmIndicator; retain postFIRMConstructionIndicator,official preFirm prose ambiguous; no assumed complementarity
+age,"elapsed days /365.2425; negative or >200 years set predictor missing, flags retained",uncertainty threshold is project assumption; no invented clipped ages
+foundation 0,"unknown documentation state, not absent foundation",only 1–6 defined officially
+classical representation,"drop one frequent substantive reference per category, zero-variance columns; add intercept later",remove redundant/unidentified columns; unsupported blocks are explicitly all zero and do not imply the substantive reference category
+outcome,unscaled positive payment in 2025 USD; separate nominal and log EDA columns,preserve mean-dollar estimand; no SMOTE/trimming
+image resizing / augmentation,not applicable,structured records; no artificial claims
+model fitting,none,dropout early stopping minibatches optimizers reserved for later sections

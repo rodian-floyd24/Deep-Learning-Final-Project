@@ -1,0 +1,40 @@
+{
+  "series": "CUUR0000SA0",
+  "series_definition": "CPI-U, U.S. city average, all items, not seasonally adjusted (1982\u201384=100)",
+  "period": "M13",
+  "retrieved_utc": "2026-11-19T16:28:03.118851+00:00",
+  "requests": [
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+      "params": {
+        "startyear": 2000,
+        "endyear": 2009,
+        "annualaverage": "true"
+      },
+      "file": "data/raw/bls_CUUR0000SA0_2000_2009.json",
+      "sha256": "d9982af84946107fb5d0ddc423ba11cae46b8a8527d34dd8e7c29f8e6ca049bd"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+      "params": {
+        "startyear": 2010,
+        "endyear": 2019,
+        "annualaverage": "true"
+      },
+      "file": "data/raw/bls_CUUR0000SA0_2010_2019.json",
+      "sha256": "29102a903ac282cb51bef8bd7849d6fe08d761e7a2c7c08c6a268452b94a858e"
+    },
+    {
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0",
+      "params": {
+        "startyear": 2020,
+        "endyear": 2025,
+        "annualaverage": "true"
+      },
+      "file": "data/raw/bls_CUUR0000SA0_2020_2025.json",
+      "sha256": "6953dac61c4af1d3559abbabf33b3fe8a3c105c5d417f35a62ad880bc7d8a8e2"
+    }
+  ],
+  "fallback": "download.bls.gov bulk file returned 403; BLS public API succeeded",
+  "2025_caveat": "Official published M13=321.943. October 2025 M10 unavailable due to lapse in appropriations; annual value is official, not a locally derived 12-month mean."
+}

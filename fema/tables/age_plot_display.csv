@@ -1,0 +1,10 @@
+age_band,lower_age,upper_age,n,is_displayed,display_type
+0–<10,0.0,10.0,8255,True,median and empirical IQR
+10–<20,10.0,20.0,14448,True,median and empirical IQR
+20–<30,20.0,30.0,20784,True,median and empirical IQR
+30–<40,30.0,40.0,23535,True,median and empirical IQR
+40–<60,40.0,60.0,24983,True,median and empirical IQR
+60–<80,60.0,80.0,4952,True,median and empirical IQR
+80–<120,80.0,120.0,1465,True,median and empirical IQR
+120–200,120.0,200.0,8,True,count only; sparse group
+Missing,,,402,True,median and empirical IQR

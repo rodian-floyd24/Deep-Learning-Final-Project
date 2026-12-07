@@ -1,0 +1,11 @@
+check,count,denominator,percent,population
+construction_date_invalid,278,98832,0.28128541363121257,retained training positive-payment records
+construction_after_loss,124,98832,0.12546543629593654,retained training positive-payment records
+construction_january1,52364,98832,52.98283956613242,retained training positive-payment records
+age_uncertain_gt200,0,98832,0.0,retained training positive-payment records
+county_invalid,68,98832,0.06880362635583617,retained training positive-payment records
+coverage_invalid,0,98832,0.0,retained training positive-payment records
+coverage_zero,2,98832,0.0020236360692892992,retained training positive-payment records
+payment_exceeds_coverage,32,98832,0.03237817710862879,retained training positive-payment records
+firm_indicator_agreement_review,48315,98832,48.88598834385624,retained training positive-payment records
+construction_1492_10_12_uncertain,278,98832,0.28128541363121257,retained training positive-payment records

@@ -1,0 +1,25 @@
+reason_code,official_meaning,missing_payment_records,denominator_missing_payments,share_missing_payments,source_reference,documented_code
+06,Not actual flood,18360,58059,0.31623004185397613,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+97,Other,8352,58059,0.14385366609827935,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+20,No demonstrable damage,6940,58059,0.11953357791212388,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+01,Claim denied that was less than deductible,6463,58059,0.11131779741297645,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+99,Erroneous assignment,4931,58059,0.08493084620816756,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+__MISSING__,No nonpayment reason reported,4607,58059,0.07935031605780327,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,False
+16,"Not insured, wind damage",3278,58059,0.05645980812621643,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+98,Error-delete claim (no assignment),2521,58059,0.04342134725021099,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+08,Failure to pursue claim,1212,58059,0.020875316488399732,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+05,Sea wall,505,58059,0.008698048536833222,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+14,Boat piers,361,58059,0.006217812914449095,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+02,Seepage,185,58059,0.0031864138204240515,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+11,Fence damage,81,58059,0.0013951325375910712,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+17,Type of erosion not included in definition of flood or flooding,70,58059,0.001205670094214506,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+03,Backup drains,53,58059,0.0009128644999052688,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+04,Shrubs not covered,45,58059,0.0007750736319950396,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+15,"Not insured, damage before inception of policy",23,58059,0.00039614874524190907,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+12,Hydrostatic pressure,21,58059,0.00036170102826435177,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+18,Landslide,21,58059,0.00036170102826435177,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+07,Loss in progress,10,58059,0.00017223858488778657,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+13,Drainage clogged,9,58059,0.0001550147263990079,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+09,Debris removal only,4,58059,6.889543395511462e-05,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+10,Fire,4,58059,6.889543395511462e-05,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True
+19,Type of mudflow not included in definition of flood or flooding,3,58059,5.167157546633597e-05,FEMA NFIP v3 dictionary; nonPaymentReasonBuilding,True

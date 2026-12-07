@@ -1,0 +1,34 @@
+# Local environments and caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.venv/
+.deps/
+.env
+.env.*
+*.key
+*.pem
+
+# Downloaded inputs and generated per-record archives
+**/data/raw/
+**/data/download_cache/
+**/data/tiles.npz
+**/data/test_labels.npz
+**/data/fresh_tiles.npz
+**/data/fresh_labels.npz
+**/fresh_data/tiles.npz
+**/fresh_data/labels.npz
+**/fresh_forecasts.npz
+**/forecasts.npz
+**/paired_test.parquet
+**/validation_paired.parquet
+*.zip
+
+# Private build and audit scratch space
+.build/
+.scratch/
+scratch/

@@ -1,0 +1,52 @@
+{
+  "state": "FL",
+  "loss_year_start": 2000,
+  "loss_year_end": 2023,
+  "training_end": 2018,
+  "validation_end": 2020,
+  "price_year": 2025,
+  "seed": 42,
+  "rare_min_count": 50,
+  "maximum_supported_age": 200,
+  "numeric_features": [
+    "building_age",
+    "coverage_2025"
+  ],
+  "categorical_features": [
+    "occupancy_group",
+    "ratedFloodZone",
+    "countyCode",
+    "numberOfFloorsInTheInsuredBuilding",
+    "elevatedBuildingIndicator",
+    "basementEnclosureCrawlspaceType",
+    "postFIRMConstructionIndicator",
+    "foundationType"
+  ],
+  "feature_removal_rule": "Remove wholly unavailable/uninterpretable candidate features using training quality; remove all training-all-zero matrix columns globally; no outcome-based feature selection",
+  "date_rule": "Ordered loss date: train 2000-2018; validation 2019-2020; test 2021-2023",
+  "event_embargo_rule": "For a verified nonmissing event designation spanning partitions, quarantine records after its earliest partition; never move records into training",
+  "occupancy_grouping": {
+    "source": "FEMA v3 occupancyType definitions; project-defined coarse grouping, not an official one-to-one crosswalk",
+    "residential": [
+      1,
+      2,
+      3,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "nonresidential": [
+      4,
+      6,
+      17,
+      18,
+      19
+    ],
+    "missing": "__MISSING__",
+    "undocumented": "__UNKNOWN_DOCUMENTATION__"
+  },
+  "unsupported_category_policy": "Fit conceptual vocabularies and pooling on training only; remove every training-all-zero column from neural inputs. Unsupported categorical states have an all-zero predictive block, with separate missing/unknown/unseen diagnostics. Classical inputs are a reference-coded subset of retained neural columns."
+}

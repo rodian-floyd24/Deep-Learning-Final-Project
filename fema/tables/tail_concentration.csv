@@ -1,0 +1,4 @@
+requested_top_fraction,claim_count,actual_claim_fraction,dollar_sum_2025,share_total_paid_dollars,denominator_claims,denominator_paid_dollars_2025,selection
+0.01,989,0.010006880362635584,763310014.2442462,0.14763244892042462,98832,5170340394.852341,largest ceil(n*fraction) payments; IDs immaterial for tied dollar amounts
+0.05,4942,0.05000404727213858,1870514901.6721053,0.3617779021927482,98832,5170340394.852341,largest ceil(n*fraction) payments; IDs immaterial for tied dollar amounts
+0.1,9884,0.10000809454427716,2632050765.1086154,0.509067211073592,98832,5170340394.852341,largest ceil(n*fraction) payments; IDs immaterial for tied dollar amounts

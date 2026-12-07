@@ -1,0 +1,13 @@
+first_exclusion_reason,excluded,retained_after_rule,denominator_downloaded,percent_of_downloaded
+missing_record_id,0,234473,234473,0.0
+confirmed_duplicate_record_copy,0,234473,234473,0.0
+conflicting_duplicate_identifier_quarantine,0,234473,234473,0.0
+unusable_loss_date,0,234473,234473,0.0
+wrong_state,0,234473,234473,0.0
+loss_date_outside_scope,0,234473,234473,0.0
+loss_date_year_disagreement_quarantine,0,234473,234473,0.0
+missing_or_unparseable_building_payment,64489,169984,234473,27.503806408413762
+nonfinite_building_payment,0,169984,234473,0.0
+negative_building_payment,8,169976,234473,0.00341190670141125
+zero_building_payment,16925,153051,234473,7.2183151151731755
+boundary_event_embargo,0,153051,234473,0.0

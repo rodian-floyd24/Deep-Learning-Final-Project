@@ -1,0 +1,13 @@
+field,missing_count,unknown_documentation_count,denominator_training_claims,missing_fraction,unknown_documentation_fraction,unavailable_count,unavailable_fraction,known_valid_count
+building_age,402,0,98832,0.004067508499271491,0.0,402,0.004067508499271491,98430
+coverage_2025,0,0,98832,0.0,0.0,0,0.0,98832
+occupancy_group,0,0,98832,0.0,0.0,0,0.0,98832
+occupancyType,0,0,98832,0.0,0.0,0,0.0,98832
+ratedFloodZone,250,0,98832,0.002529545086611624,0.0,250,0.002529545086611624,98582
+countyCode,68,0,98832,0.0006880362635583617,0.0,68,0.0006880362635583617,98764
+numberOfFloorsInTheInsuredBuilding,256,0,98832,0.0025902541686903028,0.0,256,0.0025902541686903028,98576
+elevatedBuildingIndicator,0,0,98832,0.0,0.0,0,0.0,98832
+basementEnclosureCrawlspaceType,76225,0,98832,0.7712582969078841,0.0,76225,0.7712582969078841,22607
+postFIRMConstructionIndicator,0,0,98832,0.0,0.0,0,0.0,98832
+preFirmIndicator,0,0,98832,0.0,0.0,0,0.0,98832
+foundationType,0,98832,98832,0.0,1.0,98832,1.0,0

@@ -1,0 +1,29 @@
+{
+  "source_checksums": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acquire.py": "9f9d1fbd4adbea3d0c176be434a20005f57b29a549e23c47fee4b0672bb8097d",
+    "src/cohort.py": "71621b4513aad3bffc5198998417100caa8b8f175a44b1a3ce58ea3bdc4529b8",
+    "src/eda.py": "fdf6531cf6820eab4438a473f7415bb8848624f35b8dab412dbb559688c0b850",
+    "src/pipeline.py": "a5523203a9c5be0f6abaff3826b39f428102aa3b31e3e1cc77e7337077d48c89",
+    "src/preprocess.py": "2ca0b2c4f3153850609c5d1e3149494d345d07c8162a7c77f4edaee5940a9709",
+    "src/report.py": "ccb0e886675ccdfd57687e3a6a42380ae8f474f774b990453e407c597eb496cc",
+    "src/verify.py": "731258dae178c1b440fd61eed07d63257f8d21869b24b19629fc453c2548b8aa",
+    "tests/test_audit_regressions.py": "d138b891801314fef8359af8418196dd1867c8b768048c134e5a8438febcdfc4",
+    "tests/test_category_semantics.py": "0c5d0dad939696ad4c0fe3524641e38ed6a764fdaeef99795756ce5154de8627",
+    "tests/test_eda_audit.py": "fb3a7e20740bb89387a0f731136dfefd16f33b520b2e32d218677575aea3a602",
+    "tests/test_integrity_eda.py": "55028f5089e5904952e43a310e105e70f2713bcb9a8260311325bc3600222c8a",
+    "tests/test_online_snapshot_guard.py": "45437207021860027aebfea8714961e68834c54af9b6fad87e81105724624a71",
+    "tests/test_pipeline.py": "7672dd5a2499491af8b7a032740cb90d99d61efa0b03f7721a61155d01cd7a21",
+    "tests/test_semantic_verify.py": "452e63f2cfc0a69c78b524b9f103b6d459320735b3ecbc29651351f47e08b225",
+    "config.json": "89fcd4f736a9efdc48355f5e10f044adda007d080a7f56e62af8fc79dc15f6da",
+    "scripts/run_tests.py": "0b997c4b0727fd7bd80fc8edacdbf6d090e205f56adb9ec5458d2b13096c75cd"
+  },
+  "status": "PASS",
+  "started_utc": "2026-11-19T18:00:53.883967+00:00",
+  "elapsed_seconds": 23.7738971458748,
+  "tests_run": 62,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "failure_details": []
+}

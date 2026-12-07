@@ -1,0 +1,4 @@
+split,downloaded_records,missing_or_unparseable,nonfinite_nonmissing,observed_zero,finite_negative,finite_positive,retained_records,denominator,missing_or_unparseable_percent,nonfinite_nonmissing_percent,observed_zero_percent,finite_negative_percent,finite_positive_percent,retained_records_percent
+test,61566,5145,0,10007,0,46414,46414,downloaded records assigned to this loss-date partition,8.356885293831011,0.0,16.25410128967287,0.0,75.38901341649611,75.38901341649611
+train,161722,58059,0,4824,7,98832,98832,downloaded records assigned to this loss-date partition,35.900495912739146,0.0,2.9828965756050505,0.004328415428945969,61.11227909622686,61.11227909622686
+validation,11185,1285,0,2094,1,7805,7805,downloaded records assigned to this loss-date partition,11.488600804649083,0.0,18.721502011622707,0.008940545373267769,69.78095663835494,69.78095663835494

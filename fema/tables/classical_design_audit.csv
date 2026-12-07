@@ -1,0 +1,2 @@
+training_records,classical_columns,columns_with_intercept,rank_with_intercept,rank_tolerance_eigenvalue,condition_number_with_intercept,method
+98832,108,109,109,4.593841038840027e-06,232.00251472731256,float64 training design Gram eigenvalues; no prediction model fitted

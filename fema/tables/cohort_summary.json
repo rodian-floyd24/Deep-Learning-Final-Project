@@ -1,0 +1,19 @@
+{
+  "downloaded": 234473,
+  "retained": 153051,
+  "excluded": 81422,
+  "splits": {
+    "train": 98832,
+    "test": 46414,
+    "validation": 7805
+  },
+  "event_field": [
+    "eventDesignationNumber",
+    "ficoNumber"
+  ],
+  "boundary_event_groups": 0,
+  "boundary_event_embargo_records": 0,
+  "cpi_2025": 321.943,
+  "exact_duplicates": 0,
+  "conflicting_id_records": 0
+}

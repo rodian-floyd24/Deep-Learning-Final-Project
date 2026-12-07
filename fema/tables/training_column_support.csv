@@ -1,0 +1,138 @@
+full_column_index,feature,source_field,source_category,training_ever_active,included_neural_output,decision
+0,building_age_standardized,building_age,,True,True,retained: activated in training
+1,coverage_2025_log1p_standardized,coverage_2025,,True,True,retained: activated in training
+2,building_age_missing,building_age,,True,True,retained: activated in training
+3,coverage_2025_missing,coverage_2025,,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+4,occupancy_group___MISSING__,occupancy_group,__MISSING__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+5,occupancy_group___RARE__,occupancy_group,__RARE__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+6,occupancy_group___UNKNOWN_DOCUMENTATION__,occupancy_group,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+7,occupancy_group___UNKNOWN_UNSEEN__,occupancy_group,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+8,occupancy_group_nonresidential,occupancy_group,nonresidential,True,True,retained: activated in training
+9,occupancy_group_residential,occupancy_group,residential,True,True,retained: activated in training
+10,ratedFloodZone_A,ratedFloodZone,A,True,True,retained: activated in training
+11,ratedFloodZone_A01,ratedFloodZone,A01,True,True,retained: activated in training
+12,ratedFloodZone_A02,ratedFloodZone,A02,True,True,retained: activated in training
+13,ratedFloodZone_A03,ratedFloodZone,A03,True,True,retained: activated in training
+14,ratedFloodZone_A04,ratedFloodZone,A04,True,True,retained: activated in training
+15,ratedFloodZone_A05,ratedFloodZone,A05,True,True,retained: activated in training
+16,ratedFloodZone_A06,ratedFloodZone,A06,True,True,retained: activated in training
+17,ratedFloodZone_A07,ratedFloodZone,A07,True,True,retained: activated in training
+18,ratedFloodZone_A08,ratedFloodZone,A08,True,True,retained: activated in training
+19,ratedFloodZone_A09,ratedFloodZone,A09,True,True,retained: activated in training
+20,ratedFloodZone_A10,ratedFloodZone,A10,True,True,retained: activated in training
+21,ratedFloodZone_A11,ratedFloodZone,A11,True,True,retained: activated in training
+22,ratedFloodZone_A12,ratedFloodZone,A12,True,True,retained: activated in training
+23,ratedFloodZone_A13,ratedFloodZone,A13,True,True,retained: activated in training
+24,ratedFloodZone_A14,ratedFloodZone,A14,True,True,retained: activated in training
+25,ratedFloodZone_A15,ratedFloodZone,A15,True,True,retained: activated in training
+26,ratedFloodZone_A17,ratedFloodZone,A17,True,True,retained: activated in training
+27,ratedFloodZone_AE,ratedFloodZone,AE,True,True,retained: activated in training
+28,ratedFloodZone_AH,ratedFloodZone,AH,True,True,retained: activated in training
+29,ratedFloodZone_AHB,ratedFloodZone,AHB,True,True,retained: activated in training
+30,ratedFloodZone_AO,ratedFloodZone,AO,True,True,retained: activated in training
+31,ratedFloodZone_AOB,ratedFloodZone,AOB,True,True,retained: activated in training
+32,ratedFloodZone_B,ratedFloodZone,B,True,True,retained: activated in training
+33,ratedFloodZone_C,ratedFloodZone,C,True,True,retained: activated in training
+34,ratedFloodZone_V08,ratedFloodZone,V08,True,True,retained: activated in training
+35,ratedFloodZone_V09,ratedFloodZone,V09,True,True,retained: activated in training
+36,ratedFloodZone_V10,ratedFloodZone,V10,True,True,retained: activated in training
+37,ratedFloodZone_V11,ratedFloodZone,V11,True,True,retained: activated in training
+38,ratedFloodZone_V12,ratedFloodZone,V12,True,True,retained: activated in training
+39,ratedFloodZone_V13,ratedFloodZone,V13,True,True,retained: activated in training
+40,ratedFloodZone_V14,ratedFloodZone,V14,True,True,retained: activated in training
+41,ratedFloodZone_V16,ratedFloodZone,V16,True,True,retained: activated in training
+42,ratedFloodZone_V17,ratedFloodZone,V17,True,True,retained: activated in training
+43,ratedFloodZone_V19,ratedFloodZone,V19,True,True,retained: activated in training
+44,ratedFloodZone_V20,ratedFloodZone,V20,True,True,retained: activated in training
+45,ratedFloodZone_VE,ratedFloodZone,VE,True,True,retained: activated in training
+46,ratedFloodZone_X,ratedFloodZone,X,True,True,retained: activated in training
+47,ratedFloodZone___MISSING__,ratedFloodZone,__MISSING__,True,True,retained: activated in training
+48,ratedFloodZone___RARE__,ratedFloodZone,__RARE__,True,True,retained: activated in training
+49,ratedFloodZone___UNKNOWN_DOCUMENTATION__,ratedFloodZone,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+50,ratedFloodZone___UNKNOWN_UNSEEN__,ratedFloodZone,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+51,countyCode_12001,countyCode,12001,True,True,retained: activated in training
+52,countyCode_12003,countyCode,12003,True,True,retained: activated in training
+53,countyCode_12005,countyCode,12005,True,True,retained: activated in training
+54,countyCode_12007,countyCode,12007,True,True,retained: activated in training
+55,countyCode_12009,countyCode,12009,True,True,retained: activated in training
+56,countyCode_12011,countyCode,12011,True,True,retained: activated in training
+57,countyCode_12015,countyCode,12015,True,True,retained: activated in training
+58,countyCode_12017,countyCode,12017,True,True,retained: activated in training
+59,countyCode_12019,countyCode,12019,True,True,retained: activated in training
+60,countyCode_12021,countyCode,12021,True,True,retained: activated in training
+61,countyCode_12023,countyCode,12023,True,True,retained: activated in training
+62,countyCode_12027,countyCode,12027,True,True,retained: activated in training
+63,countyCode_12029,countyCode,12029,True,True,retained: activated in training
+64,countyCode_12031,countyCode,12031,True,True,retained: activated in training
+65,countyCode_12033,countyCode,12033,True,True,retained: activated in training
+66,countyCode_12035,countyCode,12035,True,True,retained: activated in training
+67,countyCode_12037,countyCode,12037,True,True,retained: activated in training
+68,countyCode_12041,countyCode,12041,True,True,retained: activated in training
+69,countyCode_12045,countyCode,12045,True,True,retained: activated in training
+70,countyCode_12053,countyCode,12053,True,True,retained: activated in training
+71,countyCode_12055,countyCode,12055,True,True,retained: activated in training
+72,countyCode_12057,countyCode,12057,True,True,retained: activated in training
+73,countyCode_12061,countyCode,12061,True,True,retained: activated in training
+74,countyCode_12067,countyCode,12067,True,True,retained: activated in training
+75,countyCode_12069,countyCode,12069,True,True,retained: activated in training
+76,countyCode_12071,countyCode,12071,True,True,retained: activated in training
+77,countyCode_12073,countyCode,12073,True,True,retained: activated in training
+78,countyCode_12075,countyCode,12075,True,True,retained: activated in training
+79,countyCode_12081,countyCode,12081,True,True,retained: activated in training
+80,countyCode_12083,countyCode,12083,True,True,retained: activated in training
+81,countyCode_12085,countyCode,12085,True,True,retained: activated in training
+82,countyCode_12086,countyCode,12086,True,True,retained: activated in training
+83,countyCode_12087,countyCode,12087,True,True,retained: activated in training
+84,countyCode_12089,countyCode,12089,True,True,retained: activated in training
+85,countyCode_12091,countyCode,12091,True,True,retained: activated in training
+86,countyCode_12093,countyCode,12093,True,True,retained: activated in training
+87,countyCode_12095,countyCode,12095,True,True,retained: activated in training
+88,countyCode_12097,countyCode,12097,True,True,retained: activated in training
+89,countyCode_12099,countyCode,12099,True,True,retained: activated in training
+90,countyCode_12101,countyCode,12101,True,True,retained: activated in training
+91,countyCode_12103,countyCode,12103,True,True,retained: activated in training
+92,countyCode_12105,countyCode,12105,True,True,retained: activated in training
+93,countyCode_12107,countyCode,12107,True,True,retained: activated in training
+94,countyCode_12109,countyCode,12109,True,True,retained: activated in training
+95,countyCode_12111,countyCode,12111,True,True,retained: activated in training
+96,countyCode_12113,countyCode,12113,True,True,retained: activated in training
+97,countyCode_12115,countyCode,12115,True,True,retained: activated in training
+98,countyCode_12117,countyCode,12117,True,True,retained: activated in training
+99,countyCode_12121,countyCode,12121,True,True,retained: activated in training
+100,countyCode_12123,countyCode,12123,True,True,retained: activated in training
+101,countyCode_12127,countyCode,12127,True,True,retained: activated in training
+102,countyCode_12129,countyCode,12129,True,True,retained: activated in training
+103,countyCode_12131,countyCode,12131,True,True,retained: activated in training
+104,countyCode___MISSING__,countyCode,__MISSING__,True,True,retained: activated in training
+105,countyCode___RARE__,countyCode,__RARE__,True,True,retained: activated in training
+106,countyCode___UNKNOWN_DOCUMENTATION__,countyCode,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+107,countyCode___UNKNOWN_UNSEEN__,countyCode,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+108,numberOfFloorsInTheInsuredBuilding_1,numberOfFloorsInTheInsuredBuilding,1,True,True,retained: activated in training
+109,numberOfFloorsInTheInsuredBuilding_2,numberOfFloorsInTheInsuredBuilding,2,True,True,retained: activated in training
+110,numberOfFloorsInTheInsuredBuilding_3,numberOfFloorsInTheInsuredBuilding,3,True,True,retained: activated in training
+111,numberOfFloorsInTheInsuredBuilding_4,numberOfFloorsInTheInsuredBuilding,4,True,True,retained: activated in training
+112,numberOfFloorsInTheInsuredBuilding_5,numberOfFloorsInTheInsuredBuilding,5,True,True,retained: activated in training
+113,numberOfFloorsInTheInsuredBuilding___MISSING__,numberOfFloorsInTheInsuredBuilding,__MISSING__,True,True,retained: activated in training
+114,numberOfFloorsInTheInsuredBuilding___RARE__,numberOfFloorsInTheInsuredBuilding,__RARE__,True,True,retained: activated in training
+115,numberOfFloorsInTheInsuredBuilding___UNKNOWN_DOCUMENTATION__,numberOfFloorsInTheInsuredBuilding,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+116,numberOfFloorsInTheInsuredBuilding___UNKNOWN_UNSEEN__,numberOfFloorsInTheInsuredBuilding,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+117,elevatedBuildingIndicator_False,elevatedBuildingIndicator,False,True,True,retained: activated in training
+118,elevatedBuildingIndicator_True,elevatedBuildingIndicator,True,True,True,retained: activated in training
+119,elevatedBuildingIndicator___MISSING__,elevatedBuildingIndicator,__MISSING__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+120,elevatedBuildingIndicator___RARE__,elevatedBuildingIndicator,__RARE__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+121,elevatedBuildingIndicator___UNKNOWN_DOCUMENTATION__,elevatedBuildingIndicator,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+122,elevatedBuildingIndicator___UNKNOWN_UNSEEN__,elevatedBuildingIndicator,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+123,basementEnclosureCrawlspaceType_0,basementEnclosureCrawlspaceType,0,True,True,retained: activated in training
+124,basementEnclosureCrawlspaceType_1,basementEnclosureCrawlspaceType,1,True,True,retained: activated in training
+125,basementEnclosureCrawlspaceType_2,basementEnclosureCrawlspaceType,2,True,True,retained: activated in training
+126,basementEnclosureCrawlspaceType_4,basementEnclosureCrawlspaceType,4,True,True,retained: activated in training
+127,basementEnclosureCrawlspaceType___MISSING__,basementEnclosureCrawlspaceType,__MISSING__,True,True,retained: activated in training
+128,basementEnclosureCrawlspaceType___RARE__,basementEnclosureCrawlspaceType,__RARE__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+129,basementEnclosureCrawlspaceType___UNKNOWN_DOCUMENTATION__,basementEnclosureCrawlspaceType,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+130,basementEnclosureCrawlspaceType___UNKNOWN_UNSEEN__,basementEnclosureCrawlspaceType,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+131,postFIRMConstructionIndicator_False,postFIRMConstructionIndicator,False,True,True,retained: activated in training
+132,postFIRMConstructionIndicator_True,postFIRMConstructionIndicator,True,True,True,retained: activated in training
+133,postFIRMConstructionIndicator___MISSING__,postFIRMConstructionIndicator,__MISSING__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+134,postFIRMConstructionIndicator___RARE__,postFIRMConstructionIndicator,__RARE__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+135,postFIRMConstructionIndicator___UNKNOWN_DOCUMENTATION__,postFIRMConstructionIndicator,__UNKNOWN_DOCUMENTATION__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
+136,postFIRMConstructionIndicator___UNKNOWN_UNSEEN__,postFIRMConstructionIndicator,__UNKNOWN_UNSEEN__,False,False,removed: zero for every training record; cannot activate an untrained coefficient
