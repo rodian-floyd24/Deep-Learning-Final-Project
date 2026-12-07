@@ -1,0 +1,13 @@
+{
+  "question": "Does a paired-radar U-Net reduce flood mapping errors when it learns dry land, permanent water, and new flooding as separate classes?",
+  "comparators": ["frozen paired binary CNN", "frozen paired spatial boosting"],
+  "training_cohort": "Original Kuro Siwo training activations only. Train one three-class CNN with the original paired CNN trunk, split, radar preprocessing, training schedule, augmentation and random seed.",
+  "targets": {"-1": "ignored", "0": "dry land", "1": "permanent water", "2": "newly flooded land"},
+  "loss": "65% unweighted masked three-class cross-entropy and 35% soft Dice loss for new flood. Preserve the original flood Dice term.",
+  "checkpoint_selection": "Highest mean flood IoU across reference-positive validation floods over epochs and the original cutoff grid. Retain the earliest epoch in a tie.",
+  "recall_cutoff": "Choose the highest observed float32 flood score attaining at least 80% equal-event mean validation recall, using only original reference-positive validation events. Classify scores at or above the cutoff as new flooding.",
+  "fresh_cohort": "Exclude every original train, validation, test, and prior recall event. Exclude overlapping scene footprints and loss dates when linking across sources. Freeze cohort membership and support before opening outcome labels for evaluation. Use the same input and reference support for all three arms.",
+  "reporting": "Use binary flood overlap (IoU) and realized recall by event with equal-event means. Count missed new-flood cells and separately report land and permanent-water false-alarm counts and class-conditional rates. Report each event below the 80% recall target.",
+  "interpretation": "A useful improvement raises event-average IoU over the binary CNN while preserving its realized average recall and reducing at least one false-alarm rate. Assess spatial boosting with the same rule. Describe metric trade-offs and adoption evidence when these conditions differ.",
+  "replay": "If compatible fresh floods are insufficient, an explicitly exploratory rerun on the previous 15-event holdout may document performance. Earlier reported floods cannot provide new independent confirmation of this follow-up."
+}

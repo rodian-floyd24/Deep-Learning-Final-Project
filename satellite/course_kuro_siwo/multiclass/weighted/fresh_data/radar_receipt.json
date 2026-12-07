@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-03T12:48:58.355293+00:00",
+  "publisher": "https://huggingface.co/datasets/links-ads/geoid-flood",
+  "revision": "5952ee373f64fdb2a8f45705d78e78d44a62afcd",
+  "files": {
+    "tiles.npz": "cac175b30589cb2dcc66f3e5e51ff8fda60c43528ccfc973418a54cb9c02d183",
+    "roster.json": "d5e923f8ad4d54e471580e5a8afdbaff20146a1c5445ad148c89391f5a2979f4",
+    "input_grids.json": "9765b811f0413937292e786ce13608b2297b2e2631721a565edc386a7a30cc86",
+    "native_support.npz": "4fbd0532398ad71f8b419c16efc4420daa828d130b099645bec85bf602ab80ab",
+    "tile_catalog.parquet": "8599287a1a8cffc73014938a72698acd360414e47fbc54cdaa953b4ce3ab0e6d",
+    "qa.json": "89f96c4c681fb59bbdedad4f0531dc1b033124ffb79e80d8c72814a42ca1e3f7"
+  },
+  "event_counts": {
+    "EMSR856": 24,
+    "EMSR853": 24,
+    "EMSR851": 24,
+    "EMSR850": 24,
+    "EMSR848": 24,
+    "EMSR845": 24,
+    "EMSR844": 24,
+    "EMSR843": 24
+  },
+  "regions": {
+    "EMSR856": "Albania, Montenegro",
+    "EMSR853": "Bolivia",
+    "EMSR851": "Sri Lanka",
+    "EMSR850": "Albania",
+    "EMSR848": "Viet Nam",
+    "EMSR845": "Mexico",
+    "EMSR844": "Viet Nam",
+    "EMSR843": "Italy"
+  },
+  "dates": {
+    "earliest": "2025-09-22T05:00:00",
+    "latest": "2026-01-06T19:00:00",
+    "latest_kuro": "2022-09-10"
+  },
+  "prior_activation_overlap": [],
+  "geographic_overlap": [],
+  "labels_decoded": false
+}

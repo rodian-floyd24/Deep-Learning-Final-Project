@@ -1,0 +1,720 @@
+{
+  "created_utc": "2026-12-01T20:25:06.592361+00:00",
+  "publisher": "https://huggingface.co/datasets/links-ads/geoid-flood",
+  "revision": "5952ee373f64fdb2a8f45705d78e78d44a62afcd",
+  "publisher_hashes": {
+    "tile_catalog.parquet": "9b531b90ca534d30ed07d5d6c0d1b85133e7f8228c7c67c87c0635a955bca165",
+    "shard_index.json.gz": "4863f2fa62179035908df2362d90437acbccb1fc97856ea5f1febe735fb29bb3"
+  },
+  "selection": "Up to two source tiles per activation chosen by ascending SHA-256 of the source tile ID with a fixed project salt, preferring distinct areas of interest. Chronology and complete members establish eligibility. Every source contributes the non-overlapping 4 \u00d7 4 grid of 224 \u00d7 224 crops centered on its published 1024 \u00d7 1024 grid. No annotation values or model outputs determine sample membership.",
+  "native_crop_starts": [
+    64,
+    288,
+    512,
+    736
+  ],
+  "all_external_activations": [
+    "EMSR857",
+    "EMSR858",
+    "EMSR861",
+    "EMSR864",
+    "EMSR865",
+    "EMSR866",
+    "EMSR868",
+    "EMSR870",
+    "EMSR871"
+  ],
+  "eligible_source_counts": {
+    "EMSR857": 167,
+    "EMSR858": 7,
+    "EMSR861": 427,
+    "EMSR864": 123,
+    "EMSR865": 43,
+    "EMSR866": 139,
+    "EMSR868": 16,
+    "EMSR870": 21,
+    "EMSR871": 34
+  },
+  "excluded_source_counts": {
+    "incomplete_components": 324
+  },
+  "prior_kuro_activations": [
+    "EMSR1111002",
+    "EMSR1111003",
+    "EMSR1111004",
+    "EMSR1111005",
+    "EMSR1111006",
+    "EMSR1111007",
+    "EMSR1111008",
+    "EMSR1111009",
+    "EMSR1111010",
+    "EMSR1111011",
+    "EMSR1111013",
+    "EMSR118",
+    "EMSR130",
+    "EMSR147",
+    "EMSR174",
+    "EMSR205",
+    "EMSR267",
+    "EMSR273",
+    "EMSR275",
+    "EMSR277",
+    "EMSR279",
+    "EMSR321",
+    "EMSR324",
+    "EMSR411",
+    "EMSR417",
+    "EMSR421",
+    "EMSR427",
+    "EMSR437",
+    "EMSR445",
+    "EMSR470",
+    "EMSR492",
+    "EMSR496",
+    "EMSR497",
+    "EMSR498",
+    "EMSR502",
+    "EMSR518",
+    "EMSR520",
+    "EMSR554",
+    "EMSR555",
+    "EMSR559",
+    "EMSR561",
+    "EMSR562",
+    "EMSR567"
+  ],
+  "latest_previously_evaluated_kuro_event_date": "2022-09-10",
+  "overlap_with_previously_evaluated_activations": [],
+  "source_tiles": [
+    {
+      "event": "EMSR857",
+      "tile": "EMSR857-7-19",
+      "aoi": "7",
+      "event_time": "2026-01-10T23:00:00",
+      "countries": "Mozambique, South Africa",
+      "utm_crs": "EPSG:32736",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251030T162240_20251030T162309_004793_009780_9B52_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260122T162236_20260122T162305_006018_00C115_3033_COG",
+      "pre_time": "2025-10-30T16:22:40",
+      "post_time": "2026-01-22T16:22:36",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR857-7/label/EMSR857-7-19_label.tif",
+          "offset": 2544128,
+          "length": 5209,
+          "sha256": "4f5d9d72e680b3fa85ba119bec83870285501d104b5fb3b03d704047e65ba1cf"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR857-7/s1grd/EMSR857-7-19_s1grd_post_20260122T162236.tif",
+          "offset": 1214624256,
+          "length": 3678576,
+          "sha256": "85d98b7b1b3423e9f612f96b4ceabc93adb3ea37bc4b01aebf2a8cddd6bebc7d"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR857-7/s1grd/EMSR857-7-19_s1grd_pre_20251030T162240.tif",
+          "offset": 1218303488,
+          "length": 3666322,
+          "sha256": "e6f3b6e286586f03da33c28b7b5951621584270e0a786df82f380c094d255cc5"
+        }
+      }
+    },
+    {
+      "event": "EMSR857",
+      "tile": "EMSR857-6-42",
+      "aoi": "6",
+      "event_time": "2026-01-10T23:00:00",
+      "countries": "Mozambique, South Africa",
+      "utm_crs": "EPSG:32736",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251124T031733_20251124T031802_005150_00A370_417F_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260123T031751_20260123T031816_006025_00C148_6057_COG",
+      "pre_time": "2025-11-24T03:17:33",
+      "post_time": "2026-01-23T03:17:51",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR857-6/label/EMSR857-6-42_label.tif",
+          "offset": 2155008,
+          "length": 20410,
+          "sha256": "2b60776d5d02636ae7a5cdc88ffd739951522c41d5bb08beb84e027c0522a0e0"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR857-6/s1grd/EMSR857-6-42_s1grd_post_20260123T031751.tif",
+          "offset": 990820352,
+          "length": 3850564,
+          "sha256": "0a04f98687b1cb443812556e831ef608c1afe5daabdcb6b691c734b33246f560"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR857-6/s1grd/EMSR857-6-42_s1grd_pre_20251124T031733.tif",
+          "offset": 994671616,
+          "length": 3696365,
+          "sha256": "3ea283f8740acfefff6256e941ab74e49312aba2b01ed68e132fdd938a99bdc3"
+        }
+      }
+    },
+    {
+      "event": "EMSR858",
+      "tile": "EMSR858-13-0",
+      "aoi": "13",
+      "event_time": "2026-01-20T00:00:00",
+      "countries": "Italy",
+      "utm_crs": "EPSG:32632",
+      "pre_product": "S1C_IW_GRDH_1SDV_20250826T052810_20250826T052835_003839_007A82_79DA_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260123T052855_20260123T052920_062890_07E37E_2BDF_COG",
+      "pre_time": "2025-08-26T05:28:10",
+      "post_time": "2026-01-23T05:28:55",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR858-13/label/EMSR858-13-0_label.tif",
+          "offset": 3133440,
+          "length": 10049,
+          "sha256": "59e5c4bf07d67f0fe4b38f889b32c321a05aa438c0df4c313a2e622964502aa7"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR858-13/s1grd/EMSR858-13-0_s1grd_post_20260123T052855.tif",
+          "offset": 1586705920,
+          "length": 3704280,
+          "sha256": "356b85975298290d4c5afc0560578bf986b7fe38fce4078fd716005d90b18f89"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR858-13/s1grd/EMSR858-13-0_s1grd_pre_20250826T052810.tif",
+          "offset": 1590410752,
+          "length": 3689633,
+          "sha256": "ac54e49b4a9118a591b653fa3885d8c39a84f51c8895ac2fb94169319109d828"
+        }
+      }
+    },
+    {
+      "event": "EMSR858",
+      "tile": "EMSR858-10-3",
+      "aoi": "10",
+      "event_time": "2026-01-20T00:00:00",
+      "countries": "Italy",
+      "utm_crs": "EPSG:32632",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251112T172046_20251112T172111_004984_009DC7_05BE_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260123T172043_20260123T172108_006034_00C191_4F92_COG",
+      "pre_time": "2025-11-12T17:20:46",
+      "post_time": "2026-01-23T17:20:43",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR858-10/label/EMSR858-10-3_label.tif",
+          "offset": 3092480,
+          "length": 10662,
+          "sha256": "4e41c68540c855cd85310dad493d7835715faaad5c40bccabffe750d2e6194b2"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR858-10/s1grd/EMSR858-10-3_s1grd_post_20260123T172043.tif",
+          "offset": 1556230144,
+          "length": 3747910,
+          "sha256": "41fca4196ba516fffd39733fea6ec577cc7c1f7c2bfd46faf07a840ad89e8828"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00000-of-00005.tar",
+          "member": "EMSR858-10/s1grd/EMSR858-10-3_s1grd_pre_20251112T172046.tif",
+          "offset": 1559979008,
+          "length": 3738090,
+          "sha256": "2440f436d5c461da5e50682e250057ee64d37e9c3a4f1ca23a33353004b530d2"
+        }
+      }
+    },
+    {
+      "event": "EMSR861",
+      "tile": "EMSR861-1-65",
+      "aoi": "1",
+      "event_time": "2026-01-28T04:00:00",
+      "countries": "Spain, Portugal",
+      "utm_crs": "EPSG:32630",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251118T180939_20251118T181004_005072_00A0C0_BB62_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260128T062605_20260128T062630_006100_00C3CC_B56C_COG",
+      "pre_time": "2025-11-18T18:09:39",
+      "post_time": "2026-01-28T06:26:05",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR861-1/label/EMSR861-1-65_label.tif",
+          "offset": 3514880,
+          "length": 6102,
+          "sha256": "86e876a6c80b4e5481b07f3b901dfe2196c0e9b236e05fa611fdffc44c7d411a"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00001-of-00005.tar",
+          "member": "EMSR861-1/s1grd/EMSR861-1-65_s1grd_post_20260128T062605.tif",
+          "offset": 32958464,
+          "length": 3683633,
+          "sha256": "7b3b330af464213cd2d319dbd6dfe0b25dea4ca342de43a3306e927f655b646b"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00001-of-00005.tar",
+          "member": "EMSR861-1/s1grd/EMSR861-1-65_s1grd_pre_20251118T180939.tif",
+          "offset": 36642816,
+          "length": 3686970,
+          "sha256": "0008f852168b9690f87d05eee6e02e65a5e960e4af166b1c902df8ec30de6aa0"
+        }
+      }
+    },
+    {
+      "event": "EMSR861",
+      "tile": "EMSR861-15-33",
+      "aoi": "15",
+      "event_time": "2026-01-28T04:00:00",
+      "countries": "Spain, Portugal",
+      "utm_crs": "EPSG:32630",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251117T062608_20251117T062633_005050_00A00B_6B26_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260203T181746_20260203T181811_006195_00C6FC_C712_COG",
+      "pre_time": "2025-11-17T06:26:08",
+      "post_time": "2026-02-03T18:17:46",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR861-15/label/EMSR861-15-33_label.tif",
+          "offset": 4763136,
+          "length": 7086,
+          "sha256": "d773da4c5e77b83ee76e5ebd8260699f1a062e1bea7ab30844290ab7c1be8598"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00001-of-00005.tar",
+          "member": "EMSR861-15/s1grd/EMSR861-15-33_s1grd_post_20260203T181746.tif",
+          "offset": 930099712,
+          "length": 3668559,
+          "sha256": "b4ba2a24f237bb4617d792e0d8ff4f3544e87bcfe0ba6325120969a3d513164a"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00001-of-00005.tar",
+          "member": "EMSR861-15/s1grd/EMSR861-15-33_s1grd_pre_20251117T062608.tif",
+          "offset": 933769216,
+          "length": 3663746,
+          "sha256": "9e5f1ad6350f2d9fd30a8f4cbaf22db3bd6785f43e7d70be8a3a9c00683f53a1"
+        }
+      }
+    },
+    {
+      "event": "EMSR864",
+      "tile": "EMSR864-4-4",
+      "aoi": "4",
+      "event_time": "2026-02-03T00:00:00",
+      "countries": "Portugal",
+      "utm_crs": "EPSG:32629",
+      "pre_product": "S1A_IW_GRDH_1SDV_20250206T064305_20250206T064330_057772_071F89_3767_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260207T183530_20260207T183555_063117_07EC12_B405_COG",
+      "pre_time": "2025-02-06T06:43:05",
+      "post_time": "2026-02-07T18:35:30",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR864-4/label/EMSR864-4-4_label.tif",
+          "offset": 9093632,
+          "length": 5495,
+          "sha256": "3560262a7148fbd15fd9e2c18717009083f52e4ef0e312e9e9621bee5302472a"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR864-4/s1grd/EMSR864-4-4_s1grd_post_20260207T183530.tif",
+          "offset": 873206272,
+          "length": 3687569,
+          "sha256": "10f04acafc67953536b7e91e822a10791fd6b6b0e5d1097059a6b2ab139df67c"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR864-4/s1grd/EMSR864-4-4_s1grd_pre_20250206T064305.tif",
+          "offset": 876894720,
+          "length": 3752301,
+          "sha256": "b27602c48f226892581c900e7f07a1910bfb0754b47e177fd0b4039920146ebd"
+        }
+      }
+    },
+    {
+      "event": "EMSR864",
+      "tile": "EMSR864-15-12",
+      "aoi": "15",
+      "event_time": "2026-02-03T00:00:00",
+      "countries": "Portugal",
+      "utm_crs": "EPSG:32629",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251122T063440_20251122T063505_005123_00A27E_D1E8_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260208T063530_20260208T063555_063124_07EC55_7BFE_COG",
+      "pre_time": "2025-11-22T06:34:40",
+      "post_time": "2026-02-08T06:35:30",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR864-15/label/EMSR864-15-12_label.tif",
+          "offset": 8001536,
+          "length": 7219,
+          "sha256": "364f16a8014ef7dddd6a2dac71ecd9181ae9d46eb5efed08d55922abb5cd2ab3"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR864-15/s1grd/EMSR864-15-12_s1grd_post_20260208T063530.tif",
+          "offset": 201287680,
+          "length": 3935178,
+          "sha256": "82c44e45d21a48e588b9bc67cb80039b03c375c291c62dcee9c6a673949052ab"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR864-15/s1grd/EMSR864-15-12_s1grd_pre_20251122T063440.tif",
+          "offset": 205223424,
+          "length": 3936093,
+          "sha256": "fa915aee94fd2647d9ee6816aa387fcbf7cdd1056c84622a93d884a70ef07aee"
+        }
+      }
+    },
+    {
+      "event": "EMSR865",
+      "tile": "EMSR865-1-52",
+      "aoi": "1",
+      "event_time": "2026-01-26T05:30:00",
+      "countries": "Colombia",
+      "utm_crs": "EPSG:32618",
+      "pre_product": "S1A_IW_GRDH_1SDV_20250126T105017_20250126T105042_057614_07194A_DE5A_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260202T105006_20260202T105031_063039_07E92C_EB87_COG",
+      "pre_time": "2025-01-26T10:50:17",
+      "post_time": "2026-02-02T10:50:06",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR865-1/label/EMSR865-1-52_label.tif",
+          "offset": 10017792,
+          "length": 30610,
+          "sha256": "4e50fde6c25923d74326a429dc59c0401b45529515fa3899b64d0eb3aea62e4d"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR865-1/s1grd/EMSR865-1-52_s1grd_post_20260202T105006.tif",
+          "offset": 1343735808,
+          "length": 3760115,
+          "sha256": "d44e17aabcd327f882fc8fdd2655c7aa731350bf2ee58a0ce4c751c916db2421"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR865-1/s1grd/EMSR865-1-52_s1grd_pre_20250126T105017.tif",
+          "offset": 1347496448,
+          "length": 3763220,
+          "sha256": "d27f0ecf16663f898bf358698d179e07da59c89a05fe96b6d9d43280b902385d"
+        }
+      }
+    },
+    {
+      "event": "EMSR865",
+      "tile": "EMSR865-1-34",
+      "aoi": "1",
+      "event_time": "2026-01-26T05:30:00",
+      "countries": "Colombia",
+      "utm_crs": "EPSG:32618",
+      "pre_product": "S1A_IW_GRDH_1SDV_20250126T105017_20250126T105042_057614_07194A_DE5A_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260202T105006_20260202T105031_063039_07E92C_EB87_COG",
+      "pre_time": "2025-01-26T10:50:17",
+      "post_time": "2026-02-02T10:50:06",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR865-1/label/EMSR865-1-34_label.tif",
+          "offset": 9780736,
+          "length": 21045,
+          "sha256": "bc30ced9f3a976cec833537d1325f0a9838a85a3e25901d0a2a70f893dda0d00"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR865-1/s1grd/EMSR865-1-34_s1grd_post_20260202T105006.tif",
+          "offset": 1239161856,
+          "length": 3732814,
+          "sha256": "4196f77dbd44bdba8c1fe36c3d68d46aba7a3478414f926ff8e9a724c72b587b"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR865-1/s1grd/EMSR865-1-34_s1grd_pre_20250126T105017.tif",
+          "offset": 1242895360,
+          "length": 3741186,
+          "sha256": "581327abefcfd23b2172facd7ff04b34a22b47be60a818854e5e1025900b5d80"
+        }
+      }
+    },
+    {
+      "event": "EMSR866",
+      "tile": "EMSR866-1-24",
+      "aoi": "1",
+      "event_time": "2026-02-12T11:00:00",
+      "countries": "France",
+      "utm_crs": "EPSG:32630",
+      "pre_product": "S1C_IW_GRDH_1SDV_20251230T061528_20251230T061553_005677_00B571_F293_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260212T175529_20260212T175554_006326_00CB85_A130_COG",
+      "pre_time": "2025-12-30T06:15:28",
+      "post_time": "2026-02-12T17:55:29",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR866-1/label/EMSR866-1-24_label.tif",
+          "offset": 10480640,
+          "length": 6688,
+          "sha256": "d0ca07d41a1eb2437afc558c417e74bbb91b278699044171baaed043e2ea2928"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR866-1/s1grd/EMSR866-1-24_s1grd_post_20260212T175529.tif",
+          "offset": 1619632128,
+          "length": 3692700,
+          "sha256": "1525673dabc9ab6ddcd0e9dbfb17389f71bfdde683d12adf8609bd8f6f4df917"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00003-of-00005.tar",
+          "member": "EMSR866-1/s1grd/EMSR866-1-24_s1grd_pre_20251230T061528.tif",
+          "offset": 1623325696,
+          "length": 3724632,
+          "sha256": "cd707151ae1c9c42ed1619ccdf631704b53134cccfcd0e56f482dbe4d11a7a22"
+        }
+      }
+    },
+    {
+      "event": "EMSR866",
+      "tile": "EMSR866-7-3",
+      "aoi": "7",
+      "event_time": "2026-02-12T11:00:00",
+      "countries": "France",
+      "utm_crs": "EPSG:32631",
+      "pre_product": "S1C_IW_GRDH_1SDV_20260106T060735_20260106T060800_005779_00B8EC_6CC0_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260212T175504_20260212T175529_006326_00CB85_BAC3_COG",
+      "pre_time": "2026-01-06T06:07:35",
+      "post_time": "2026-02-12T17:55:04",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR866-7/label/EMSR866-7-3_label.tif",
+          "offset": 11816448,
+          "length": 5763,
+          "sha256": "043831aeb356f6e97609ace20bf72f36ecb915b16022f23f78595f4ad654f71d"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR866-7/s1grd/EMSR866-7-3_s1grd_post_20260212T175504.tif",
+          "offset": 878531072,
+          "length": 3692786,
+          "sha256": "dc0b5b85fbb34b3f6a0a66cfa915016f010ca26411d6e358d477212e02fbfe63"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR866-7/s1grd/EMSR866-7-3_s1grd_pre_20260106T060735.tif",
+          "offset": 882224640,
+          "length": 3725894,
+          "sha256": "7a0f43cd3887a48fd0022181fafdf59cf2abe13805300942d75c7c126c0e1401"
+        }
+      }
+    },
+    {
+      "event": "EMSR868",
+      "tile": "EMSR868-2-0",
+      "aoi": "2",
+      "event_time": "2026-02-18T22:00:00",
+      "countries": "Greece",
+      "utm_crs": "EPSG:32635",
+      "pre_product": "S1C_IW_GRDH_1SDV_20250506T042156_20250506T042221_002205_004AF0_78A4_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260219T160707_20260219T160732_006427_00CF01_82EB_COG",
+      "pre_time": "2025-05-06T04:21:56",
+      "post_time": "2026-02-19T16:07:07",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR868-2/label/EMSR868-2-0_label.tif",
+          "offset": 11950592,
+          "length": 7187,
+          "sha256": "66042b15b6d786f61627ecd21f4c32be1593d56234e1c034cec57c7d56397f14"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR868-2/s1grd/EMSR868-2-0_s1grd_post_20260219T160707.tif",
+          "offset": 1035672576,
+          "length": 3968357,
+          "sha256": "6118a6ef121aaa03d2ace0c8ad1571e43a41c3debe813dfd8188b05b6f2d7803"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR868-2/s1grd/EMSR868-2-0_s1grd_pre_20250506T042156.tif",
+          "offset": 1039641600,
+          "length": 3880887,
+          "sha256": "8344ce3c9c06a0d599bfe25719f56d9d05963e6581713c2ad8ba241f3a478aab"
+        }
+      }
+    },
+    {
+      "event": "EMSR868",
+      "tile": "EMSR868-1-14",
+      "aoi": "1",
+      "event_time": "2026-02-18T22:00:00",
+      "countries": "Greece",
+      "utm_crs": "EPSG:32635",
+      "pre_product": "S1A_IW_GRDH_1SDV_20250325T042259_20250325T042324_058456_073B05_883B_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260219T041439_20260219T041504_063283_07F244_954B_COG",
+      "pre_time": "2025-03-25T04:22:59",
+      "post_time": "2026-02-19T04:14:39",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR868-1/label/EMSR868-1-14_label.tif",
+          "offset": 11885056,
+          "length": 8974,
+          "sha256": "c02f5ad07bbdbb1a15a4f198ff88918a65e31759615f6ee31bd6af8e2d5b6524"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR868-1/s1grd/EMSR868-1-14_s1grd_post_20260219T041439.tif",
+          "offset": 968148480,
+          "length": 3788944,
+          "sha256": "ecc61950ea1fe0f14498b05c90919a29bfcf9e069543026a47190ec344ac0cc7"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR868-1/s1grd/EMSR868-1-14_s1grd_pre_20250325T042259.tif",
+          "offset": 971938304,
+          "length": 3733416,
+          "sha256": "1efcbf5df5155ccefb29115931be9aba0c39bd77c4dc2ea2ac18648a073bb5f5"
+        }
+      }
+    },
+    {
+      "event": "EMSR870",
+      "tile": "EMSR870-8-12",
+      "aoi": "8",
+      "event_time": "2026-03-02T23:00:00",
+      "countries": "Ecuador",
+      "utm_crs": "EPSG:32717",
+      "pre_product": "S1A_IW_GRDH_1SDV_20240629T110132_20240629T110157_054537_06A326_B149_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260309T110028_20260309T110053_006686_00D7F8_B5F3_COG",
+      "pre_time": "2024-06-29T11:01:32",
+      "post_time": "2026-03-09T11:00:28",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR870-8/label/EMSR870-8-12_label.tif",
+          "offset": 12303360,
+          "length": 5239,
+          "sha256": "d6ae596a6e81a3fd1767ac9044a0e3ff4aa9f375aad8d91b32b9b4205b00d44a"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR870-8/s1grd/EMSR870-8-12_s1grd_post_20260309T110028.tif",
+          "offset": 1284450304,
+          "length": 3763024,
+          "sha256": "4c23d4d9d58d00524c11a886a458386947528edb9ef659fecaab84c4425c56cc"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR870-8/s1grd/EMSR870-8-12_s1grd_pre_20240629T110132.tif",
+          "offset": 1288214016,
+          "length": 3777466,
+          "sha256": "31cf0e681968bca236262d66aea889b35613b37897308fa2f60863f4c628910a"
+        }
+      }
+    },
+    {
+      "event": "EMSR870",
+      "tile": "EMSR870-13-1",
+      "aoi": "13",
+      "event_time": "2026-03-02T23:00:00",
+      "countries": "Ecuador",
+      "utm_crs": "EPSG:32717",
+      "pre_product": "S1A_IW_GRDH_1SDV_20241108T110132_20241108T110157_056462_06EB8E_F33B_COG",
+      "post_product": "S1A_IW_GRDH_1SDV_20260315T110114_20260315T110139_063637_07FFBC_2A51_COG",
+      "pre_time": "2024-11-08T11:01:32",
+      "post_time": "2026-03-15T11:01:14",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR870-13/label/EMSR870-13-1_label.tif",
+          "offset": 12227072,
+          "length": 13484,
+          "sha256": "e73e826a5ea06652c3e6b4b8f6ceee9c29bcc391131271322ebdc5db902d184f"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR870-13/s1grd/EMSR870-13-1_s1grd_post_20260315T110114.tif",
+          "offset": 1216695808,
+          "length": 3831602,
+          "sha256": "f30f2c859346c22bcfd5bc08059bc95fbff6c28155f991cb537643eb45c8951f"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR870-13/s1grd/EMSR870-13-1_s1grd_pre_20241108T110132.tif",
+          "offset": 1220528128,
+          "length": 3751796,
+          "sha256": "ae32ba5a3cce4dbd65ac98b4b1eebdf0fcfca8aa165cc0d1cc737f3c84501169"
+        }
+      }
+    },
+    {
+      "event": "EMSR871",
+      "tile": "EMSR871-4-1",
+      "aoi": "4",
+      "event_time": "2026-03-31T15:00:00",
+      "countries": "Italy",
+      "utm_crs": "EPSG:32633",
+      "pre_product": "S1C_IW_GRDH_1SDV_20260303T050311_20260303T050336_006595_00D4D8_FA5B_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260402T165624_20260402T165649_007040_00E40E_D008_COG",
+      "pre_time": "2026-03-03T05:03:11",
+      "post_time": "2026-04-02T16:56:24",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR871-4/label/EMSR871-4-1_label.tif",
+          "offset": 12670464,
+          "length": 6151,
+          "sha256": "2cce025e1c7c29d25401c0e19a096db67c1e8e349d56e0d39a3c892e03324135"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR871-4/s1grd/EMSR871-4-1_s1grd_post_20260402T165624.tif",
+          "offset": 1679089664,
+          "length": 3688178,
+          "sha256": "86ff4458c47bb6610326a6d46df21b743cbdba2d330aaccf1529e369ad39c19b"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR871-4/s1grd/EMSR871-4-1_s1grd_pre_20260303T050311.tif",
+          "offset": 1682778624,
+          "length": 3691253,
+          "sha256": "06433b097dc4d1128899985c69675bac329e2f118e8d87037698b561655c4dd7"
+        }
+      }
+    },
+    {
+      "event": "EMSR871",
+      "tile": "EMSR871-1-4",
+      "aoi": "1",
+      "event_time": "2026-03-31T15:00:00",
+      "countries": "Italy",
+      "utm_crs": "EPSG:32633",
+      "pre_product": "S1C_IW_GRDH_1SDV_20260315T050247_20260315T050312_006770_00DAD8_A266_COG",
+      "post_product": "S1C_IW_GRDH_1SDV_20260401T051057_20260401T051122_007018_00E35F_2F60_COG",
+      "pre_time": "2026-03-15T05:02:47",
+      "post_time": "2026-04-01T05:10:57",
+      "members": {
+        "label": {
+          "shard": "geoid-flood-heldout/shards/test/label/test-label-00000-of-00001.tar",
+          "member": "EMSR871-1/label/EMSR871-1-4_label.tif",
+          "offset": 12419072,
+          "length": 11532,
+          "sha256": "761553ac3a8c28f718fb7c2ed21b3eb95c96f175f5f7e9671eb575ff16ebbd96"
+        },
+        "post": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR871-1/s1grd/EMSR871-1-4_s1grd_post_20260401T051057.tif",
+          "offset": 1411367936,
+          "length": 3696987,
+          "sha256": "b037d09e663230a3fe5d1f9c5ef875df11f873663f2e23e65e853d0a6883e166"
+        },
+        "pre": {
+          "shard": "geoid-flood-heldout/shards/test/s1grd/test-s1grd-00004-of-00005.tar",
+          "member": "EMSR871-1/s1grd/EMSR871-1-4_s1grd_pre_20260315T050247.tif",
+          "offset": 1415065600,
+          "length": 3695660,
+          "sha256": "6f9d7501634cbba7726f70e4e8e83a13e6dffde12604e978172103e0c868a0aa"
+        }
+      }
+    }
+  ]
+}

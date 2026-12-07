@@ -1,0 +1,67 @@
+land1_water2_flood1 epoch  1  loss 0.92602  val grid IoU 5.895%
+land1_water2_flood1 epoch  2  loss 0.79399  val grid IoU 7.916%
+land1_water2_flood1 epoch  3  loss 0.68279  val grid IoU 11.552%
+land1_water2_flood1 epoch  4  loss 0.61392  val grid IoU 15.024%
+land1_water2_flood1 epoch  5  loss 0.55953  val grid IoU 20.150%
+land1_water2_flood1 epoch  6  loss 0.52008  val grid IoU 25.988%
+land1_water2_flood1 epoch  7  loss 0.49412  val grid IoU 23.234%
+land1_water2_flood1 epoch  8  loss 0.46719  val grid IoU 27.790%
+land1_water2_flood1 epoch  9  loss 0.44306  val grid IoU 26.618%
+land1_water2_flood1 epoch 10  loss 0.43009  val grid IoU 28.459%
+Calibrated land1_water2_flood1: IoU 9.964%, misses 2,459, water false alarms 19,224.
+land1_water2_flood2 epoch  1  loss 0.94175  val grid IoU 5.987%
+land1_water2_flood2 epoch  2  loss 0.83384  val grid IoU 8.392%
+land1_water2_flood2 epoch  3  loss 0.73940  val grid IoU 12.702%
+land1_water2_flood2 epoch  4  loss 0.67317  val grid IoU 15.000%
+land1_water2_flood2 epoch  5  loss 0.61287  val grid IoU 23.852%
+land1_water2_flood2 epoch  6  loss 0.55844  val grid IoU 26.326%
+land1_water2_flood2 epoch  7  loss 0.51045  val grid IoU 26.571%
+land1_water2_flood2 epoch  8  loss 0.46433  val grid IoU 26.308%
+land1_water2_flood2 epoch  9  loss 0.42806  val grid IoU 28.376%
+land1_water2_flood2 epoch 10  loss 0.41228  val grid IoU 27.508%
+Calibrated land1_water2_flood2: IoU 10.709%, misses 2,780, water false alarms 19,608.
+land1_water4_flood1 epoch  1  loss 0.94948  val grid IoU 5.728%
+land1_water4_flood1 epoch  2  loss 0.83394  val grid IoU 7.537%
+land1_water4_flood1 epoch  3  loss 0.72809  val grid IoU 11.346%
+land1_water4_flood1 epoch  4  loss 0.65001  val grid IoU 13.585%
+land1_water4_flood1 epoch  5  loss 0.60611  val grid IoU 19.689%
+land1_water4_flood1 epoch  6  loss 0.55907  val grid IoU 23.249%
+land1_water4_flood1 epoch  7  loss 0.52660  val grid IoU 25.366%
+land1_water4_flood1 epoch  8  loss 0.50664  val grid IoU 27.276%
+land1_water4_flood1 epoch  9  loss 0.48631  val grid IoU 25.706%
+land1_water4_flood1 epoch 10  loss 0.47863  val grid IoU 28.057%
+Calibrated land1_water4_flood1: IoU 12.180%, misses 2,006, water false alarms 22,118.
+land1_water4_flood2 epoch  1  loss 0.95989  val grid IoU 6.048%
+land1_water4_flood2 epoch  2  loss 0.85958  val grid IoU 8.409%
+land1_water4_flood2 epoch  3  loss 0.76631  val grid IoU 11.860%
+land1_water4_flood2 epoch  4  loss 0.69258  val grid IoU 14.750%
+land1_water4_flood2 epoch  5  loss 0.64094  val grid IoU 24.796%
+land1_water4_flood2 epoch  6  loss 0.58321  val grid IoU 24.589%
+land1_water4_flood2 epoch  7  loss 0.54269  val grid IoU 25.428%
+land1_water4_flood2 epoch  8  loss 0.50222  val grid IoU 27.222%
+land1_water4_flood2 epoch  9  loss 0.47207  val grid IoU 26.365%
+land1_water4_flood2 epoch 10  loss 0.45838  val grid IoU 26.637%
+Calibrated land1_water4_flood2: IoU 8.215%, misses 2,201, water false alarms 20,906.
+land1_water8_flood1 epoch  1  loss 0.97509  val grid IoU 4.793%
+land1_water8_flood1 epoch  2  loss 0.89023  val grid IoU 10.280%
+land1_water8_flood1 epoch  3  loss 0.79452  val grid IoU 12.551%
+land1_water8_flood1 epoch  4  loss 0.72675  val grid IoU 16.745%
+land1_water8_flood1 epoch  5  loss 0.68485  val grid IoU 19.728%
+land1_water8_flood1 epoch  6  loss 0.63092  val grid IoU 29.332%
+land1_water8_flood1 epoch  7  loss 0.59377  val grid IoU 31.185%
+land1_water8_flood1 epoch  8  loss 0.56471  val grid IoU 32.194%
+land1_water8_flood1 epoch  9  loss 0.54746  val grid IoU 31.552%
+land1_water8_flood1 epoch 10  loss 0.53483  val grid IoU 33.391%
+Calibrated land1_water8_flood1: IoU 13.402%, misses 1,687, water false alarms 18,732.
+land1_water8_flood2 epoch  1  loss 0.98082  val grid IoU 5.746%
+land1_water8_flood2 epoch  2  loss 0.91160  val grid IoU 10.291%
+land1_water8_flood2 epoch  3  loss 0.83015  val grid IoU 13.826%
+land1_water8_flood2 epoch  4  loss 0.75916  val grid IoU 18.150%
+land1_water8_flood2 epoch  5  loss 0.69745  val grid IoU 23.482%
+land1_water8_flood2 epoch  6  loss 0.62891  val grid IoU 29.585%
+land1_water8_flood2 epoch  7  loss 0.58421  val grid IoU 33.845%
+land1_water8_flood2 epoch  8  loss 0.54469  val grid IoU 33.471%
+land1_water8_flood2 epoch  9  loss 0.51277  val grid IoU 34.641%
+land1_water8_flood2 epoch 10  loss 0.49373  val grid IoU 35.375%
+Calibrated land1_water8_flood2: IoU 12.846%, misses 1,581, water false alarms 18,482.
+Selected land1_water8_flood1 at epoch 10 and cutoff 0.070173554.

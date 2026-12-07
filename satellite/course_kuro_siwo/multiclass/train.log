@@ -1,0 +1,11 @@
+Epoch  1 | train loss 0.91360 | validation max mean IoU 5.425%
+Epoch  2 | train loss 0.77300 | validation max mean IoU 8.168%
+Epoch  3 | train loss 0.65986 | validation max mean IoU 12.100%
+Epoch  4 | train loss 0.58356 | validation max mean IoU 15.855%
+Epoch  5 | train loss 0.52704 | validation max mean IoU 22.776%
+Epoch  6 | train loss 0.48161 | validation max mean IoU 29.819%
+Epoch  7 | train loss 0.44290 | validation max mean IoU 25.535%
+Epoch  8 | train loss 0.40609 | validation max mean IoU 27.426%
+Epoch  9 | train loss 0.37105 | validation max mean IoU 28.134%
+Epoch 10 | train loss 0.35064 | validation max mean IoU 27.261%
+Frozen epoch 6 at cutoff 0.061170205; validation recall 80.024%.

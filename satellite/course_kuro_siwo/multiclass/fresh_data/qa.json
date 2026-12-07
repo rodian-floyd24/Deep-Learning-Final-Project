@@ -1,0 +1,12 @@
+{
+  "file_hashes_verified": true,
+  "tile_event_keys_aligned": true,
+  "all_288_tiles_distinct": true,
+  "label_values_and_paired_support_verified": true,
+  "possible_reuse_of_original_events": [],
+  "method": "Bounding-box intersection in EPSG:3857 with every previous Kuro study footprint.",
+  "prior_kuro_tiles_compared": 726,
+  "external_tiles_with_possible_geographic_overlap": [
+    "EMSR868-1-14"
+  ]
+}

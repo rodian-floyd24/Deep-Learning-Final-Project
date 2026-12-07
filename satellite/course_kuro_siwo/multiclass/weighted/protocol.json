@@ -1,0 +1,15 @@
+{
+  "question": "Does class-weighted training improve the three-class paired-radar CNN's flood map on fresh floods?",
+  "comparators": ["frozen paired spatial boosting", "frozen paired binary CNN", "frozen unweighted three-class CNN"],
+  "development": "Use the original Kuro Siwo training and validation activations only. Match the unweighted three-class CNN architecture, normalization, starting seed, flips, AdamW schedule, and 10 epochs. Leave the 35% flood Dice term unchanged.",
+  "weight_search": {
+    "class_order": ["dry land", "permanent water", "new flood"],
+    "weights": [[1, 2, 1], [1, 2, 2], [1, 4, 1], [1, 4, 2], [1, 8, 1], [1, 8, 2]],
+    "rationale": "Dry land is the reference. Permanent water is the rarest training class and the original three-class CNN overflagged it as flood. Raise its cross-entropy weight at three strengths. Compare each with and without doubling the flood weight to address misses."
+  },
+  "epoch_selection": "For each candidate, retain the epoch with the highest equal-event mean validation flood IoU over the same fixed grid of cutoffs as the original CNN. Keep the earliest epoch in a tie.",
+  "flood_cutoff": "On original validation floods, set each candidate's cutoff to the highest observed float32 score attaining at least 80% mean recall across reference-positive validation floods. Count equality at the cutoff as new flooding.",
+  "weight_selection": "Prefer weighted candidates whose pooled validation missed-flood count and permanent-water false alarms are both no higher than the frozen unweighted CNN at its 80% validation cutoff. Within eligible candidates, select the highest equal-event mean validation flood IoU, breaking ties by lower permanent-water false alarms, fewer misses, and then frozen grid order. If none qualify, choose by the same ranking over all candidates and disclose the validation trade-off.",
+  "independence": "The prior GEOID holdout serves for error diagnosis. For evaluation use a new, metadata-sampled external cohort of whole activations outside all training, validation and prior comparison activations. Freeze identity and geographic screening without mask values or model predictions. Issue each model's forecasts before evaluation reads truth.",
+  "test_reporting": "Compare equal-event mean IoU and actual recall, pooled misses, land and permanent-water false alarms and each activation's recall. Include all valid cells in their class-conditional false-alarm denominator, and only reference-positive activations in the mean recall and IoU. Check same-model recall transfer and whether weighting reduces both pooled misses and permanent-water false alarms versus the unweighted model. Describe departures and do not recalibrate on test."
+}

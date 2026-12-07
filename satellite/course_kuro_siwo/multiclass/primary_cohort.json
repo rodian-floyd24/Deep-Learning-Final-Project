@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-01T20:27:41.827315+00:00",
+  "basis": "Apply the geographic overlap screen to whole activations before comparing any model errors. A possible shared terrain footprint excludes the full activation from the primary comparison. All acquired time-disjoint activations are a sensitivity check.",
+  "source_qa_sha256": "6da30ad9c23b908d54401ee5e3bd3f26e2963685e772802137ef76750a8205d0",
+  "excluded_activations": [
+    "EMSR868"
+  ],
+  "model_scores_or_reference_outcomes_used": false
+}

@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-01T20:25:55.487840+00:00",
+  "publisher": "https://huggingface.co/datasets/links-ads/geoid-flood",
+  "revision": "5952ee373f64fdb2a8f45705d78e78d44a62afcd",
+  "files": {
+    "tiles.npz": "4e0142d233c13c42a82778705a05d592de0526289757e5697e9fa719c111e30a",
+    "labels.npz": "33dbc566341cc49450d23f3d299b8f377623c23ee6d8d0eb43309c8e5aee357f",
+    "roster.json": "2cd28cd6c5767f7d455f08db668617f9a82f2dca053f67dd1ca7b7840004ef99",
+    "input_grids.json": "974a7d2e6ccf1e1a79b4971d5ff801d51a715b9f8a779840e545e8dc548f2bfa",
+    "tile_catalog.parquet": "9b531b90ca534d30ed07d5d6c0d1b85133e7f8228c7c67c87c0635a955bca165",
+    "shard_index.json.gz": "4863f2fa62179035908df2362d90437acbccb1fc97856ea5f1febe735fb29bb3"
+  },
+  "layout": {
+    "shape": [
+      288,
+      4,
+      112,
+      112
+    ],
+    "band_order": [
+      "before_vv",
+      "before_vh",
+      "after_vv",
+      "after_vh"
+    ],
+    "units": "linear sigma0 converted to dB before 2 \u00d7 2 mean pooling on common paired support",
+    "reference": {
+      "ignore": -1,
+      "land": 0,
+      "permanent_water": 1,
+      "new_flood": 2
+    },
+    "label_processing": "Strict 2 \u00d7 2 majority from at least two paired-radar-supported labeled native pixels. Publisher 255 and tied or insufficient cells become -1."
+  },
+  "event_counts": {
+    "EMSR857": 32,
+    "EMSR858": 32,
+    "EMSR861": 32,
+    "EMSR864": 32,
+    "EMSR865": 32,
+    "EMSR866": 32,
+    "EMSR868": 32,
+    "EMSR870": 32,
+    "EMSR871": 32
+  },
+  "regions": {
+    "EMSR857": "Mozambique, South Africa",
+    "EMSR858": "Italy",
+    "EMSR861": "Spain, Portugal",
+    "EMSR864": "Portugal",
+    "EMSR865": "Colombia",
+    "EMSR866": "France",
+    "EMSR868": "Greece",
+    "EMSR870": "Ecuador",
+    "EMSR871": "Italy"
+  },
+  "date_ranges": {
+    "external_min": "2026-01-10T23:00:00",
+    "external_max": "2026-03-31T15:00:00",
+    "previous_kuro_latest": "2022-09-10"
+  },
+  "prior_activation_overlap": [],
+  "sample_coverage": "Entire activations held out. Scoring covers a deterministic spatial sample within each activation.",
+  "attribution": "GEOID-Flood v1.1 compilation and label suite, CC BY 4.0. Contains modified Copernicus Sentinel-1 data and Copernicus EMS Rapid Mapping products, \u00a9 European Union."
+}
