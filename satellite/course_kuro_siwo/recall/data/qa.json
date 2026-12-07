@@ -1,0 +1,28 @@
+{
+  "tile_count": 234,
+  "event_count": 15,
+  "per_event": {
+    "130": 16,
+    "267": 16,
+    "273": 16,
+    "417": 16,
+    "421": 16,
+    "427": 16,
+    "492": 16,
+    "496": 10,
+    "497": 16,
+    "498": 16,
+    "518": 16,
+    "555": 16,
+    "567": 16,
+    "1111006": 16,
+    "1111010": 16
+  },
+  "receipt_sha256": "8e5246df7b1cae7718e63886cdd914d807d6e3111a8e4708702b5702b637d74c",
+  "npz_hashes_match": true,
+  "unique_grid_ids": true,
+  "original_activation_overlap": [],
+  "original_tile_overlap": [],
+  "exact_original_geometry_date_overlap": [],
+  "label_bytes_only_hashed": true
+}

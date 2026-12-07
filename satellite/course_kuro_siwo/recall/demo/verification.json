@@ -1,0 +1,88 @@
+{
+  "verified_utc": "2026-11-30T16:13:57.503566+00:00",
+  "predictor_sha256": "523c571b53062f4696be541294f54569e059dd77a2d3f9e38510d3cc655d4020",
+  "frozen_input_sha256": {
+    "recall/data/fresh_tiles.npz": "69192a0020eac1c5b5cf85cefd870b4a7d922ab255a47e560452ea87fc6a2629",
+    "recall/data/roster.json": "1fdabbf05d5d86099444855ba73e4744a0963c5aad8696c3ea713ae38dbec228",
+    "recall/validation_freeze.json": "7f75a05c89ad815b4791c99f6309504e30cdefd8e1a4a420d2e9c4b061c8d128",
+    "recall/results/fresh_forecasts.npz": "482979c25358378aab762792757d8579390888718cd626ead3241e89279d042b"
+  },
+  "thresholds": {
+    "spatial_post": 0.07920574396848679,
+    "spatial_paired": 0.04674706608057022
+  },
+  "examples": {
+    "france": {
+      "tile_id": "cc282269-907b-5d6b-b3d7-99e82cfb8001",
+      "activation": "492",
+      "prepared_archive_cli_exact": true,
+      "native_geotiff_cli_exact": true,
+      "native_source": {
+        "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+        "shard": "test_GRD/shard-00003.tar",
+        "byte_range": [
+          0,
+          1820159
+        ],
+        "range_sha256": "8a015787df7676944d4c81ddb1310a1faeec7426fc0fa210e039005c67d154c9",
+        "input_sha256": {
+          "france_before_vv_vh.tif": "08f657d626b86e1bc27524631e47320d792da2314d82e6f88ef96f5a8de0d0bf",
+          "france_after_vv_vh.tif": "0add1de4bf59d2c524ff1d3baeb08077a8251d4422fee6b4ce14e23cfbb6e41a"
+        }
+      },
+      "geotiff": {
+        "output": "france_boosting_comparison.tif",
+        "output_sha256": "bbcadf5591603c06eb94136d08b57a5cd9ca1f9d0ba0ad66936528783318b8c1",
+        "dimensions": [
+          112,
+          112
+        ],
+        "crs": "EPSG:3857",
+        "band_descriptions": [
+          "After-only radar: New-flood model score",
+          "After-only radar: New flood (1) or background (0)",
+          "Before-and-after radar: New-flood model score",
+          "Before-and-after radar: New flood (1) or background (0)"
+        ]
+      }
+    },
+    "peru": {
+      "tile_id": "ad79126b-eea7-5cc1-80f2-b2e8b2db0610",
+      "activation": "1111010",
+      "prepared_archive_cli_exact": true,
+      "native_geotiff_cli_exact": true,
+      "native_source": {
+        "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+        "shard": "train_GRD/shard-00002.tar",
+        "byte_range": [
+          10862132224,
+          10863952383
+        ],
+        "range_sha256": "3e63c97560369aa8c50a06184815abbff2b852dc5b77d8da649607b1ebc64f17",
+        "input_sha256": {
+          "peru_before_vv_vh.tif": "49ea2c217789b897a4d850d121f0f03bffd80de0ffeead3adaa248302dbcccaa",
+          "peru_after_vv_vh.tif": "40cdbde4f81dcefd6b20d346f516f2960fbaaf623c9c12dde167b6cf09857e24"
+        }
+      },
+      "geotiff": {
+        "output": "peru_boosting_comparison.tif",
+        "output_sha256": "725270b36409b5b5e9877fd9e5b860f6bf0a889ad322555e7a56f13249565691",
+        "dimensions": [
+          112,
+          112
+        ],
+        "crs": "EPSG:3857",
+        "band_descriptions": [
+          "After-only radar: New-flood model score",
+          "After-only radar: New flood (1) or background (0)",
+          "Before-and-after radar: New-flood model score",
+          "Before-and-after radar: New flood (1) or background (0)"
+        ]
+      }
+    }
+  },
+  "prepared_tiles_verified_by_activation": {
+    "492": 16,
+    "1111010": 16
+  }
+}

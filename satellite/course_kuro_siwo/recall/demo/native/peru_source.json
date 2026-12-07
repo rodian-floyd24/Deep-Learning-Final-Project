@@ -1,0 +1,27 @@
+{
+  "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+  "shard": "train_GRD/shard-00002.tar",
+  "metadata": {
+    "event": "1111010",
+    "tile_id": "ad79126b-eea7-5cc1-80f2-b2e8b2db0610",
+    "shard": "train_GRD/shard-00002.tar",
+    "grid_id": "ad79126b-eea7-5cc1-80f2-b2e8b2db0610",
+    "event_date": "2017-03-10",
+    "aoi": "1",
+    "before_product": "sec1",
+    "before_date": "2016-11-23",
+    "after_date": "2017-03-11",
+    "geom_3857": "POLYGON ((-8977185 -649115, -8977185 -646875, -8974945 -646875, -8974945 -649115, -8977185 -649115))",
+    "prefix": "005971",
+    "start": 10862132224
+  },
+  "byte_range": [
+    10862132224,
+    10863952383
+  ],
+  "range_sha256": "3e63c97560369aa8c50a06184815abbff2b852dc5b77d8da649607b1ebc64f17",
+  "input_sha256": {
+    "peru_before_vv_vh.tif": "49ea2c217789b897a4d850d121f0f03bffd80de0ffeead3adaa248302dbcccaa",
+    "peru_after_vv_vh.tif": "40cdbde4f81dcefd6b20d346f516f2960fbaaf623c9c12dde167b6cf09857e24"
+  }
+}

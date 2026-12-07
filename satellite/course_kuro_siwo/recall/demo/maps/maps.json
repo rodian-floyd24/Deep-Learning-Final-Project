@@ -1,0 +1,161 @@
+{
+  "colors": {
+    "unlabeled": "#FFFFFF",
+    "land": "#E5E9EC",
+    "permanent_water": "#BFDCE5",
+    "flood": "#0072B2",
+    "missed_flood": "#D55E00",
+    "land_false_alarm": "#E69F00",
+    "permanent_water_false_alarm": "#AA4499"
+  },
+  "examples": {
+    "france": {
+      "event": "492",
+      "event_date": "2021-01-01",
+      "tile_id": "cc282269-907b-5d6b-b3d7-99e82cfb8001",
+      "selection": "Most labeled permanent-water cells among tiles with at least 10% labeled flood.",
+      "n_event_tiles": 16,
+      "tile_reference_cells": {
+        "land": 9173,
+        "permanent_water": 1851,
+        "flood": 1253
+      },
+      "predictions": {
+        "after_only": {
+          "arm": "spatial_post",
+          "threshold": 0.07920574396848679,
+          "tile_counts": {
+            "tp": 1240,
+            "fn": 13,
+            "fp_land": 785,
+            "fp_permanent": 1850
+          },
+          "tile_recall": 0.9896249002394254,
+          "tile_iou": 0.31893004115226337,
+          "event_counts": {
+            "tp": 7555,
+            "fn": 63,
+            "fp_land": 6492,
+            "fp_permanent": 4803
+          },
+          "event_recall": 0.9917301128905225,
+          "event_iou": 0.3994606884153757
+        },
+        "before_after": {
+          "arm": "spatial_paired",
+          "threshold": 0.04674706608057022,
+          "tile_counts": {
+            "tp": 1238,
+            "fn": 15,
+            "fp_land": 734,
+            "fp_permanent": 432
+          },
+          "tile_recall": 0.9880287310454908,
+          "tile_iou": 0.5117817279867714,
+          "event_counts": {
+            "tp": 7586,
+            "fn": 32,
+            "fp_land": 6868,
+            "fp_permanent": 1649
+          },
+          "event_recall": 0.9957994224205828,
+          "event_iou": 0.47015804152463586
+        },
+        "paired_cnn": {
+          "arm": "cnn_paired",
+          "threshold": 0.09746211767196655,
+          "tile_counts": {
+            "tp": 1177,
+            "fn": 76,
+            "fp_land": 3450,
+            "fp_permanent": 1630
+          },
+          "tile_recall": 0.9393455706304868,
+          "tile_iou": 0.18585188694141797,
+          "event_counts": {
+            "tp": 7516,
+            "fn": 102,
+            "fp_land": 82364,
+            "fp_permanent": 4258
+          },
+          "event_recall": 0.9866106589656077,
+          "event_iou": 0.07975382003395586
+        }
+      }
+    },
+    "peru": {
+      "event": "1111010",
+      "event_date": "2017-03-10",
+      "tile_id": "ad79126b-eea7-5cc1-80f2-b2e8b2db0610",
+      "selection": "Most labeled flood cells among tiles with at least 20% labeled land.",
+      "n_event_tiles": 16,
+      "tile_reference_cells": {
+        "land": 2763,
+        "permanent_water": 0,
+        "flood": 9535
+      },
+      "predictions": {
+        "after_only": {
+          "arm": "spatial_post",
+          "threshold": 0.07920574396848679,
+          "tile_counts": {
+            "tp": 9535,
+            "fn": 0,
+            "fp_land": 2763,
+            "fp_permanent": 0
+          },
+          "tile_recall": 1.0,
+          "tile_iou": 0.7753293218409497,
+          "event_counts": {
+            "tp": 65411,
+            "fn": 20,
+            "fp_land": 73577,
+            "fp_permanent": 752
+          },
+          "event_recall": 0.9996943344897679,
+          "event_iou": 0.4680237550085862
+        },
+        "before_after": {
+          "arm": "spatial_paired",
+          "threshold": 0.04674706608057022,
+          "tile_counts": {
+            "tp": 6236,
+            "fn": 3299,
+            "fp_land": 1929,
+            "fp_permanent": 0
+          },
+          "tile_recall": 0.6540115364446775,
+          "tile_iou": 0.5439637124912771,
+          "event_counts": {
+            "tp": 48194,
+            "fn": 17237,
+            "fp_land": 65535,
+            "fp_permanent": 741
+          },
+          "event_recall": 0.7365621800064189,
+          "event_iou": 0.36591828832180523
+        },
+        "paired_cnn": {
+          "arm": "cnn_paired",
+          "threshold": 0.09746211767196655,
+          "tile_counts": {
+            "tp": 7508,
+            "fn": 2027,
+            "fp_land": 526,
+            "fp_permanent": 0
+          },
+          "tile_recall": 0.7874147876245412,
+          "tile_iou": 0.7462478878839082,
+          "event_counts": {
+            "tp": 49452,
+            "fn": 15979,
+            "fp_land": 73509,
+            "fp_permanent": 650
+          },
+          "event_recall": 0.7557885406000214,
+          "event_iou": 0.3542660649043628
+        }
+      }
+    }
+  }
+}

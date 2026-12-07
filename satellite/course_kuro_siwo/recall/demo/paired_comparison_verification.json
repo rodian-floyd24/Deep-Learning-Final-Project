@@ -1,0 +1,35 @@
+{
+  "verified_utc": "2026-12-01T20:22:45.324866+00:00",
+  "predictor_sha256": "84756e52f01a34ddb00b431ee079b8221561b82b66c5fd12685af4a4540ed1eb",
+  "issued_forecast_sha256": "482979c25358378aab762792757d8579390888718cd626ead3241e89279d042b",
+  "validation_freeze_sha256": "7f75a05c89ad815b4791c99f6309504e30cdefd8e1a4a420d2e9c4b061c8d128",
+  "paired_cnn_checkpoint_sha256": "a7bf683b5fec515a1c5c83577582829b531f78f318437c3fec55861cb84bd9ff",
+  "thresholds": {
+    "spatial_paired": 0.04674706608057022,
+    "cnn_paired": 0.09746211767196655
+  },
+  "examples": {
+    "france": {
+      "tile_id": "cc282269-907b-5d6b-b3d7-99e82cfb8001",
+      "activation": "492",
+      "output": "france_paired_comparison.tif",
+      "output_sha256": "f4f8012673bd5fb17eea22e134079d2d4b94098026913fffb69f5d6e8b1235f8",
+      "mask_matches": "exact on all cells including nodata",
+      "maximum_absolute_score_difference": {
+        "spatial_paired": 0.0,
+        "cnn_paired": 2.682209014892578e-07
+      }
+    },
+    "peru": {
+      "tile_id": "ad79126b-eea7-5cc1-80f2-b2e8b2db0610",
+      "activation": "1111010",
+      "output": "peru_paired_comparison.tif",
+      "output_sha256": "78d60aa3c82af7c50f0747cb9a27f0c1df6ace9b16f53b2d334071216bb88f56",
+      "mask_matches": "exact on all cells including nodata",
+      "maximum_absolute_score_difference": {
+        "spatial_paired": 0.0,
+        "cnn_paired": 2.980232238769531e-07
+      }
+    }
+  }
+}

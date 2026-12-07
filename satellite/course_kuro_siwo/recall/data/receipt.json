@@ -1,0 +1,69 @@
+{
+  "created_utc": "2026-11-30T13:09:02.100661+00:00",
+  "source": "https://huggingface.co/datasets/orion-ai-lab/Kuro-Siwo-Webdataset/resolve/e8e61b7b1254b04bfa2b5e26d43db90cb86b5004/",
+  "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+  "files": {
+    "fresh_tiles.npz": "69192a0020eac1c5b5cf85cefd870b4a7d922ab255a47e560452ea87fc6a2629",
+    "fresh_labels.npz": "6c0234ee840e49851b4ced3d61040e08c9e529ff0c33eef162e7b1c930ac3887",
+    "plan.json": "25842b489a4b14df29d35ec2b8b4671575b69e213dc380d61d8417d30388806a",
+    "roster.json": "1fdabbf05d5d86099444855ba73e4744a0963c5aad8696c3ea713ae38dbec228"
+  },
+  "layout": {
+    "shape": [
+      234,
+      4,
+      112,
+      112
+    ],
+    "band_order": [
+      "before_vv",
+      "before_vh",
+      "after_vv",
+      "after_vh"
+    ],
+    "units": "dB from the original 2x2 aligned pooling operator",
+    "labels": {
+      "ignore": -1,
+      "land": 0,
+      "permanent_water": 1,
+      "flood": 2
+    }
+  },
+  "event_counts": {
+    "130": 16,
+    "267": 16,
+    "273": 16,
+    "417": 16,
+    "421": 16,
+    "427": 16,
+    "492": 16,
+    "496": 10,
+    "497": 16,
+    "498": 16,
+    "518": 16,
+    "555": 16,
+    "567": 16,
+    "1111006": 16,
+    "1111010": 16
+  },
+  "regions": {
+    "130": "Myanmar",
+    "267": "Lithuania",
+    "273": "Albania",
+    "417": "Portugal",
+    "421": "France",
+    "427": "Sweden",
+    "492": "France",
+    "496": "Italy",
+    "497": "Germany",
+    "498": "France",
+    "518": "Belgium",
+    "555": "Spain",
+    "567": "Australia",
+    "1111006": "Madagascar",
+    "1111010": "Peru"
+  },
+  "planned_events_without_complete_tiles": [],
+  "original_activation_overlap": [],
+  "original_grid_overlap": []
+}

@@ -1,0 +1,108 @@
+{
+  "activation": "562",
+  "location": "Burketown, Australia",
+  "tile_count": 14,
+  "tile_classes": {
+    "land": 92500,
+    "permanent_water": 1947,
+    "flood": 64939,
+    "ignored": 16230
+  },
+  "scene_dates": {
+    "before": [
+      "2021-08-19"
+    ],
+    "after": [
+      "2022-02-03"
+    ],
+    "event": [
+      "2022-01-29"
+    ],
+    "gap_days": [
+      168
+    ]
+  },
+  "counts": {
+    "post": {
+      "tp": 50636,
+      "fn": 14303,
+      "fp_land": 14315,
+      "fp_permanent": 1894,
+      "threshold": 0.2,
+      "recall": 0.7797471473228722,
+      "iou": 0.623995662246759,
+      "precision": 0.7575136509836188,
+      "permanent_water_fpr": 0.9727786337955829,
+      "land_fpr": 0.15475675675675676
+    },
+    "paired": {
+      "tp": 14655,
+      "fn": 50284,
+      "fp_land": 7204,
+      "fp_permanent": 615,
+      "threshold": 0.45,
+      "recall": 0.2256733241965537,
+      "iou": 0.2014211495643091,
+      "precision": 0.6520868559223992,
+      "permanent_water_fpr": 0.31587057010785824,
+      "land_fpr": 0.07788108108108108
+    }
+  },
+  "mask_transitions_by_reference_class": {
+    "land": {
+      "0_to_0": 77655,
+      "0_to_1": 530,
+      "1_to_0": 7641,
+      "1_to_1": 6674
+    },
+    "permanent_water": {
+      "0_to_0": 52,
+      "0_to_1": 1,
+      "1_to_0": 1280,
+      "1_to_1": 614
+    },
+    "flood": {
+      "0_to_0": 13745,
+      "0_to_1": 558,
+      "1_to_0": 36539,
+      "1_to_1": 14097
+    }
+  },
+  "flood_group_score_and_backscatter": {
+    "0_to_0": {
+      "pixels": 13745,
+      "median_post_model_score": 0.11922208219766617,
+      "median_paired_model_score": 0.00986067857593298,
+      "median_vv_change_db": -2.5518436431884766,
+      "median_vh_change_db": 0.30519866943359375
+    },
+    "0_to_1": {
+      "pixels": 558,
+      "median_post_model_score": 0.11124846339225769,
+      "median_paired_model_score": 0.6496096849441528,
+      "median_vv_change_db": -6.651484489440918,
+      "median_vh_change_db": -2.979769706726074
+    },
+    "1_to_0": {
+      "pixels": 36539,
+      "median_post_model_score": 0.6201430559158325,
+      "median_paired_model_score": 0.039637491106987,
+      "median_vv_change_db": -2.9255638122558594,
+      "median_vh_change_db": 0.6233139038085938
+    },
+    "1_to_1": {
+      "pixels": 14097,
+      "median_post_model_score": 0.8473429679870605,
+      "median_paired_model_score": 0.7638669013977051,
+      "median_vv_change_db": -3.5276756286621094,
+      "median_vh_change_db": -0.6402606964111328
+    }
+  },
+  "evidence_sha256": {
+    "data/test_labels.npz": "b30f2542b4e3943c2c865621d3fffc6c9d1b8ea9564667d8b9421438b9e390a7",
+    "data/tiles.npz": "0f1b590a21a00d7792898d0f6e68f04ddf29897d571c72e09e45951333f50702",
+    "data/receipt.json": "eccff7ff9c011c74db45d534d46a8ae48a79e2fa1624d931709cdb87342bb499",
+    "baselines/test_predictions.npz": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+    "results/test_scores.csv": "8c066a1ed2f2b81b65e4881e0a6b7f2210c1737f30f8fb675b6dc8c173ac914e"
+  }
+}

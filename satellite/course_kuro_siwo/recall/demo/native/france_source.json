@@ -1,0 +1,27 @@
+{
+  "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+  "shard": "test_GRD/shard-00003.tar",
+  "metadata": {
+    "event": "492",
+    "tile_id": "cc282269-907b-5d6b-b3d7-99e82cfb8001",
+    "shard": "test_GRD/shard-00003.tar",
+    "grid_id": "cc282269-907b-5d6b-b3d7-99e82cfb8001",
+    "event_date": "2021-01-01",
+    "aoi": "1",
+    "before_product": "sec1",
+    "before_date": "2020-07-30",
+    "after_date": "2021-01-02",
+    "geom_3857": "POLYGON ((-149985 5388535, -149985 5390775, -147745 5390775, -147745 5388535, -149985 5388535))",
+    "prefix": "000000",
+    "start": 0
+  },
+  "byte_range": [
+    0,
+    1820159
+  ],
+  "range_sha256": "8a015787df7676944d4c81ddb1310a1faeec7426fc0fa210e039005c67d154c9",
+  "input_sha256": {
+    "france_before_vv_vh.tif": "08f657d626b86e1bc27524631e47320d792da2314d82e6f88ef96f5a8de0d0bf",
+    "france_after_vv_vh.tif": "0add1de4bf59d2c524ff1d3baeb08077a8251d4422fee6b4ce14e23cfbb6e41a"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "question": "At a validation-selected flood recall target, how do the six frozen Kuro Siwo radar models trade missed flooding against false alarms on land and permanent water?",
+  "target_recall": 0.8,
+  "selection_metric": "Equal-event mean recall over original validation activations with at least one labeled flood cell. Choose the highest finite score threshold attaining the target; a score exactly at the threshold counts as flood.",
+  "models": "Use the six existing fitted models and their original preprocessing. Re-select only their score cutoffs.",
+  "test_cohort": "Use only activations and tile IDs absent from the original training, validation and test archives. Freeze the sample from activation, image-date and range metadata. Scores are based on bounded tiles sampled within each completely held-out activation.",
+  "test_reporting": "Report independently achieved equal-event and pooled recall, per-event flood IoU, missed flood counts, land false positives and permanent-water false positives. Average event recall and IoU over reference-positive events. All valid land and permanent-water cells count in their corresponding pooled rates. Use all six cutoffs as frozen.",
+  "original_australia": "Use the original activation 562 test only to explain the previous overlap and recall drop. It does not enter threshold selection or the fresh comparison."
+}

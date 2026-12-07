@@ -1,0 +1,167 @@
+{
+  "created_utc": "2026-11-30T13:05:46.820214+00:00",
+  "source": "https://huggingface.co/datasets/orion-ai-lab/Kuro-Siwo-Webdataset/resolve/e8e61b7b1254b04bfa2b5e26d43db90cb86b5004/",
+  "revision": "e8e61b7b1254b04bfa2b5e26d43db90cb86b5004",
+  "original_receipt_sha256": "eccff7ff9c011c74db45d534d46a8ae48a79e2fa1624d931709cdb87342bb499",
+  "inventory_sha256": "e7147718c9de0a7ae1ce7b7afe928e7380372a658dd00afd62aaa0a65482e2b2",
+  "extra_probes_sha256": "ac30b0936d0257d76a7b32a77705f693c993094c0ab58caf491e1702d61ac1dc",
+  "selection_rule": "Exclude every original activation and grid ID. Locate published unused activations using dates and metadata-only archive probes. Choose one or two separated fixed windows for each. Select at most 16 dated tiles per activation by an independent SHA-256 ordering of tile UUIDs, without looking at label proportions. Every arm uses the same cohort.",
+  "fresh_activations": {
+    "130": "Myanmar",
+    "267": "Lithuania",
+    "273": "Albania",
+    "417": "Portugal",
+    "421": "France",
+    "427": "Sweden",
+    "492": "France",
+    "496": "Italy",
+    "497": "Germany",
+    "498": "France",
+    "518": "Belgium",
+    "555": "Spain",
+    "567": "Australia",
+    "1111006": "Madagascar",
+    "1111010": "Peru"
+  },
+  "original_activations_excluded": [
+    "118",
+    "147",
+    "174",
+    "205",
+    "275",
+    "277",
+    "279",
+    "321",
+    "324",
+    "411",
+    "437",
+    "445",
+    "470",
+    "502",
+    "520",
+    "554",
+    "559",
+    "561",
+    "562",
+    "1111002",
+    "1111003",
+    "1111004",
+    "1111005",
+    "1111007",
+    "1111008",
+    "1111009",
+    "1111011",
+    "1111013"
+  ],
+  "official_activations_without_paired_anchor": [
+    "514"
+  ],
+  "max_tiles_per_activation": 16,
+  "range_requests": [
+    {
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 858625024,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 5444666880,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 6316033024,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 8117044736,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 9046623232,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 10850602496,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00002.tar",
+      "offset": 7195891200,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00002.tar",
+      "offset": 10850541056,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 0,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 203736064,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 426886656,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 863481344,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 1733634560,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 4743728640,
+      "length": 23662080
+    },
+    {
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 2664439296,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 7194110464,
+      "length": 23662080
+    },
+    {
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 3594022400,
+      "length": 23662080
+    },
+    {
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1733645312,
+      "length": 38223360
+    },
+    {
+      "shard": "test_GRD/shard-00005.tar",
+      "offset": 3589167104,
+      "length": 38223360
+    },
+    {
+      "shard": "train_GRD/shard-00002.tar",
+      "offset": 10850606592,
+      "length": 23662080
+    },
+    {
+      "shard": "train_GRD/shard-00003.tar",
+      "offset": 0,
+      "length": 23662080
+    }
+  ]
+}

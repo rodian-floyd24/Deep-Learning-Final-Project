@@ -1,0 +1,11 @@
+# Fresh radar evaluation cohort
+
+This cohort contains 234 paired Sentinel-1 tiles across 15 Kuro Siwo flood activations that did not appear in the original project’s training, validation, or test set. There are 16 sampled tiles per activation, with 10 in the Italy activation. These are fresh events for the fitted models. They come from Kuro Siwo’s broader catalogue and are distinct from the ten events in the original study’s official test split. [Kuro Siwo dataset and fields](https://huggingface.co/datasets/orion-ai-lab/Kuro-Siwo-Webdataset)
+
+We started with the pinned original activation inventory, excluded original activation and grid IDs, and added metadata-only byte probes around missing activations. The available archive windows identified dated before-and-after pairs in 15 of 16 unused activations. The bounded search did not locate activation 514 (Guyana). Before decoding annotation arrays, we froze the byte windows and used a stable hash of eligible tile IDs to choose up to 16 per activation. [Frozen window plan](plan.json) · [Selected tile roster](roster.json)
+
+Every arm uses the same 112×112 pixels. The shared preprocessing converts linear GRD power to dB and averages common before-and-after support in aligned 2×2 blocks. For each of the four bands, this gives before VV, before VH, after VV, and after VH. The original conservative chronology is enforced: the selected before scene date is strictly before the flood day, and the after scene is on or after that day.
+
+The imagery and label archives are separate. The labels use −1 for ignored cells, 0 for land, 1 for permanent water, and 2 for flooded land. The acquisition integrity check verifies file fingerprints and checks event, tile, and exact geometry–acquisition-date separation from the original study. It hashes the label archive without examining values. [Data receipt](receipt.json) · [Integrity check](qa.json)
+
+The source script is `recall/acquire_fresh.py`. From the original study directory, use its `plan` command for a new data directory and its `sample` command to reproduce this sample from the frozen plan. The original source revision, event metadata, byte ranges and sample hashes are preserved in the receipts.

@@ -1,0 +1,110 @@
+[
+  {
+    "shard": "test_GRD/shard-00000.tar",
+    "offset": 871825408,
+    "tiles": [
+      {
+        "event": "130",
+        "grid_id": "516225ac-22e1-5942-afdb-29e60f759c82",
+        "event_date": "2015-08-01",
+        "aoi": "6",
+        "before_product": "sec1",
+        "before_date": "2015-04-22",
+        "after_date": "2015-09-13",
+        "geom_3857": "POLYGON ((10536795 1927165, 10536795 1929405, 10539035 1929405, 10539035 1927165, 10536795 1927165))",
+        "prefix": "000479",
+        "start": 871366144
+      }
+    ]
+  },
+  {
+    "shard": "test_GRD/shard-00000.tar",
+    "offset": 6329238016,
+    "tiles": [
+      {
+        "event": "273",
+        "grid_id": "a548a650-0343-5246-a16a-a772470cc524",
+        "event_date": "2018-03-10",
+        "aoi": "2",
+        "before_product": "sec1",
+        "before_date": "2017-08-20",
+        "after_date": "2018-03-11",
+        "geom_3857": "POLYGON ((2154255 5155605, 2154255 5157845, 2156495 5157845, 2156495 5155605, 2154255 5155605))",
+        "prefix": "003479",
+        "start": 6328774144
+      }
+    ]
+  },
+  {
+    "shard": "test_GRD/shard-00003.tar",
+    "offset": 871827968,
+    "tiles": [
+      {
+        "event": "497",
+        "grid_id": "854077e1-8855-5e7e-b9c6-929b3a7690b1",
+        "event_date": "2021-02-01",
+        "aoi": "1",
+        "before_product": "sec1",
+        "before_date": "2021-01-22",
+        "after_date": "2021-02-03",
+        "geom_3857": "POLYGON ((699995 6767895, 699995 6770135, 702235 6770135, 702235 6767895, 699995 6767895))",
+        "prefix": "000479",
+        "start": 871368704
+      }
+    ]
+  },
+  {
+    "shard": "test_GRD/shard-00003.tar",
+    "offset": 435234304,
+    "tiles": [
+      {
+        "event": "497",
+        "grid_id": "2bd32f7f-8f99-56fa-8c0f-048c0ac540b9",
+        "event_date": "2021-02-01",
+        "aoi": "1",
+        "before_product": "sec1",
+        "before_date": "2021-01-22",
+        "after_date": "2021-02-03",
+        "geom_3857": "POLYGON ((776155 6624535, 776155 6626775, 778395 6626775, 778395 6624535, 776155 6624535))",
+        "prefix": "000239",
+        "start": 434774016
+      }
+    ]
+  },
+  {
+    "shard": "test_GRD/shard-00003.tar",
+    "offset": 216936960,
+    "tiles": [
+      {
+        "event": "496",
+        "grid_id": "f0ae3cae-4cc0-50fb-857d-ddd9a8b1bdd4",
+        "event_date": "2021-01-26",
+        "aoi": "1",
+        "before_product": "sec1",
+        "before_date": "2021-01-15",
+        "after_date": "2021-01-27",
+        "geom_3857": "POLYGON ((1422685 5227715, 1422685 5229955, 1424925 5229955, 1424925 5227715, 1422685 5227715))",
+        "prefix": "000119",
+        "start": 216477184
+      }
+    ]
+  },
+  {
+    "shard": "test_GRD/shard-00003.tar",
+    "offset": 871827968,
+    "tiles": [
+      {
+        "event": "497",
+        "grid_id": "854077e1-8855-5e7e-b9c6-929b3a7690b1",
+        "event_date": "2021-02-01",
+        "aoi": "1",
+        "before_product": "sec1",
+        "before_date": "2021-01-22",
+        "after_date": "2021-02-03",
+        "geom_3857": "POLYGON ((699995 6767895, 699995 6770135, 702235 6770135, 702235 6767895, 699995 6767895))",
+        "prefix": "000479",
+        "start": 871368704
+      }
+    ]
+  }
+]
