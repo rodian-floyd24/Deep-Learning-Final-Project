@@ -1,0 +1,212 @@
+[
+  {
+    "candidate_id": "M01",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.0,
+    "learning_rate": 0.0003,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M01_seed42.pt",
+    "best_validation_rmse": 67430.93264728045,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "e28a00c76948ebecd48c958f83cc4c45e6f5665c1a819f3390bbe1fb3633deaa",
+    "failure_reason": null,
+    "fit_seconds": 26.299321446800604
+  },
+  {
+    "candidate_id": "M02",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.0,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M02_seed42.pt",
+    "best_validation_rmse": 72728.44618980798,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "8143609694eac3d3b23c08526658b1cacc3da717ec97b92b88a1fb0938039c57",
+    "failure_reason": null,
+    "fit_seconds": 25.019715817878023
+  },
+  {
+    "candidate_id": "M03",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.0003,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M03_seed42.pt",
+    "best_validation_rmse": 67365.61186185291,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+    "failure_reason": null,
+    "fit_seconds": 18.46975535294041
+  },
+  {
+    "candidate_id": "M04",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M04_seed42.pt",
+    "best_validation_rmse": 72033.12248154315,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "191069dec8651cc8fbfd9699ffa0140b9737649e5848b31102112d2c5d475d2c",
+    "failure_reason": null,
+    "fit_seconds": 44.03056904813275
+  },
+  {
+    "candidate_id": "M05",
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.0,
+    "learning_rate": 0.0003,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 9537,
+    "model_path": "checkpoints/M05_seed42.pt",
+    "best_validation_rmse": 72115.72760026473,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "053717bf1d64427687a0f6f3a8a0342c74b2e061288b09da04ad997745d7ce76",
+    "failure_reason": null,
+    "fit_seconds": 80.72297506104223
+  },
+  {
+    "candidate_id": "M06",
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.0,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 9537,
+    "model_path": "checkpoints/M06_seed42.pt",
+    "best_validation_rmse": 79136.1678404812,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "c6a7efbcdb388a1bb9ac92017d82664390f27183351f95b14c527aadf21ade37",
+    "failure_reason": null,
+    "fit_seconds": 27.91758016892709
+  },
+  {
+    "candidate_id": "M07",
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.0003,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 9537,
+    "model_path": "checkpoints/M07_seed42.pt",
+    "best_validation_rmse": 70951.51229458548,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "ddaafc2cf909f2ae8e32d3df8a3e2476ddea1ce21c51c1179d2523d616634472",
+    "failure_reason": null,
+    "fit_seconds": 26.385165143059567
+  },
+  {
+    "candidate_id": "M08",
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "role": "selection",
+    "parameter_count": 9537,
+    "model_path": "checkpoints/M08_seed42.pt",
+    "best_validation_rmse": 78479.28347245477,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "6f09f471c7a76a24089526e70f642693861fcef68a663eff5031388e399ef3ce",
+    "failure_reason": null,
+    "fit_seconds": 40.273273850092664
+  },
+  {
+    "candidate_id": "M03",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.0003,
+    "seed": 43,
+    "role": "sensitivity",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M03_seed43.pt",
+    "best_validation_rmse": 67819.24548446963,
+    "best_epoch": 1,
+    "epochs": 13,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "15dc34656db39176b0035d93e1bda61d51c24afd2b386203bf07ed2d3cda7a23",
+    "failure_reason": null,
+    "fit_seconds": 22.486055857967585
+  },
+  {
+    "candidate_id": "M03",
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.15,
+    "learning_rate": 0.0003,
+    "seed": 44,
+    "role": "sensitivity",
+    "parameter_count": 1281,
+    "model_path": "checkpoints/M03_seed44.pt",
+    "best_validation_rmse": 67797.61596079227,
+    "best_epoch": 2,
+    "epochs": 14,
+    "status": "eligible",
+    "stop_reason": "patience",
+    "checkpoint_sha256": "efa29fed7f738380bf343ce0d6abe2f208d966765f75feb23453e4a9aeaf76d6",
+    "failure_reason": null,
+    "fit_seconds": 28.002936114091426
+  }
+]

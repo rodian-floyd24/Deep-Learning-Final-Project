@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "test_evaluated": true,
+  "completed_utc": "2026-11-25T12:30:31.184972+00:00",
+  "binding": {
+    "release_sha256": "6c77c73be7fdbf45a03d6ea038aba641bb1a20399682ef3f61c2d6f234237dc1",
+    "benchmark_freeze_sha256": "8728c4b26325dc07d733eedaa39d3b5fad962d299b167a1bf7810cfd1c86b403",
+    "neural_freeze_sha256": "baaf4e16b1553cb9b8f91059e79d4dfebe82c953a11a77d34591a2114f31e32b",
+    "neural_weights_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+    "neural_prediction_sha256": "1df5b4d55409e43b9ed32f8a664ec09485f81a1e912bf408a3307b94c057ba11",
+    "neural_predict_seconds": 0.03206653706729412,
+    "output_dir": "/Users/raymond/Downloads/stats modeling/FEMA_NFIP_Section_1/section4/runs/neural_01/final",
+    "test_ids_sha256": "7023671510bcfb86bc009f9ea598f1f8ffceb92bc4c9e8bf7bc259dd325c9edd",
+    "test_targets_sha256": "fdb0d297be9617e9ba515359594181fc65ad3426c6f0b785a3e6111c69cb0f7a",
+    "neural_schema_sha256": "6a271f6b70d398d24822c6e7279d71ae66601bb2345058c15f6bb34030bdc3c4",
+    "classical_schema_sha256": "6d56cb4e77b0b3761bc0374e96b2d5b2e3fbed66dc7449bdcffb246c446e1ac5",
+    "section4_prediction_sha256": "4a8ecec33a998d111938d5c1b137638af6044c22bb3a270568f9b8eecf6427e1",
+    "test_inference_report_sha256": "0bdb0f2b8b49cabcd4c3ef14b5ec24525a358175bce35483253aa9d4a83a5a71",
+    "validation_replay_sha256": "9aa70196d385247cfff4224b3984b2cdcabb5a9edd1165b2d2caa5e019a2a8cd",
+    "scoring_code_sha256": {
+      "section4/final_evaluation.py": "da0da823f678a3c3afc191d7799bcc36ef3edbab91f6ad0c0a86267e7a272259",
+      "section3/final_comparison.py": "f4f6390c2abff325402c58872a8d70cab75792816803cb1c5115d024ed0e9ffd",
+      "section3/benchmark_models.py": "aabc84c51a0275c7597ebbb0ec822f81a7dcafd582c9c08b89aef284a570bf76",
+      "section3/data_access.py": "a616b423697a56af6392a26c9565cdce64ea26d6829688a3fae34ea8ae58a023",
+      "section3/release_contract.py": "fbdde06367d795cbaee5ee2cc338fae10641005b0497ebdf396408ffac3649a8",
+      "section4/neural.py": "f0003b251277fa921495ca71d0a2624207b73ccabc37a470d70d96429ba5ec6c"
+    },
+    "test_rows": 46414,
+    "cpu_threads_per_model": 1,
+    "benchmark_estimator_sha256": {
+      "OLS": "b97874c60d678e6a98a4969b55d2ff9a2c53fe0e55d6977dfc25c2251b6a75a3",
+      "Gamma": "c4e4d7826f8e7bc7ae0ce5e8be3706cab7c1fb1db3e19cfb6d563be9d4345719"
+    }
+  },
+  "projection": "maximum(0, finite raw 2025-dollar prediction)",
+  "neural_prediction_source": "Externally supplied forecasts bound to the frozen weight and forecast digests",
+  "output_sha256": {
+    "final_scores.csv": "145e595bb9a64dfc660e607cd607cf99d4ab372277d7e7230ae2fb3e70c1f3e1",
+    "final_tails.csv": "4c6634abe7931bcf3a6010ee2f6afe1f7239eeb935f526ce53d94c5777af3300"
+  }
+}

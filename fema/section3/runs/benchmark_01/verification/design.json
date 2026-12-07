@@ -1,0 +1,10 @@
+{
+  "training_rows": 98832,
+  "classical_columns": 108,
+  "columns_with_intercept": 109,
+  "rank_with_intercept": 109,
+  "condition_number_with_intercept": 232.00251472731256,
+  "gram_eigenvalue_tolerance": 4.593841038840027e-06,
+  "constant_input_columns": [],
+  "method": "Square root of the spectral condition number of the float64 training Gram matrix including intercept."
+}

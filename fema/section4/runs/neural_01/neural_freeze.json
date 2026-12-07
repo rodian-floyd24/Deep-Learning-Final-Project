@@ -1,0 +1,504 @@
+{
+  "frozen_utc": "2026-11-25T12:30:15.354371+00:00",
+  "fit_partition": "train",
+  "selection_partition": "validation",
+  "test_evaluated": false,
+  "neural_columns": 115,
+  "release_sha256": "6c77c73be7fdbf45a03d6ea038aba641bb1a20399682ef3f61c2d6f234237dc1",
+  "benchmark_freeze_sha256": "8728c4b26325dc07d733eedaa39d3b5fad962d299b167a1bf7810cfd1c86b403",
+  "receipt_sha256": "5f2cab824187d2580c3c0600028182a518a192b1091be34cbda99c2bb63a2917",
+  "model_path": "winner.pt",
+  "model_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+  "selected_candidate_id": "M03",
+  "selected_checkpoint_epoch": 1,
+  "architecture": {
+    "input": 115,
+    "hidden": [
+      10,
+      10
+    ],
+    "activation": "ReLU",
+    "dropout_after_each_hidden": 0.15,
+    "output": "one linear scalar"
+  },
+  "hyperparameters": {
+    "optimizer": "Adam",
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0,
+    "batch_size": 256,
+    "patience": 12,
+    "n_epochs_max": 150,
+    "loss": "unweighted MSE on y / training_mean",
+    "learning_rate": 0.0003,
+    "hidden": [
+      10,
+      10
+    ],
+    "dropout": 0.15
+  },
+  "seed_policy": {
+    "selection": [
+      42
+    ],
+    "sensitivity": [
+      43,
+      44
+    ],
+    "final": 42,
+    "policy": "Python, NumPy, torch CPU initializer/dropout RNG and independent CPU shuffle generator all seeded with fit seed."
+  },
+  "stopping_procedure": "strict decrease in full-precision projected validation dollar RMSE; earliest tie",
+  "selection_decision": "minimum unrounded best validation RMSE, then fewer parameters, then candidate ID",
+  "target_scale": 52314.43656763336,
+  "unit": "2025 USD",
+  "projection": "finite raw dollars = training mean times linear output; scored dollars = maximum(0, raw)",
+  "training_seconds": 18.46975535294041,
+  "search_seconds": 289.11835588887334,
+  "parameter_count": 1281,
+  "validation_metrics": {
+    "rmse": 67365.61186185291,
+    "mae": 43693.19439807354,
+    "r2": 0.07151243461900347,
+    "bias": 5122.965409416787,
+    "aggregate_ratio": 1.1084882524704378,
+    "observed_total": 368562900.682667,
+    "predicted_total": 408547645.70316505,
+    "negative_fraction": 0.0,
+    "raw_minimum": 2377.69436245876
+  },
+  "ordered_neural_features": [
+    "building_age_standardized",
+    "coverage_2025_log1p_standardized",
+    "building_age_missing",
+    "occupancy_group_nonresidential",
+    "occupancy_group_residential",
+    "ratedFloodZone_A",
+    "ratedFloodZone_A01",
+    "ratedFloodZone_A02",
+    "ratedFloodZone_A03",
+    "ratedFloodZone_A04",
+    "ratedFloodZone_A05",
+    "ratedFloodZone_A06",
+    "ratedFloodZone_A07",
+    "ratedFloodZone_A08",
+    "ratedFloodZone_A09",
+    "ratedFloodZone_A10",
+    "ratedFloodZone_A11",
+    "ratedFloodZone_A12",
+    "ratedFloodZone_A13",
+    "ratedFloodZone_A14",
+    "ratedFloodZone_A15",
+    "ratedFloodZone_A17",
+    "ratedFloodZone_AE",
+    "ratedFloodZone_AH",
+    "ratedFloodZone_AHB",
+    "ratedFloodZone_AO",
+    "ratedFloodZone_AOB",
+    "ratedFloodZone_B",
+    "ratedFloodZone_C",
+    "ratedFloodZone_V08",
+    "ratedFloodZone_V09",
+    "ratedFloodZone_V10",
+    "ratedFloodZone_V11",
+    "ratedFloodZone_V12",
+    "ratedFloodZone_V13",
+    "ratedFloodZone_V14",
+    "ratedFloodZone_V16",
+    "ratedFloodZone_V17",
+    "ratedFloodZone_V19",
+    "ratedFloodZone_V20",
+    "ratedFloodZone_VE",
+    "ratedFloodZone_X",
+    "ratedFloodZone___MISSING__",
+    "ratedFloodZone___RARE__",
+    "countyCode_12001",
+    "countyCode_12003",
+    "countyCode_12005",
+    "countyCode_12007",
+    "countyCode_12009",
+    "countyCode_12011",
+    "countyCode_12015",
+    "countyCode_12017",
+    "countyCode_12019",
+    "countyCode_12021",
+    "countyCode_12023",
+    "countyCode_12027",
+    "countyCode_12029",
+    "countyCode_12031",
+    "countyCode_12033",
+    "countyCode_12035",
+    "countyCode_12037",
+    "countyCode_12041",
+    "countyCode_12045",
+    "countyCode_12053",
+    "countyCode_12055",
+    "countyCode_12057",
+    "countyCode_12061",
+    "countyCode_12067",
+    "countyCode_12069",
+    "countyCode_12071",
+    "countyCode_12073",
+    "countyCode_12075",
+    "countyCode_12081",
+    "countyCode_12083",
+    "countyCode_12085",
+    "countyCode_12086",
+    "countyCode_12087",
+    "countyCode_12089",
+    "countyCode_12091",
+    "countyCode_12093",
+    "countyCode_12095",
+    "countyCode_12097",
+    "countyCode_12099",
+    "countyCode_12101",
+    "countyCode_12103",
+    "countyCode_12105",
+    "countyCode_12107",
+    "countyCode_12109",
+    "countyCode_12111",
+    "countyCode_12113",
+    "countyCode_12115",
+    "countyCode_12117",
+    "countyCode_12121",
+    "countyCode_12123",
+    "countyCode_12127",
+    "countyCode_12129",
+    "countyCode_12131",
+    "countyCode___MISSING__",
+    "countyCode___RARE__",
+    "numberOfFloorsInTheInsuredBuilding_1",
+    "numberOfFloorsInTheInsuredBuilding_2",
+    "numberOfFloorsInTheInsuredBuilding_3",
+    "numberOfFloorsInTheInsuredBuilding_4",
+    "numberOfFloorsInTheInsuredBuilding_5",
+    "numberOfFloorsInTheInsuredBuilding___MISSING__",
+    "numberOfFloorsInTheInsuredBuilding___RARE__",
+    "elevatedBuildingIndicator_False",
+    "elevatedBuildingIndicator_True",
+    "basementEnclosureCrawlspaceType_0",
+    "basementEnclosureCrawlspaceType_1",
+    "basementEnclosureCrawlspaceType_2",
+    "basementEnclosureCrawlspaceType_4",
+    "basementEnclosureCrawlspaceType___MISSING__",
+    "postFIRMConstructionIndicator_False",
+    "postFIRMConstructionIndicator_True"
+  ],
+  "ordered_classical_features": [
+    "building_age_standardized",
+    "coverage_2025_log1p_standardized",
+    "building_age_missing",
+    "occupancy_group_nonresidential",
+    "ratedFloodZone_A",
+    "ratedFloodZone_A01",
+    "ratedFloodZone_A02",
+    "ratedFloodZone_A03",
+    "ratedFloodZone_A04",
+    "ratedFloodZone_A05",
+    "ratedFloodZone_A06",
+    "ratedFloodZone_A07",
+    "ratedFloodZone_A08",
+    "ratedFloodZone_A09",
+    "ratedFloodZone_A10",
+    "ratedFloodZone_A11",
+    "ratedFloodZone_A12",
+    "ratedFloodZone_A13",
+    "ratedFloodZone_A14",
+    "ratedFloodZone_A15",
+    "ratedFloodZone_A17",
+    "ratedFloodZone_AH",
+    "ratedFloodZone_AHB",
+    "ratedFloodZone_AO",
+    "ratedFloodZone_AOB",
+    "ratedFloodZone_B",
+    "ratedFloodZone_C",
+    "ratedFloodZone_V08",
+    "ratedFloodZone_V09",
+    "ratedFloodZone_V10",
+    "ratedFloodZone_V11",
+    "ratedFloodZone_V12",
+    "ratedFloodZone_V13",
+    "ratedFloodZone_V14",
+    "ratedFloodZone_V16",
+    "ratedFloodZone_V17",
+    "ratedFloodZone_V19",
+    "ratedFloodZone_V20",
+    "ratedFloodZone_VE",
+    "ratedFloodZone_X",
+    "ratedFloodZone___MISSING__",
+    "ratedFloodZone___RARE__",
+    "countyCode_12001",
+    "countyCode_12003",
+    "countyCode_12005",
+    "countyCode_12007",
+    "countyCode_12009",
+    "countyCode_12011",
+    "countyCode_12015",
+    "countyCode_12017",
+    "countyCode_12019",
+    "countyCode_12021",
+    "countyCode_12023",
+    "countyCode_12027",
+    "countyCode_12029",
+    "countyCode_12031",
+    "countyCode_12033",
+    "countyCode_12035",
+    "countyCode_12037",
+    "countyCode_12041",
+    "countyCode_12045",
+    "countyCode_12053",
+    "countyCode_12055",
+    "countyCode_12057",
+    "countyCode_12061",
+    "countyCode_12067",
+    "countyCode_12069",
+    "countyCode_12071",
+    "countyCode_12073",
+    "countyCode_12075",
+    "countyCode_12081",
+    "countyCode_12083",
+    "countyCode_12085",
+    "countyCode_12087",
+    "countyCode_12089",
+    "countyCode_12091",
+    "countyCode_12093",
+    "countyCode_12095",
+    "countyCode_12097",
+    "countyCode_12099",
+    "countyCode_12101",
+    "countyCode_12103",
+    "countyCode_12105",
+    "countyCode_12107",
+    "countyCode_12109",
+    "countyCode_12111",
+    "countyCode_12113",
+    "countyCode_12115",
+    "countyCode_12117",
+    "countyCode_12121",
+    "countyCode_12123",
+    "countyCode_12127",
+    "countyCode_12129",
+    "countyCode_12131",
+    "countyCode___MISSING__",
+    "countyCode___RARE__",
+    "numberOfFloorsInTheInsuredBuilding_2",
+    "numberOfFloorsInTheInsuredBuilding_3",
+    "numberOfFloorsInTheInsuredBuilding_4",
+    "numberOfFloorsInTheInsuredBuilding_5",
+    "numberOfFloorsInTheInsuredBuilding___MISSING__",
+    "numberOfFloorsInTheInsuredBuilding___RARE__",
+    "elevatedBuildingIndicator_True",
+    "basementEnclosureCrawlspaceType_1",
+    "basementEnclosureCrawlspaceType_2",
+    "basementEnclosureCrawlspaceType_4",
+    "basementEnclosureCrawlspaceType___MISSING__",
+    "postFIRMConstructionIndicator_True"
+  ],
+  "schema_hashes": {
+    "output_schema.csv": "6a271f6b70d398d24822c6e7279d71ae66601bb2345058c15f6bb34030bdc3c4",
+    "classical_output_schema.csv": "6d56cb4e77b0b3761bc0374e96b2d5b2e3fbed66dc7449bdcffb246c446e1ac5"
+  },
+  "release_file_manifest_sha256": "b1ed82ed246e67e40efb128d6953720e4a54a630c7607b28d64bfebfc3392019",
+  "test_feature_sha256": "13b7746381f4e6dbb1517ca1cda4364ff814f44604fe7ab030fc981e58369929",
+  "ordered_id_references": {
+    "train": {
+      "path": "data/processed/id_train.npy",
+      "sha256": "96a6c539629f3afdc3b3411671f026fb85f7dc04432bdb4aed330278f11688ea"
+    },
+    "validation": {
+      "path": "data/processed/id_validation.npy",
+      "sha256": "0a06f1bb5afb3831c66583b7ed2462e3619a9c686afc90acef524347ed39bf07"
+    },
+    "test": {
+      "path": "data/processed/id_test.npy",
+      "sha256": "7023671510bcfb86bc009f9ea598f1f8ffceb92bc4c9e8bf7bc259dd325c9edd"
+    }
+  },
+  "benchmark_model_sha256": {
+    "B1": "b97874c60d678e6a98a4969b55d2ff9a2c53fe0e55d6977dfc25c2251b6a75a3",
+    "B3": "c4e4d7826f8e7bc7ae0ce5e8be3706cab7c1fb1db3e19cfb6d563be9d4345719"
+  },
+  "tail_thresholds": {
+    "training_n": 98832,
+    "p90": 125174.16033874695,
+    "p99": 426075.96611964,
+    "quantile_method": "linear",
+    "unit": "2025 USD",
+    "lower_boundary": "inclusive",
+    "upper_boundary": "exclusive"
+  },
+  "calibration_edges": {
+    "MLP": [
+      {
+        "lower_inclusive": null,
+        "upper_exclusive": 31666.471502243574
+      },
+      {
+        "lower_inclusive": 31666.471502243574,
+        "upper_exclusive": 39326.943863097156
+      },
+      {
+        "lower_inclusive": 39326.943863097156,
+        "upper_exclusive": 44310.82994998699
+      },
+      {
+        "lower_inclusive": 44310.82994998699,
+        "upper_exclusive": 48225.6655644627
+      },
+      {
+        "lower_inclusive": 48225.6655644627,
+        "upper_exclusive": 51548.30202241257
+      },
+      {
+        "lower_inclusive": 51548.30202241257,
+        "upper_exclusive": 54389.48784394701
+      },
+      {
+        "lower_inclusive": 54389.48784394701,
+        "upper_exclusive": 57289.72270468327
+      },
+      {
+        "lower_inclusive": 57289.72270468327,
+        "upper_exclusive": 60592.46515248858
+      },
+      {
+        "lower_inclusive": 60592.46515248858,
+        "upper_exclusive": 65385.000796348446
+      },
+      {
+        "lower_inclusive": 65385.000796348446,
+        "upper_exclusive": null
+      }
+    ],
+    "OLS": [
+      {
+        "lower_inclusive": null,
+        "upper_exclusive": 1743.2222120043225
+      },
+      {
+        "lower_inclusive": 1743.2222120043225,
+        "upper_exclusive": 16215.967808136596
+      },
+      {
+        "lower_inclusive": 16215.967808136596,
+        "upper_exclusive": 26203.839106298776
+      },
+      {
+        "lower_inclusive": 26203.839106298776,
+        "upper_exclusive": 35614.93937361812
+      },
+      {
+        "lower_inclusive": 35614.93937361812,
+        "upper_exclusive": 45726.08162878612
+      },
+      {
+        "lower_inclusive": 45726.08162878612,
+        "upper_exclusive": 57589.04001374267
+      },
+      {
+        "lower_inclusive": 57589.04001374267,
+        "upper_exclusive": 70291.89560003238
+      },
+      {
+        "lower_inclusive": 70291.89560003238,
+        "upper_exclusive": 86826.61386086588
+      },
+      {
+        "lower_inclusive": 86826.61386086588,
+        "upper_exclusive": 111610.15537102151
+      },
+      {
+        "lower_inclusive": 111610.15537102151,
+        "upper_exclusive": null
+      }
+    ],
+    "Gamma": [
+      {
+        "lower_inclusive": null,
+        "upper_exclusive": 34239.62140005964
+      },
+      {
+        "lower_inclusive": 34239.62140005964,
+        "upper_exclusive": 39249.529945872084
+      },
+      {
+        "lower_inclusive": 39249.529945872084,
+        "upper_exclusive": 42111.99861992754
+      },
+      {
+        "lower_inclusive": 42111.99861992754,
+        "upper_exclusive": 44718.089555544146
+      },
+      {
+        "lower_inclusive": 44718.089555544146,
+        "upper_exclusive": 46892.4503660118
+      },
+      {
+        "lower_inclusive": 46892.4503660118,
+        "upper_exclusive": 48612.86706405093
+      },
+      {
+        "lower_inclusive": 48612.86706405093,
+        "upper_exclusive": 50532.42635836859
+      },
+      {
+        "lower_inclusive": 50532.42635836859,
+        "upper_exclusive": 52804.0245230548
+      },
+      {
+        "lower_inclusive": 52804.0245230548,
+        "upper_exclusive": 56358.9862279357
+      },
+      {
+        "lower_inclusive": 56358.9862279357,
+        "upper_exclusive": null
+      }
+    ]
+  },
+  "benchmark_cut_hashes": {
+    "tail_thresholds.json": "ccd0304bc5bbff8a75c5701be073cf25b707a34c1620e639cbfa5cfe99065d51",
+    "calibration_bins.csv": "9d11b3d1cbcf675406c5483bb842a4d7e645090e78f429f249913c7dadf7e856"
+  },
+  "development_file_sha256": {
+    "neural_config.json": "639e4fa9b27a0ce36a3f7c917b1c7926098eca9c60e0c7fcc5ded5e2533f4858",
+    "learning_history.csv": "e3964788702e9442900eec87e3bc6251d90968db4a1579de893563c0097941f1",
+    "fit_results.json": "3f4f77064b31180550ac3c71573d9c73367a356fdff3d68f2410757524e82386",
+    "selected.json": "b16db86e90329a4c29ee2348430b2fc5904fabd2086e43762c47622e43e8a0a5",
+    "seed_sensitivity.csv": "a099522151f10487285d5733f98aecaf01a913656b16f5b28eedf3b1a56fe9cc",
+    "validation_paired.parquet": "c44419c53c7126f3928233ccd4e94fb3a3e4da10a5fd89c82d75643a5379d98c",
+    "validation_replay.json": "9aa70196d385247cfff4224b3984b2cdcabb5a9edd1165b2d2caa5e019a2a8cd",
+    "predictions/train.parquet": "567e55b1254022dfae2607b3378f9e6998a25a93924f9ddf12cbcb4dd3710118",
+    "predictions/validation.parquet": "02849a94d17c919ed5c391d27f235912effd57694bc1c23d5d11909452a3a2d4",
+    "preflight.json": "df2ee5414e3cf6879ae674318b2addae62377d8f6cc812ad8531fdd1de4e7248",
+    "verification/prefreeze_tests.txt": "755fc02c127a968e9a8cc469f5d586fac0f56a9633fcf1ab4dd8d639f7cce7f8"
+  },
+  "scoring_code_sha256": {
+    "section4/final_evaluation.py": "da0da823f678a3c3afc191d7799bcc36ef3edbab91f6ad0c0a86267e7a272259",
+    "section3/final_comparison.py": "f4f6390c2abff325402c58872a8d70cab75792816803cb1c5115d024ed0e9ffd",
+    "section3/benchmark_models.py": "aabc84c51a0275c7597ebbb0ec822f81a7dcafd582c9c08b89aef284a570bf76",
+    "section3/data_access.py": "a616b423697a56af6392a26c9565cdce64ea26d6829688a3fae34ea8ae58a023",
+    "section3/release_contract.py": "fbdde06367d795cbaee5ee2cc338fae10641005b0497ebdf396408ffac3649a8",
+    "section3/benchmark_diagnostics.py": "65940f216179fa7fc96b40720d180a5b7a69bc8f02fcba49992c2222ac0df4ea",
+    "section4/neural.py": "f0003b251277fa921495ca71d0a2624207b73ccabc37a470d70d96429ba5ec6c",
+    "section4/freeze.py": "24c9705014520d7fb40bbe080517b84c70cb6b6651d87f5e493e18617f1142ce",
+    "section4/preflight.py": "dd90b882f46011791e786ade2907c70efc730bad521665c6eecbe4376d1e0f94",
+    "section4/train.py": "f6a7e932ee1d553d67be9f85bd7e08e594bc59a5fc26e5fc3626af7c74c13b95",
+    "section4/predict_test.py": "09c74ad39ba10f8ab4de25110f8ab1012f240dcfb61821964e80f16ec4e4faa2",
+    "section4/test_neural.py": "cfe6d15de191a64e2e5ca9463eb1306e516590df89563f303a8e68825a31600f",
+    "section4/test_final_evaluation.py": "b029a93741bfec0573ff771f193fe923e3014a6c7942eee23f0320195e336922"
+  },
+  "validation_replay": {
+    "status": "PASS",
+    "n": 7805,
+    "model_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+    "max_abs_difference_usd": 0.0,
+    "rtol": 1e-07,
+    "atol_dollars": 1e-05,
+    "elapsed_seconds": 0.042522137984633446,
+    "process_id": 90869,
+    "utc": "2026-11-25T12:30:14.307027+00:00"
+  }
+}

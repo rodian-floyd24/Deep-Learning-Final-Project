@@ -1,0 +1,15 @@
+{
+  "inference_seconds": 0.03206653706729412,
+  "model_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+  "predictions_sha256": "4a8ecec33a998d111938d5c1b137638af6044c22bb3a270568f9b8eecf6427e1",
+  "n": 46414,
+  "torch_threads": 1,
+  "scope": "CPU forward pass including batching and conversion to raw 2025 dollars.",
+  "release_root": "/Users/raymond/Downloads/stats modeling/FEMA_NFIP_Section_1/section3/inputs/FEMA_NFIP_Section_1_verified_modeling_artifacts",
+  "release_sha256": "6c77c73be7fdbf45a03d6ea038aba641bb1a20399682ef3f61c2d6f234237dc1",
+  "input_file_sha256": {
+    "data/processed/X_test.npy": "13b7746381f4e6dbb1517ca1cda4364ff814f44604fe7ab030fc981e58369929",
+    "data/processed/id_test.npy": "7023671510bcfb86bc009f9ea598f1f8ffceb92bc4c9e8bf7bc259dd325c9edd"
+  },
+  "neural_freeze_sha256": "baaf4e16b1553cb9b8f91059e79d4dfebe82c953a11a77d34591a2114f31e32b"
+}

@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "predictions_and_independent_metric_replays": [
+    {
+      "family": "B0",
+      "candidate_id": "B0-mean",
+      "split": "train",
+      "n": 98832,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B1",
+      "candidate_id": "B1-ols",
+      "split": "train",
+      "n": 98832,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B2",
+      "candidate_id": "B2-07",
+      "split": "train",
+      "n": 98832,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B3",
+      "candidate_id": "B3-04",
+      "split": "train",
+      "n": 98832,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B4",
+      "candidate_id": "B4-03",
+      "split": "train",
+      "n": 98832,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B0",
+      "candidate_id": "B0-mean",
+      "split": "validation",
+      "n": 7805,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B1",
+      "candidate_id": "B1-ols",
+      "split": "validation",
+      "n": 7805,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B2",
+      "candidate_id": "B2-07",
+      "split": "validation",
+      "n": 7805,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B3",
+      "candidate_id": "B3-04",
+      "split": "validation",
+      "n": 7805,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    },
+    {
+      "family": "B4",
+      "candidate_id": "B4-03",
+      "split": "validation",
+      "n": 7805,
+      "max_raw_replay_difference_usd": 0.0,
+      "max_projected_replay_difference_usd": 0.0
+    }
+  ],
+  "tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-06
+  },
+  "fit_id_digest": "108e02b552b19e7e2a3a7945665d0b64d6ba99c1aa1f98cb9153525ef349c9b0",
+  "training_fits_checked": 21,
+  "config_hash_preserved": true,
+  "approved_grid_attempted": true,
+  "selection_recomputed": true,
+  "split_and_target_alignment_checked": true,
+  "source_hashes_unchanged": true
+}

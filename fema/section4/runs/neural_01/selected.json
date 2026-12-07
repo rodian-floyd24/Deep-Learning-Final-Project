@@ -1,0 +1,37 @@
+{
+  "candidate_id": "M03",
+  "hidden": [
+    10,
+    10
+  ],
+  "dropout": 0.15,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "role": "selection",
+  "parameter_count": 1281,
+  "model_path": "winner.pt",
+  "best_validation_rmse": 67365.61186185291,
+  "best_epoch": 1,
+  "epochs": 13,
+  "status": "eligible",
+  "stop_reason": "patience",
+  "checkpoint_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+  "failure_reason": null,
+  "fit_seconds": 18.46975535294041,
+  "target_scale": 52314.43656763336,
+  "search_seconds": 289.11835588887334,
+  "sensitivity_seconds": 50.48899197205901,
+  "validation_metrics": {
+    "rmse": 67365.61186185291,
+    "mae": 43693.19439807354,
+    "r2": 0.07151243461900347,
+    "bias": 5122.965409416787,
+    "aggregate_ratio": 1.1084882524704378,
+    "observed_total": 368562900.682667,
+    "predicted_total": 408547645.70316505,
+    "negative_fraction": 0.0,
+    "raw_minimum": 2377.69436245876
+  },
+  "config_sha256": "639e4fa9b27a0ce36a3f7c917b1c7926098eca9c60e0c7fcc5ded5e2533f4858",
+  "validation_predictions_sha256": "02849a94d17c919ed5c391d27f235912effd57694bc1c23d5d11909452a3a2d4"
+}

@@ -1,0 +1,4 @@
+candidate_id,hidden,dropout,learning_rate,seed,role,parameter_count,model_path,best_validation_rmse,best_epoch,epochs,status,stop_reason,checkpoint_sha256,failure_reason,fit_seconds
+M03,"[10, 10]",0.15,0.0003,42,selection,1281,checkpoints/M03_seed42.pt,67365.61186185291,1,13,eligible,patience,05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e,,18.46975535294041
+M03,"[10, 10]",0.15,0.0003,43,sensitivity,1281,checkpoints/M03_seed43.pt,67819.24548446963,1,13,eligible,patience,15dc34656db39176b0035d93e1bda61d51c24afd2b386203bf07ed2d3cda7a23,,22.486055857967585
+M03,"[10, 10]",0.15,0.0003,44,sensitivity,1281,checkpoints/M03_seed44.pt,67797.61596079227,2,14,eligible,patience,efa29fed7f738380bf343ce0d6abe2f208d966765f75feb23453e4a9aeaf76d6,,28.002936114091426

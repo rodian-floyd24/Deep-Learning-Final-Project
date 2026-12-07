@@ -1,0 +1,9 @@
+{
+  "training_n": 98832,
+  "p90": 125174.16033874695,
+  "p99": 426075.96611964,
+  "quantile_method": "linear",
+  "unit": "2025 USD",
+  "lower_boundary": "inclusive",
+  "upper_boundary": "exclusive"
+}

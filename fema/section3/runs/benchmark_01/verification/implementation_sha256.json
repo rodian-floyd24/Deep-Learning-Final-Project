@@ -1,0 +1,16 @@
+{
+  "benchmark_diagnostics.py": "65940f216179fa7fc96b40720d180a5b7a69bc8f02fcba49992c2222ac0df4ea",
+  "benchmark_models.py": "aabc84c51a0275c7597ebbb0ec822f81a7dcafd582c9c08b89aef284a570bf76",
+  "benchmark_report.py": "b75b7361c288d36bea2bb9fa07a4d4190082ee21c9a3b32093b606edc9a6416e",
+  "check_saved_diagnostics.py": "bcd423cc102ee1d0c71e880f8b81ed6152a89646976b41a290fef7aae6c50b3b",
+  "data_access.py": "a616b423697a56af6392a26c9565cdce64ea26d6829688a3fae34ea8ae58a023",
+  "delivery.py": "6f5f7b91fb9afb7349e3b966122dc02317ad23de98a01cd25c0be5e1a391d7ce",
+  "experiment.py": "5a5ee63f97932fb1787703fb61b942925d640d0054871cb800342d88f0f3e89d",
+  "final_comparison.py": "f4f6390c2abff325402c58872a8d70cab75792816803cb1c5115d024ed0e9ffd",
+  "release_contract.py": "fbdde06367d795cbaee5ee2cc338fae10641005b0497ebdf396408ffac3649a8",
+  "run_benchmarks.py": "f583f9ae7e18313454c63325a1c03eb086537561179a8bb5be02ba5f519097e5",
+  "test_benchmark_diagnostics.py": "2f556aca84f84a5dfba013c93d70048cd9bb0dd6f289d2cc8b03d13ca48f1b9f",
+  "test_benchmark_models.py": "67a3f2c26cc61cbf0ec435d8bc4f83151be380b7bdac20607178d74271672527",
+  "test_data_access.py": "2bfbdd48f33baaade36eb1d0b005aeb9b1b03cf735b43f9f42da3efb8ec857c4",
+  "test_final_comparison.py": "42c09aa3ff3feebac94c15ebf355bc39c07d43b9e1951317100644c0f7754424"
+}

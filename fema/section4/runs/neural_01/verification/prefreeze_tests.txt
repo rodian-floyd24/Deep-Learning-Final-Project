@@ -1,0 +1,150 @@
+test_calibration_axis_contains_all_families_highest_bin (test_benchmark_diagnostics.TestDiagnosticTables.test_calibration_axis_contains_all_families_highest_bin) ... ok
+test_calibration_ties_constant_and_out_of_training_range (test_benchmark_diagnostics.TestDiagnosticTables.test_calibration_ties_constant_and_out_of_training_range) ... ok
+test_join_preserves_order_and_rejects_broken_keys_or_outcomes (test_benchmark_diagnostics.TestDiagnosticTables.test_join_preserves_order_and_rejects_broken_keys_or_outcomes) ... ok
+test_subgroups_missing_sparse_and_zero_error (test_benchmark_diagnostics.TestDiagnosticTables.test_subgroups_missing_sparse_and_zero_error) ... ok
+test_synthetic_render_and_tables_use_all_records (test_benchmark_diagnostics.TestDiagnosticTables.test_synthetic_render_and_tables_use_all_records) ... ok
+test_tail_boundaries_metrics_and_error_share (test_benchmark_diagnostics.TestDiagnosticTables.test_tail_boundaries_metrics_and_error_share) ... ok
+test_dummy_uses_training_mean_on_any_rows (test_benchmark_models.BenchmarkModelChecks.test_dummy_uses_training_mean_on_any_rows) ... ok
+test_gamma_inversion_and_portable_prediction (test_benchmark_models.BenchmarkModelChecks.test_gamma_inversion_and_portable_prediction) ... ok
+test_gamma_retries_convergence_only_at_the_declared_settings (test_benchmark_models.BenchmarkModelChecks.test_gamma_retries_convergence_only_at_the_declared_settings) ... ok
+test_nonfinite_and_undefined_are_explicit (test_benchmark_models.BenchmarkModelChecks.test_nonfinite_and_undefined_are_explicit) ... ok
+test_ridge_sample_penalty_and_unpenalized_intercept (test_benchmark_models.BenchmarkModelChecks.test_ridge_sample_penalty_and_unpenalized_intercept) ... ok
+test_selection_uses_full_precision_and_eligible_status (test_benchmark_models.BenchmarkModelChecks.test_selection_uses_full_precision_and_eligible_status) ... ok
+test_shared_projection_and_metrics_against_manual_scores (test_benchmark_models.BenchmarkModelChecks.test_shared_projection_and_metrics_against_manual_scores) ... ok
+test_development_loader_requests_only_two_partitions_and_preserves_missing_groups (test_data_access.DataBoundaries.test_development_loader_requests_only_two_partitions_and_preserves_missing_groups) ... ok
+test_fit_arguments_for_every_family_exclude_validation (test_data_access.DataBoundaries.test_fit_arguments_for_every_family_exclude_validation) ... B0: eligible (0.00s fitting)
+B1: eligible (0.00s fitting)
+B2: eligible (0.02s fitting)
+B3: eligible (0.01s fitting)
+B4: eligible (0.04s fitting)
+ok
+test_swapped_metadata_duplicate_id_and_target_are_rejected (test_data_access.DataBoundaries.test_swapped_metadata_duplicate_id_and_target_are_rejected) ... ok
+test_external_forecasts_require_exact_ids_order_and_finite_dollars (test_final_comparison.FinalComparisonChecks.test_external_forecasts_require_exact_ids_order_and_finite_dollars) ... ok
+test_frozen_thresholds_and_signed_errors (test_final_comparison.FinalComparisonChecks.test_frozen_thresholds_and_signed_errors) ... ok
+test_full_preflight_rejects_swapped_synthetic_target_file (test_final_comparison.FinalComparisonChecks.test_full_preflight_rejects_swapped_synthetic_target_file) ... ok
+test_neural_freeze_rejects_weight_tampering_test_selection_and_wrong_benchmark (test_final_comparison.FinalComparisonChecks.test_neural_freeze_rejects_weight_tampering_test_selection_and_wrong_benchmark) ... ok
+test_one_shot_can_resume_identical_failed_comparison_only (test_final_comparison.FinalComparisonChecks.test_one_shot_can_resume_identical_failed_comparison_only) ... ok
+test_selected_ols_scored_once_and_unavailable_ols_explicit (test_final_comparison.FinalComparisonChecks.test_selected_ols_scored_once_and_unavailable_ols_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 31.499s
+
+OK
+test_changed_feature_rows_and_forged_inference_receipt (test_final_evaluation.Section4FinalChecks.test_changed_feature_rows_and_forged_inference_receipt) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+ok
+test_forecast_pairing_and_shared_projection_fail_closed (test_final_evaluation.Section4FinalChecks.test_forecast_pairing_and_shared_projection_fail_closed) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+ok
+test_one_outcome_read_for_three_models_and_repeat_publication (test_final_evaluation.Section4FinalChecks.test_one_outcome_read_for_three_models_and_repeat_publication) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+ok
+test_paired_tampering_rejected_without_rescoring (test_final_evaluation.Section4FinalChecks.test_paired_tampering_rejected_without_rescoring) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/threadpoolctl.py:1226: RuntimeWarning: 
+Found Intel OpenMP ('libiomp') and LLVM OpenMP ('libomp') loaded at
+the same time. Both libraries are known to be incompatible and this
+can cause random crashes or deadlocks on Linux when loaded in the
+same Python program.
+Using threadpoolctl may cause crashes or deadlocks. For more
+information and possible workarounds, please see
+    https://github.com/joblib/threadpoolctl/blob/master/multiple_openmp.md
+
+  warnings.warn(msg, RuntimeWarning)
+ok
+test_architectures_and_parameter_counts (test_neural.NeuralChecks.test_architectures_and_parameter_counts) ... ok
+test_dollar_metrics_projection (test_neural.NeuralChecks.test_dollar_metrics_projection) ... ok
+test_partial_batch_seed_replay_and_tie_patience (test_neural.NeuralChecks.test_partial_batch_seed_replay_and_tie_patience) ... M03 seed 42, epoch 1: validation RMSE 21.87, best epoch 1
+M03 seed 42, epoch 2: validation RMSE 21.87, best epoch 1
+M03 seed 42, epoch 3: validation RMSE 21.87, best epoch 1
+M03 seed 42, epoch 1: validation RMSE 21.87, best epoch 1
+M03 seed 42, epoch 2: validation RMSE 21.87, best epoch 1
+M03 seed 42, epoch 3: validation RMSE 21.87, best epoch 1
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 11.804s
+
+OK

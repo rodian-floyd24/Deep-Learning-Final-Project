@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "n": 7805,
+  "model_sha256": "05e3a561d4b19eaf9502ae67c047910ad47a4fb953fe0e039037bbb4a3383a3e",
+  "max_abs_difference_usd": 0.0,
+  "rtol": 1e-07,
+  "atol_dollars": 1e-05,
+  "elapsed_seconds": 0.042522137984633446,
+  "process_id": 90869,
+  "utc": "2026-11-25T12:30:14.307027+00:00"
+}

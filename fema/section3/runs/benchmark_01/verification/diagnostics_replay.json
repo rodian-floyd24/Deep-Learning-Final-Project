@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "group_tail_and_calibration_rows_independently_checked": 331,
+  "families_checked": 5,
+  "training_p90": 125174.16033874695,
+  "training_p99": 426075.96611964
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "benchmark_freeze_sha256": "8728c4b26325dc07d733eedaa39d3b5fad962d299b167a1bf7810cfd1c86b403",
+  "release_sha256": "6c77c73be7fdbf45a03d6ea038aba641bb1a20399682ef3f61c2d6f234237dc1",
+  "receipt_sha256": "5f2cab824187d2580c3c0600028182a518a192b1091be34cbda99c2bb63a2917",
+  "section2_sha256": "5b40e1155cfa9729d062edb775422557c900c331ed6d96a18fab9f7ceeb47d33",
+  "schema_hashes": {
+    "output_schema.csv": "6a271f6b70d398d24822c6e7279d71ae66601bb2345058c15f6bb34030bdc3c4",
+    "classical_output_schema.csv": "6d56cb4e77b0b3761bc0374e96b2d5b2e3fbed66dc7449bdcffb246c446e1ac5"
+  },
+  "benchmark_validation_replay": {
+    "OLS": {
+      "n": 7805,
+      "rmse": 75871.66154101453,
+      "mae": 53688.32568010958,
+      "bias": 20801.067516435698,
+      "r2": -0.1777653261188703,
+      "aggregate_ratio": 1.4405010153356868,
+      "observed_total": 368562900.682667,
+      "predicted_total": 530915232.6484477,
+      "undefined_reason": ""
+    },
+    "Gamma": {
+      "n": 7805,
+      "rmse": 66510.44777578022,
+      "mae": 42947.68360780574,
+      "bias": 3731.413605407344,
+      "r2": 0.09493594327769528,
+      "aggregate_ratio": 1.0790195734195176,
+      "observed_total": 368562900.682667,
+      "predicted_total": 397686583.8728714,
+      "undefined_reason": ""
+    }
+  },
+  "section3_delivery": {
+    "status": "PASS",
+    "focused_tests": "Ran 22 tests in 4.687s",
+    "notebook_executed_cells": 8,
+    "figures_verified": 5,
+    "rendered_tables": 6,
+    "local_report_links_resolved": true,
+    "report_and_notebook_images_match_current_figures": true,
+    "calibration_subgroup_tail_reconciliation": "PASS",
+    "refit_on_validation": false,
+    "test_evaluated": false,
+    "source_and_prefit_hashes_preserved": true,
+    "complete_utc": "2026-11-25T02:42:52.548846+00:00"
+  },
+  "development_partitions": [
+    "train",
+    "validation"
+  ],
+  "release_root": "/Users/raymond/Downloads/stats modeling/FEMA_NFIP_Section_1/section3/inputs/FEMA_NFIP_Section_1_verified_modeling_artifacts",
+  "benchmark_run": "/Users/raymond/Downloads/stats modeling/FEMA_NFIP_Section_1/section3/runs/benchmark_01",
+  "benchmark_inventory_files_verified": 45
+}

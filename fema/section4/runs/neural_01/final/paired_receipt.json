@@ -1,0 +1,42 @@
+{
+  "status": "complete",
+  "partition": "test",
+  "records": 46414,
+  "unit": "2025 USD",
+  "model_order": [
+    "OLS",
+    "Gamma",
+    "MLP"
+  ],
+  "columns": [
+    "id",
+    "split",
+    "loss_year",
+    "occupancy_group",
+    "observed",
+    "OLS_raw",
+    "OLS",
+    "Gamma_raw",
+    "Gamma",
+    "MLP_raw",
+    "MLP"
+  ],
+  "observed_column": "observed",
+  "projected_prediction_columns": [
+    "OLS",
+    "Gamma",
+    "MLP"
+  ],
+  "bias_definition": "prediction minus observation",
+  "paired_test_sha256": "c0824a076b7f133e8aff1671f0ac0be6c20ca8f589e9d99b12b001b253ebca98",
+  "tail_thresholds": {
+    "training_n": 98832,
+    "p90": 125174.16033874695,
+    "p99": 426075.96611964,
+    "quantile_method": "linear",
+    "unit": "2025 USD",
+    "lower_boundary": "inclusive",
+    "upper_boundary": "exclusive"
+  },
+  "final_tails_sha256": "4c6634abe7931bcf3a6010ee2f6afe1f7239eeb935f526ce53d94c5777af3300"
+}
