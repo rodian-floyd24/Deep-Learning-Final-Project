@@ -1,0 +1,12 @@
+{
+  "confirmed_stable_property_fields": [],
+  "public_input_versions_at_intake_available": false,
+  "forecast_clock": {
+    "claims": 91480,
+    "cutoff_always_midnight_utc": true,
+    "matched_forecast_available_before_or_at_cutoff": 58362,
+    "forecast_issued_after_conservative_cutoff": 0
+  },
+  "dictionary_source": "provenance/data_dictionary.csv",
+  "dictionary_fields": 84
+}

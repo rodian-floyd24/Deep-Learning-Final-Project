@@ -1,0 +1,29 @@
+{
+  "issued_utc": "2026-11-29T23:33:41.047050+00:00",
+  "eligible": 625,
+  "max_basin_upper_ft": 3.0,
+  "active_storms": [
+    "AL072024",
+    "AL082024"
+  ],
+  "cutoff_count": 3,
+  "dates_with_numeric_verified_ranges": [
+    "2024-09-16T00:00:00Z"
+  ],
+  "predictions_sha256": "0624ea026c48a5d40882ae9afa59aac537facf5baaf06f607d9d539079899bfa",
+  "selected": 0,
+  "payout_amounts_read": false,
+  "adjustment_factor": 1.1377036499805193,
+  "stage": "retrospective pre-score issue",
+  "method": "All arm predictions equal baseline for any permissible county matching. The full Atlantic verified upper envelope never reaches six feet.",
+  "sources": {
+    "section4_prospective/storms/protocol.md": "a16aec2e6918ed5845193c11684c768f1357c31231461d87d222b3cf28356210",
+    "section4_prospective/storms/feature_receipt.json": "fda3b7b197ce16036b76d1517ae37978c079f9116f1bb710a32e1c9e966e3910",
+    "section4_prospective/storms/baseline.json": "7298753b55e07d3d9d675c4d6346c37ebd303c36e84fc527fc7eb0cbd5ceffd0",
+    "section4_prospective/storms/archive/receipt.json": "ba5ce596ea23723fe815b51f700182fefc80a097c3c9c2bee65d508c4bc8ebe0",
+    "section4_surge_gate/claim_rule/freeze.json": "3447301ed48c53e0e9afd2a6920bce599e13014ef27c146f02b440ad99508939",
+    "section4_surge_gate/rule/freeze.json": "4087cff77a9ceb71aa5ad792d0f603ec5116b8f8ca1d96d72bb017cb401f3aae",
+    "section4_storm_surge/model/freeze.json": "16f725a29320745f64705f637abd7ddfb5c9156cf587193a2f2f72cc5e208904",
+    "section4_prospective/storms/evaluate.py": "de0fe280338fe1881372091d651055d6746251ba9a6838fba12b08efd266c079"
+  }
+}

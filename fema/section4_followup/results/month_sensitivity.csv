@@ -1,0 +1,505 @@
+model,seed,omitted_month,omitted_n,gamma_minus_model_sse_omitted,remaining_rmse_gain_vs_gamma
+Original MLP,42,2019-01,11,-828671055.5823045,-855.2746628545574
+Original MLP,42,2019-02,10,9740169638.367699,-869.6480482203478
+Original MLP,42,2019-03,2,-359757157.8868233,-854.9508435018361
+Original MLP,42,2019-04,1,346978236.9729787,-855.553359965852
+Original MLP,42,2019-05,22,-301779493557.4761,-578.0517180510287
+Original MLP,42,2019-06,8,960012942.8881541,-856.6583423112897
+Original MLP,42,2019-07,20,1594818978.213203,-858.525285542928
+Original MLP,42,2019-08,107,58485198856.7479,-919.9093480793672
+Original MLP,42,2019-09,28,43384625737.791824,-899.2172736748325
+Original MLP,42,2019-10,12,2546828460.8902655,-858.5444546773797
+Original MLP,42,2019-11,3,854037796.559191,-856.1780976491864
+Original MLP,42,2019-12,358,-194892999612.19736,-712.1708481953247
+Original MLP,42,2020-01,2,-36441307.16493404,-855.2443934710172
+Original MLP,42,2020-02,6,-384288657.4402435,-855.2261245199334
+Original MLP,42,2020-03,1,74191599.33855602,-855.2905721155548
+Original MLP,42,2020-04,6,100700429.63055909,-855.6805559152563
+Original MLP,42,2020-05,672,-447671633218.64166,-529.4687127499783
+Original MLP,42,2020-06,68,-7275105912.902606,-853.5673869119346
+Original MLP,42,2020-07,16,-1678816946.7869818,-854.6782255123981
+Original MLP,42,2020-08,48,-25466377199.436386,-835.0527383532026
+Original MLP,42,2020-09,3706,-125769937628.59036,-1297.1834142631124
+Original MLP,42,2020-10,152,41890204627.83568,-908.1114278330933
+Original MLP,42,2020-11,2541,52912122567.41321,-1209.794419135651
+Original MLP,42,2020-12,5,-309583468.3071412,-855.2438200622419
+Frozen Gamma,0,2019-01,11,0.0,0.0
+Frozen Gamma,0,2019-02,10,0.0,0.0
+Frozen Gamma,0,2019-03,2,0.0,0.0
+Frozen Gamma,0,2019-04,1,0.0,0.0
+Frozen Gamma,0,2019-05,22,0.0,0.0
+Frozen Gamma,0,2019-06,8,0.0,0.0
+Frozen Gamma,0,2019-07,20,0.0,0.0
+Frozen Gamma,0,2019-08,107,0.0,0.0
+Frozen Gamma,0,2019-09,28,0.0,0.0
+Frozen Gamma,0,2019-10,12,0.0,0.0
+Frozen Gamma,0,2019-11,3,0.0,0.0
+Frozen Gamma,0,2019-12,358,0.0,0.0
+Frozen Gamma,0,2020-01,2,0.0,0.0
+Frozen Gamma,0,2020-02,6,0.0,0.0
+Frozen Gamma,0,2020-03,1,0.0,0.0
+Frozen Gamma,0,2020-04,6,0.0,0.0
+Frozen Gamma,0,2020-05,672,0.0,0.0
+Frozen Gamma,0,2020-06,68,0.0,0.0
+Frozen Gamma,0,2020-07,16,0.0,0.0
+Frozen Gamma,0,2020-08,48,0.0,0.0
+Frozen Gamma,0,2020-09,3706,0.0,0.0
+Frozen Gamma,0,2020-10,152,0.0,0.0
+Frozen Gamma,0,2020-11,2541,0.0,0.0
+Frozen Gamma,0,2020-12,5,0.0,0.0
+"Original MLP, finer checkpoints",42,2019-01,11,-2062430972.8939013,-576.7287962701666
+"Original MLP, finer checkpoints",42,2019-02,10,13001514290.046413,-594.0856341555191
+"Original MLP, finer checkpoints",42,2019-03,2,-45355175.939047396,-578.1353123088629
+"Original MLP, finer checkpoints",42,2019-04,1,364981993.3808349,-578.4800536685652
+"Original MLP, finer checkpoints",42,2019-05,22,-211052956465.19278,-383.223517147846
+"Original MLP, finer checkpoints",42,2019-06,8,2565312053.8325853,-580.9355665837356
+"Original MLP, finer checkpoints",42,2019-07,20,6493622045.474176,-585.5519374558207
+"Original MLP, finer checkpoints",42,2019-08,107,48755130521.37129,-630.9153923657432
+"Original MLP, finer checkpoints",42,2019-09,28,31962653345.043247,-610.5156690239237
+"Original MLP, finer checkpoints",42,2019-10,12,784336337.719214,-579.488155991392
+"Original MLP, finer checkpoints",42,2019-11,3,818499706.1070702,-579.0096081493684
+"Original MLP, finer checkpoints",42,2019-12,358,-54480143002.89919,-559.5625231172162
+"Original MLP, finer checkpoints",42,2020-01,2,156341424.755786,-578.3184617297084
+"Original MLP, finer checkpoints",42,2020-02,6,-1438741009.3423789,-577.0062726527976
+"Original MLP, finer checkpoints",42,2020-03,1,91983444.59213272,-578.2170723326417
+"Original MLP, finer checkpoints",42,2020-04,6,-1040882870.3640866,-577.3816322284547
+"Original MLP, finer checkpoints",42,2020-05,672,-52539117544.77319,-652.7183570240304
+"Original MLP, finer checkpoints",42,2020-06,68,-14052119622.108847,-568.2192978820531
+"Original MLP, finer checkpoints",42,2020-07,16,-884215782.4398444,-577.9988449792872
+"Original MLP, finer checkpoints",42,2020-08,48,-13445814090.889912,-568.0512851362146
+"Original MLP, finer checkpoints",42,2020-09,3706,-614658711804.4358,20.22124173589691
+"Original MLP, finer checkpoints",42,2020-10,152,43627935544.57498,-628.8376031055086
+"Original MLP, finer checkpoints",42,2020-11,2541,213827994587.82642,-1044.9799107840954
+"Original MLP, finer checkpoints",42,2020-12,5,451079265.77475345,-578.775617176143
+"Positive MLP, MSE",42,2019-01,11,-1466675333.8381004,-1038.5049279119994
+"Positive MLP, MSE",42,2019-02,10,23579703723.376915,-1067.558134292456
+"Positive MLP, MSE",42,2019-03,2,356699156.2641163,-1039.3006150268193
+"Positive MLP, MSE",42,2019-04,1,-476276527.5704545,-1038.4260320253234
+"Positive MLP, MSE",42,2019-05,22,-253155876674.0239,-812.9844195092664
+"Positive MLP, MSE",42,2019-06,8,3956094031.5387173,-1043.2649563547457
+"Positive MLP, MSE",42,2019-07,20,2570743709.209342,-1043.483252050588
+"Positive MLP, MSE",42,2019-08,107,42309841307.84597,-1089.7519631868781
+"Positive MLP, MSE",42,2019-09,28,27147883169.38546,-1067.8794488368585
+"Positive MLP, MSE",42,2019-10,12,420966901.2724039,-1040.3654866905126
+"Positive MLP, MSE",42,2019-11,3,-1139823535.805901,-1037.969367716214
+"Positive MLP, MSE",42,2019-12,358,-104701507439.65582,-999.0428802734095
+"Positive MLP, MSE",42,2020-01,2,290980824.846411,-1039.221369840714
+"Positive MLP, MSE",42,2020-02,6,-2926401038.57282,-1036.548171709277
+"Positive MLP, MSE",42,2020-03,1,-348717111.7786866,-1038.5429411853547
+"Positive MLP, MSE",42,2020-04,6,-2678038753.954814,-1036.7753768781258
+"Positive MLP, MSE",42,2020-05,672,-143278819234.19305,-1115.0092216376433
+"Positive MLP, MSE",42,2020-06,68,-15442147146.659199,-1030.5799012539792
+"Positive MLP, MSE",42,2020-07,16,-1071603555.3864753,-1039.1390181227616
+"Positive MLP, MSE",42,2020-08,48,-12364098647.506815,-1032.1539887102263
+"Positive MLP, MSE",42,2020-09,3706,-983917033995.0449,-175.41927644080715
+"Positive MLP, MSE",42,2020-10,152,14555823539.253685,-1068.0315352524776
+"Positive MLP, MSE",42,2020-11,2541,319791446404.88153,-1791.0927836041374
+"Positive MLP, MSE",42,2020-12,5,1047025990.6498475,-1040.2534323200234
+"Positive MLP, Gamma loss",42,2019-01,11,326144722.75503653,-226.70416557336284
+"Positive MLP, Gamma loss",42,2019-02,10,16573170274.73587,-243.53372558610863
+"Positive MLP, Gamma loss",42,2019-03,2,1141441632.903825,-227.28215296052804
+"Positive MLP, Gamma loss",42,2019-04,1,56947606.89159727,-226.22252685076091
+"Positive MLP, Gamma loss",42,2019-05,22,-242814796695.2382,7.474578445202496
+"Positive MLP, Gamma loss",42,2019-06,8,6023547255.66123,-232.09187285586086
+"Positive MLP, Gamma loss",42,2019-07,20,7113681830.695253,-233.48390410056163
+"Positive MLP, Gamma loss",42,2019-08,107,57664754147.74709,-284.3192592009873
+"Positive MLP, Gamma loss",42,2019-09,28,31417152050.84346,-257.1096384040138
+"Positive MLP, Gamma loss",42,2019-10,12,1646085727.6826653,-227.98752969285124
+"Positive MLP, Gamma loss",42,2019-11,3,-235640538.3338666,-225.9793452018348
+"Positive MLP, Gamma loss",42,2019-12,358,-69178896667.22427,-169.925272061344
+"Positive MLP, Gamma loss",42,2020-01,2,412470303.6696188,-226.57857234330731
+"Positive MLP, Gamma loss",42,2020-02,6,-2681003957.299404,-223.6906345613388
+"Positive MLP, Gamma loss",42,2020-03,1,-37637007.18539061,-226.13082966122602
+"Positive MLP, Gamma loss",42,2020-04,6,-2593954779.1816053,-223.77239122171886
+"Positive MLP, Gamma loss",42,2020-05,672,10010683545.732315,-291.75607187514834
+"Positive MLP, Gamma loss",42,2020-06,68,-7228802201.2731,-220.59203395689838
+"Positive MLP, Gamma loss",42,2020-07,16,1738444918.8668966,-228.11792608782707
+"Positive MLP, Gamma loss",42,2020-08,48,-4626414033.548112,-222.81153377513692
+"Positive MLP, Gamma loss",42,2020-09,3706,-516116348557.36255,480.52832383679925
+"Positive MLP, Gamma loss",42,2020-10,152,37408146864.66826,-265.905681432414
+"Positive MLP, Gamma loss",42,2020-11,2541,434519537142.8705,-858.0688317571039
+"Positive MLP, Gamma loss",42,2020-12,5,4264568975.0527015,-230.34668698874884
+"Positive MLP, Gamma loss",43,2019-01,11,1045925574.7302787,-792.1610934308846
+"Positive MLP, Gamma loss",43,2019-02,10,16927173711.784342,-811.3191384950187
+"Positive MLP, Gamma loss",43,2019-03,2,1155941071.4371245,-791.5525893994927
+"Positive MLP, Gamma loss",43,2019-04,1,279553378.44263697,-790.6538805570162
+"Positive MLP, Gamma loss",43,2019-05,22,-480218388995.3453,-337.809450586974
+"Positive MLP, Gamma loss",43,2019-06,8,5947047178.140319,-796.5341858472384
+"Positive MLP, Gamma loss",43,2019-07,20,-486877532.060442,-791.5709617235698
+"Positive MLP, Gamma loss",43,2019-08,107,83883997445.08586,-878.8771779711533
+"Positive MLP, Gamma loss",43,2019-09,28,57583642189.95812,-847.7719616050163
+"Positive MLP, Gamma loss",43,2019-10,12,5125402299.316085,-796.1005378314585
+"Positive MLP, Gamma loss",43,2019-11,3,632813884.4453697,-791.121878140737
+"Positive MLP, Gamma loss",43,2019-12,358,-441680417290.33887,-392.1084708422859
+"Positive MLP, Gamma loss",43,2020-01,2,417744074.817624,-790.8369083490106
+"Positive MLP, Gamma loss",43,2020-02,6,-907781821.8510132,-789.863766215436
+"Positive MLP, Gamma loss",43,2020-03,1,57826356.54028895,-790.4396999794262
+"Positive MLP, Gamma loss",43,2020-04,6,1633803144.709598,-792.277727068431
+"Positive MLP, Gamma loss",43,2020-05,672,-584329275926.2244,-286.87110116397525
+"Positive MLP, Gamma loss",43,2020-06,68,8527900318.992995,-803.4605502556224
+"Positive MLP, Gamma loss",43,2020-07,16,3756686764.8365684,-794.9419414849835
+"Positive MLP, Gamma loss",43,2020-08,48,-33123542215.722763,-762.5512772476795
+"Positive MLP, Gamma loss",43,2020-09,3706,288178431625.59143,-1873.936766253726
+"Positive MLP, Gamma loss",43,2020-10,152,60497221315.70482,-860.3295662848395
+"Positive MLP, Gamma loss",43,2020-11,2541,175640789018.70172,-1278.9721784891444
+"Positive MLP, Gamma loss",43,2020-12,5,4033293950.6857843,-794.5196732896584
+"Positive MLP, Gamma loss",44,2019-01,11,647949211.6716152,-436.0196219366044
+"Positive MLP, Gamma loss",44,2019-02,10,7821102942.095272,-445.11224804393714
+"Positive MLP, Gamma loss",44,2019-03,2,1028530465.0420983,-435.99053001707944
+"Positive MLP, Gamma loss",44,2019-04,1,109134129.0240224,-435.0751443076733
+"Positive MLP, Gamma loss",44,2019-05,22,-383834249069.5616,-67.8669863061441
+"Positive MLP, Gamma loss",44,2019-06,8,5875690654.5269375,-440.8625011736003
+"Positive MLP, Gamma loss",44,2019-07,20,-1652201697.873074,-434.29499024404504
+"Positive MLP, Gamma loss",44,2019-08,107,72069256988.73991,-508.94231138471514
+"Positive MLP, Gamma loss",44,2019-09,28,48578300570.08879,-482.9226333466504
+"Positive MLP, Gamma loss",44,2019-10,12,4638064963.132065,-439.8706885761494
+"Positive MLP, Gamma loss",44,2019-11,3,438246250.09818196,-435.46269109658897
+"Positive MLP, Gamma loss",44,2019-12,358,-287364717143.8353,-169.57918987591984
+"Positive MLP, Gamma loss",44,2020-01,2,421794115.2245085,-435.40270019583113
+"Positive MLP, Gamma loss",44,2020-02,6,-1494596761.1933315,-433.7274173855549
+"Positive MLP, Gamma loss",44,2020-03,1,1386679.734139055,-434.97031006080215
+"Positive MLP, Gamma loss",44,2020-04,6,829767553.3652639,-435.94918576795317
+"Positive MLP, Gamma loss",44,2020-05,672,-504497676626.22125,61.40540604248963
+"Positive MLP, Gamma loss",44,2020-06,68,-240197372.51269662,-437.44316829660966
+"Positive MLP, Gamma loss",44,2020-07,16,3026781492.1516647,-438.4073097619548
+"Positive MLP, Gamma loss",44,2020-08,48,-19902686166.23177,-417.95455948442395
+"Positive MLP, Gamma loss",44,2020-09,3706,102365875810.47012,-940.6849369300471
+"Positive MLP, Gamma loss",44,2020-10,152,48743521362.43517,-488.64374113531085
+"Positive MLP, Gamma loss",44,2020-11,2541,446260583484.68146,-1149.9631957221864
+"Positive MLP, Gamma loss",44,2020-12,5,3086361290.033284,-438.08583886410634
+"Gamma + neural correction, Gamma loss",42,2019-01,11,293139288.19999444,178.20426173218584
+"Gamma + neural correction, Gamma loss",42,2019-02,10,-5214372597.582995,184.45857157252613
+"Gamma + neural correction, Gamma loss",42,2019-03,2,217259729.57619405,178.11626213553245
+"Gamma + neural correction, Gamma loss",42,2019-04,1,95150327.49951333,178.21965084591648
+"Gamma + neural correction, Gamma loss",42,2019-05,22,73764251068.3411,109.09466200397583
+"Gamma + neural correction, Gamma loss",42,2019-06,8,1325922535.3158731,177.13931788557966
+"Gamma + neural correction, Gamma loss",42,2019-07,20,-4119092633.83662,182.67235135215742
+"Gamma + neural correction, Gamma loss",42,2019-08,107,-21338731268.984226,200.91980327220517
+"Gamma + neural correction, Gamma loss",42,2019-09,28,-24744146443.018005,202.838719028965
+"Gamma + neural correction, Gamma loss",42,2019-10,12,-1289553658.6474583,179.74624491449504
+"Gamma + neural correction, Gamma loss",42,2019-11,3,-6780400.671685934,178.3478933104925
+"Gamma + neural correction, Gamma loss",42,2019-12,358,-34009100301.787914,224.70363036206982
+"Gamma + neural correction, Gamma loss",42,2020-01,2,139642461.89878953,178.18828075914644
+"Gamma + neural correction, Gamma loss",42,2020-02,6,321655944.49216855,178.07786021166248
+"Gamma + neural correction, Gamma loss",42,2020-03,1,35584779.47099994,178.27646930232004
+"Gamma + neural correction, Gamma loss",42,2020-04,6,-71659565.69271392,178.4564191405807
+"Gamma + neural correction, Gamma loss",42,2020-05,672,164594841096.56122,24.185453599544417
+"Gamma + neural correction, Gamma loss",42,2020-06,68,2809040128.448972,176.69311895123974
+"Gamma + neural correction, Gamma loss",42,2020-07,16,1429384862.3242145,177.14968878982472
+"Gamma + neural correction, Gamma loss",42,2020-08,48,7347604225.11669,172.05515710181498
+"Gamma + neural correction, Gamma loss",42,2020-09,3706,-84197119767.19083,460.1833258625411
+"Gamma + neural correction, Gamma loss",42,2020-10,152,-15513375906.744692,196.1326487724
+"Gamma + neural correction, Gamma loss",42,2020-11,2541,122491819410.43285,80.42690578379552
+"Gamma + neural correction, Gamma loss",42,2020-12,5,505721415.0139648,177.88890886284935
+"Gamma + neural correction, MSE",42,2019-01,11,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-02,10,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-03,2,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-04,1,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-05,22,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-06,8,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-07,20,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-08,107,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-09,28,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-10,12,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-11,3,0.0,0.0
+"Gamma + neural correction, MSE",42,2019-12,358,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-01,2,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-02,6,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-03,1,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-04,6,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-05,672,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-06,68,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-07,16,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-08,48,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-09,3706,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-10,152,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-11,2541,0.0,0.0
+"Gamma + neural correction, MSE",42,2020-12,5,0.0,0.0
+"Gamma + neural correction, Gamma loss",43,2019-01,11,233645395.17537737,176.13736584599246
+"Gamma + neural correction, Gamma loss",43,2019-02,10,-2942770931.5496907,180.11582264924073
+"Gamma + neural correction, Gamma loss",43,2019-03,2,171615564.58795226,176.0378593202331
+"Gamma + neural correction, Gamma loss",43,2019-04,1,80057605.72735554,176.11190750000242
+"Gamma + neural correction, Gamma loss",43,2019-05,22,77549556727.01256,103.21542521578522
+"Gamma + neural correction, Gamma loss",43,2019-06,8,1015188122.0114799,175.316023268344
+"Gamma + neural correction, Gamma loss",43,2019-07,20,-3113797226.6270905,179.57243592348823
+"Gamma + neural correction, Gamma loss",43,2019-08,107,-22921641967.606506,200.32013508718228
+"Gamma + neural correction, Gamma loss",43,2019-09,28,-28627354029.151936,204.47254265163792
+"Gamma + neural correction, Gamma loss",43,2019-10,12,-1858745622.0720482,178.17196459375555
+"Gamma + neural correction, Gamma loss",43,2019-11,3,-345619278.0697119,176.55252309948264
+"Gamma + neural correction, Gamma loss",43,2019-12,358,-44689667897.21251,233.42819549779233
+"Gamma + neural correction, Gamma loss",43,2020-01,2,146089067.91108155,176.0595974312746
+"Gamma + neural correction, Gamma loss",43,2020-02,6,38306645.97443831,176.22840662043018
+"Gamma + neural correction, Gamma loss",43,2020-03,1,25469648.14064397,176.16392520978115
+"Gamma + neural correction, Gamma loss",43,2020-04,6,-466363900.4452108,176.71456386338104
+"Gamma + neural correction, Gamma loss",43,2020-05,672,243193275353.45154,-72.14752622227388
+"Gamma + neural correction, Gamma loss",43,2020-06,68,1225552643.6370504,176.0964784409298
+"Gamma + neural correction, Gamma loss",43,2020-07,16,945123400.9562205,175.4930578010535
+"Gamma + neural correction, Gamma loss",43,2020-08,48,7574062107.295715,169.70287819615623
+"Gamma + neural correction, Gamma loss",43,2020-09,3706,-129716073303.09883,534.5552910470287
+"Gamma + neural correction, Gamma loss",43,2020-10,152,-22021137947.64437,200.35794786117913
+"Gamma + neural correction, Gamma loss",43,2020-11,2541,106999127761.00012,97.58122764626751
+"Gamma + neural correction, Gamma loss",43,2020-12,5,175755921.51129794,176.08461428090231
+"Gamma + neural correction, Gamma loss",44,2019-01,11,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-02,10,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-03,2,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-04,1,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-05,22,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-06,8,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-07,20,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-08,107,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-09,28,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-10,12,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-11,3,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2019-12,358,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-01,2,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-02,6,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-03,1,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-04,6,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-05,672,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-06,68,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-07,16,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-08,48,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-09,3706,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-10,152,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-11,2541,0.0,0.0
+"Gamma + neural correction, Gamma loss",44,2020-12,5,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-01,11,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-02,10,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-03,2,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-04,1,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-05,22,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-06,8,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-07,20,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-08,107,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-09,28,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-10,12,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-11,3,0.0,0.0
+"Small neural correction, coverage inputs",42,2019-12,358,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-01,2,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-02,6,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-03,1,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-04,6,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-05,672,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-06,68,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-07,16,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-08,48,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-09,3706,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-10,152,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-11,2541,0.0,0.0
+"Small neural correction, coverage inputs",42,2020-12,5,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-01,11,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-02,10,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-03,2,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-04,1,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-05,22,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-06,8,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-07,20,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-08,107,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-09,28,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-10,12,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-11,3,0.0,0.0
+"Small neural correction, coverage inputs",43,2019-12,358,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-01,2,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-02,6,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-03,1,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-04,6,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-05,672,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-06,68,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-07,16,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-08,48,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-09,3706,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-10,152,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-11,2541,0.0,0.0
+"Small neural correction, coverage inputs",43,2020-12,5,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-01,11,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-02,10,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-03,2,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-04,1,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-05,22,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-06,8,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-07,20,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-08,107,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-09,28,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-10,12,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-11,3,0.0,0.0
+"Small neural correction, coverage inputs",44,2019-12,358,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-01,2,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-02,6,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-03,1,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-04,6,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-05,672,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-06,68,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-07,16,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-08,48,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-09,3706,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-10,152,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-11,2541,0.0,0.0
+"Small neural correction, coverage inputs",44,2020-12,5,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-01,11,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-02,10,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-03,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-04,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-05,22,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-06,8,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-07,20,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-08,107,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-09,28,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-10,12,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-11,3,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2019-12,358,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-01,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-02,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-03,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-04,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-05,672,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-06,68,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-07,16,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-08,48,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-09,3706,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-10,152,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-11,2541,0.0,0.0
+"Small neural correction, coverage + policy inputs",42,2020-12,5,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-01,11,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-02,10,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-03,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-04,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-05,22,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-06,8,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-07,20,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-08,107,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-09,28,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-10,12,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-11,3,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2019-12,358,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-01,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-02,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-03,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-04,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-05,672,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-06,68,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-07,16,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-08,48,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-09,3706,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-10,152,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-11,2541,0.0,0.0
+"Small neural correction, coverage + policy inputs",43,2020-12,5,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-01,11,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-02,10,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-03,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-04,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-05,22,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-06,8,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-07,20,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-08,107,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-09,28,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-10,12,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-11,3,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2019-12,358,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-01,2,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-02,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-03,1,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-04,6,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-05,672,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-06,68,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-07,16,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-08,48,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-09,3706,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-10,152,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-11,2541,0.0,0.0
+"Small neural correction, coverage + policy inputs",44,2020-12,5,0.0,0.0
+"Log-linear correction, coverage inputs",0,2019-01,11,-3074277990.774727,-8768.134634983275
+"Log-linear correction, coverage inputs",0,2019-02,10,-9284868562.108696,-8801.849461349819
+"Log-linear correction, coverage inputs",0,2019-03,2,846047846.8177565,-8763.87735801228
+"Log-linear correction, coverage inputs",0,2019-04,1,213899761.81753653,-8762.641818696837
+"Log-linear correction, coverage inputs",0,2019-05,22,131091842712.543,-9020.142817028951
+"Log-linear correction, coverage inputs",0,2019-06,8,-2996134202.8084316,-8765.102476252505
+"Log-linear correction, coverage inputs",0,2019-07,20,-64242269305.8887,-8725.12034191587
+"Log-linear correction, coverage inputs",0,2019-08,107,-396671565182.29663,-8505.498266059702
+"Log-linear correction, coverage inputs",0,2019-09,28,-380546398075.77423,-8462.592986986783
+"Log-linear correction, coverage inputs",0,2019-10,12,-27486493657.72749,-8747.908790475107
+"Log-linear correction, coverage inputs",0,2019-11,3,-13330872483.720045,-8752.53448395121
+"Log-linear correction, coverage inputs",0,2019-12,358,-2580470045701.923,-6926.303041227176
+"Log-linear correction, coverage inputs",0,2020-01,2,406857867.6251968,-8763.375555325256
+"Log-linear correction, coverage inputs",0,2020-02,6,-7162384536.311494,-8760.033752735675
+"Log-linear correction, coverage inputs",0,2020-03,1,76372012.48928517,-8762.493926422962
+"Log-linear correction, coverage inputs",0,2020-04,6,-20955357514.74218,-8748.2235323122
+"Log-linear correction, coverage inputs",0,2020-05,672,809308594339.8807,-11420.832023570438
+"Log-linear correction, coverage inputs",0,2020-06,68,-27832521502.406742,-8791.254778017319
+"Log-linear correction, coverage inputs",0,2020-07,16,-5456959715.941581,-8768.354739836373
+"Log-linear correction, coverage inputs",0,2020-08,48,-42687939989.21686,-8766.975059479082
+"Log-linear correction, coverage inputs",0,2020-09,3706,-4945476206313.404,-7685.931013356443
+"Log-linear correction, coverage inputs",0,2020-10,152,-1151532218365.8088,-7885.914136624662
+"Log-linear correction, coverage inputs",0,2020-11,2541,-961875682417.4835,-10506.792326200404
+"Log-linear correction, coverage inputs",0,2020-12,5,3141460884.298009,-8768.258507440405
+"Log-linear correction, coverage + policy inputs",0,2019-01,11,-2989175143.2424483,-9218.398117797216
+"Log-linear correction, coverage + policy inputs",0,2019-02,10,-39199765481.89406,-9228.389538222676
+"Log-linear correction, coverage + policy inputs",0,2019-03,2,863161119.1086073,-9213.689350333167
+"Log-linear correction, coverage + policy inputs",0,2019-04,1,202209472.0560695,-9212.39768608236
+"Log-linear correction, coverage + policy inputs",0,2019-05,22,-46176179242.967155,-9323.70802842694
+"Log-linear correction, coverage + policy inputs",0,2019-06,8,-2706102973.035018,-9215.38874599908
+"Log-linear correction, coverage + policy inputs",0,2019-07,20,-108493910836.01369,-9138.52026137468
+"Log-linear correction, coverage + policy inputs",0,2019-08,107,-626575802845.11,-8764.04029295173
+"Log-linear correction, coverage + policy inputs",0,2019-09,28,-256776467270.71866,-9020.940435416895
+"Log-linear correction, coverage + policy inputs",0,2019-10,12,-19404156608.333794,-9205.099984416418
+"Log-linear correction, coverage + policy inputs",0,2019-11,3,-12670933105.091202,-9202.998457360838
+"Log-linear correction, coverage + policy inputs",0,2019-12,358,-3585426907472.7036,-6484.751541457968
+"Log-linear correction, coverage + policy inputs",0,2020-01,2,189972438.9065553,-9212.986008010397
+"Log-linear correction, coverage + policy inputs",0,2020-02,6,-6958878132.193647,-9210.19220901822
+"Log-linear correction, coverage + policy inputs",0,2020-03,1,72041485.06954987,-9212.255325478764
+"Log-linear correction, coverage + policy inputs",0,2020-04,6,-19778574191.749702,-9199.272889772503
+"Log-linear correction, coverage + policy inputs",0,2020-05,672,646094745067.9553,-11786.20916830656
+"Log-linear correction, coverage + policy inputs",0,2020-06,68,-25274345085.530552,-9245.949955819684
+"Log-linear correction, coverage + policy inputs",0,2020-07,16,-5084777360.668406,-9218.992567525624
+"Log-linear correction, coverage + policy inputs",0,2020-08,48,-100775347811.50266,-9169.568868098402
+"Log-linear correction, coverage + policy inputs",0,2020-09,3706,-4483324476822.653,-9198.8792060954
+"Log-linear correction, coverage + policy inputs",0,2020-10,152,-822874297441.1002,-8632.864387691414
+"Log-linear correction, coverage + policy inputs",0,2020-11,2541,-712178159538.2258,-11381.70192820314
+"Log-linear correction, coverage + policy inputs",0,2020-12,5,3230049703.409169,-9218.239310003642
+"Shrunk log-linear correction, coverage inputs",0,2019-01,11,-234757493.954718,111.17288809877937
+"Shrunk log-linear correction, coverage inputs",0,2019-02,10,-442739194.6568546,111.93720251282502
+"Shrunk log-linear correction, coverage inputs",0,2019-03,2,162418411.53713834,110.68905412043387
+"Shrunk log-linear correction, coverage inputs",0,2019-04,1,43213742.10479212,110.7950299094955
+"Shrunk log-linear correction, coverage inputs",0,2019-05,22,37430967627.48286,76.11828566958866
+"Shrunk log-linear correction, coverage inputs",0,2019-06,8,500802419.8926039,110.42106561365654
+"Shrunk log-linear correction, coverage inputs",0,2019-07,20,-1995343450.6748664,112.99835924283252
+"Shrunk log-linear correction, coverage inputs",0,2019-08,107,-21711091526.232212,133.10956428323698
+"Shrunk log-linear correction, coverage inputs",0,2019-09,28,-22079904086.595875,132.55167120078113
+"Shrunk log-linear correction, coverage inputs",0,2019-10,12,-1267994604.3028157,112.1781958603824
+"Shrunk log-linear correction, coverage inputs",0,2019-11,3,-584128758.0993612,111.41893519733276
+"Shrunk log-linear correction, coverage inputs",0,2019-12,358,-50581039699.88287,169.88748173967178
+"Shrunk log-linear correction, coverage inputs",0,2020-01,2,102924335.56630576,110.7446284773323
+"Shrunk log-linear correction, coverage inputs",0,2020-02,6,-667301326.5962617,111.52877330688352
+"Shrunk log-linear correction, coverage inputs",0,2020-03,1,16970705.069051906,110.81990845075052
+"Shrunk log-linear correction, coverage inputs",0,2020-04,6,-1299153776.768736,112.13776028025313
+"Shrunk log-linear correction, coverage inputs",0,2020-05,672,183435768620.61023,-81.60850830713025
+"Shrunk log-linear correction, coverage inputs",0,2020-06,68,-1665693412.616995,113.14460321301885
+"Shrunk log-linear correction, coverage inputs",0,2020-07,16,264348729.19081074,110.71830862024217
+"Shrunk log-linear correction, coverage inputs",0,2020-08,48,3968603877.49337,107.53238494929974
+"Shrunk log-linear correction, coverage inputs",0,2020-09,3706,-61798502554.28726,301.9940161978302
+"Shrunk log-linear correction, coverage inputs",0,2020-10,152,-33758539385.11661,145.52045859098143
+"Shrunk log-linear correction, coverage inputs",0,2020-11,2541,86557350034.14842,36.62441992187814
+"Shrunk log-linear correction, coverage inputs",0,2020-12,5,572765695.5056125,110.32488781957363
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-01,11,-219268704.86315334,136.70627433811023
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-02,10,-2607729673.2682815,139.71757724272902
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-03,2,166849143.56617832,136.20984842057806
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-04,1,39943832.91079742,136.32121625854052
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-05,22,31661505087.698917,107.77118757095013
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-06,8,521024354.17839456,135.94002490583807
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-07,20,-2700778710.778078,139.25805582756584
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-08,107,-27906114049.73079,164.93865893613838
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-09,28,-17819902299.80036,154.03599722370564
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-10,12,-1138366161.4550717,137.60335939541983
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-11,3,-566762076.065303,136.929697984815
+"Shrunk log-linear correction, coverage + policy inputs",0,2019-12,358,-39111779745.30948,185.2800332961706
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-01,2,70350914.27395853,136.3007411206636
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-02,6,-652958455.3768876,137.04925733132404
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-03,1,15370541.775254667,136.34439080972516
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-04,6,-1193708171.4691567,137.57029292579682
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-05,672,177714545378.49554,-43.27858838487737
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-06,68,-1436591560.8872364,138.60490391554777
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-07,16,284285258.1263248,136.25354174691893
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-08,48,4534075688.548917,132.63073837512638
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-09,3706,-41130843470.813225,311.8902886338328
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-10,152,-25404074859.27714,163.2450629490486
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-11,2541,87706126080.74069,69.2505427680444
+"Shrunk log-linear correction, coverage + policy inputs",0,2020-12,5,592414084.5566481,135.8381968055619

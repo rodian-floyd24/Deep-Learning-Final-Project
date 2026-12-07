@@ -1,0 +1,17 @@
+{
+  "scored_utc": "2026-11-29T23:33:48.829722+00:00",
+  "outcome_query": "state eq 'NC' and yearOfLoss eq 2024 and amountPaidOnBuildingClaim gt 0 and floodEvent eq 'Tropical Cyclone Eight' and openDate le '2024-11-16T00:00:00Z'",
+  "target_source_page": {
+    "file": "payments/43d03ec7eeff_000000.json.gz",
+    "sha256": "6de647a46689a4f61b7fc77d46cae48c2cee351da243a4e9ad048955b4e5fd8a",
+    "source": "/api/open/v3/NfipClaims?%24filter=state+eq+%27NC%27+and+yearOfLoss+eq+2024+and+amountPaidOnBuildingClaim+gt+0+and+floodEvent+eq+%27Tropical+Cyclone+Eight%27+and+openDate+le+%272024-11-16T00%3A00%3A00Z%27&%24top=5000&%24orderby=id+asc&%24skip=0&%24select=id%2CamountPaidOnBuildingClaim%2CasOfDate&%24inlinecount=allpages"
+  },
+  "outcome_rows": 625,
+  "target": "positive observed building payment, restated in 2025 CPI-U USD",
+  "cpi_sha256": "ceaae2e848a97ee7ee6ee83254bb8ad7d4f8f23c18c895e8733a018e09473dcd",
+  "issue_sha256": "ca680ef6eff598f6652c7b6bce2224f87f3f55cfd69f0699d117a2f1e79d63b4",
+  "score_sha256": "5053c0842703516db4a5cf3ebe133cf10a9ae892b08285ff022a6e9b54155006",
+  "pairs_sha256": "ce33c8672ca1a065ffffcc28f484fc209c0ab47d4ae7aa3c753558d0bea935de",
+  "model_retuned": false,
+  "scored_loss_year": 2024
+}

@@ -1,0 +1,7 @@
+# Tested packages for the included CPU training notebook, Python 3.12.
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.9.1.post1
+torch==2.2.2
+ipykernel==6.29.4
+nbconvert==7.16.4

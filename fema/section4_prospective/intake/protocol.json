@@ -1,0 +1,15 @@
+{
+  "written_utc": "2026-11-29T23:31:21.826988+00:00",
+  "purpose": "Prospectively compare the frozen no-rain hybrid with the frozen targeted 13.77% increase in whole-storm claim portfolios.",
+  "enrollment": "Register claims when they open with immutable intake inputs. Include all eligible claims from prespecified held-out storms. Exclude 2025 losses.",
+  "follow_up": "Append payment and status snapshots. Evaluate positive cumulative building payments at a prespecified valuation date once the entire storm roster has 24 calendar months of follow-up. Report open, zero, missing, and unlinked records and retain earlier versions.",
+  "primary_success": "The targeted adjustment must strictly reduce the absolute observed-minus-predicted dollar gap and must not increase either claim-weighted or equal-storm RMSE.",
+  "property": "Use a stable provider-supplied property key. Report stable key availability, repeated properties across storms, and equal-property RMSE on linked claims as sensitivity evidence.",
+  "CPI": "Frozen dollar predictions have the 2025 base. Convert outcomes using the published annual CPI-U loss-year ratio supplied at evaluation.",
+  "inputs_sha256": {
+    "section4_rainfall/models/run_01/model_freeze.json": "3885d144f9c450206a5761dd7cb1c18226d4619c677836023491f7754c7703d6",
+    "section4_surge_gate/claim_rule/freeze.json": "3447301ed48c53e0e9afd2a6920bce599e13014ef27c146f02b440ad99508939",
+    "section4_storm_surge/model/freeze.json": "16f725a29320745f64705f637abd7ddfb5c9156cf587193a2f2f72cc5e208904",
+    "section4_surge_extension/hybrid/predict.py": "53b8d09f8ba309891631a3d14b932ae41a2f47ceb2b9976eccadc02a3e56255d"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "Compare the original Florida severity models beyond the unusually concentrated 2022 test loss year.",
+  "model_selection": "Use frozen Section 3 OLS (B1-ols) and Gamma (B3-04) and frozen Section 4 MLP (M03, seed 42, epoch 1). Keep every coefficient, scaling constant and transformation fixed.",
+  "existing_test_replay": "Report the original Florida test by loss year (2021, 2022, 2023) and omit 2022 once as a concentration sensitivity. Use original sealed predictions without modifying their original eligibility.",
+  "new_for_the_three_frozen_models": "Evaluate Florida loss year 2024 using the previously extracted positive-payment cohort from the rainfall follow-up. Recognize that these claims were already used to evaluate other project models.",
+  "source_vintage": "2026-11-16",
+  "primary_2024_eligibility": "Positive published building payment, valid intake date and snapshot date at least 24 calendar months after claim opening. The snapshot amount may develop further.",
+  "prespecified_events": {
+    "FL0124": "Helene",
+    "FL0224": "Milton"
+  },
+  "event_policy": "The named storms remain entirely outside all three frozen models' development and their 2021–2023 test. Report results separately on each storm's eligible claims; the remaining eligible records form an undesignated cohort. Do not assign unnamed records to a storm. Publish count and maturity rates by event.",
+  "maturity_sensitivity": "Also score all 2024 positive claims with valid opening dates, regardless of follow-up length, and label the result separately.",
+  "metrics": "Report RMSE (primary), MAE, totals and observed minus predicted shortfall in 2025 USD, by year and 2024 event. For the two mature named events, equally weight their mean squared errors, then take the square root.",
+  "cross_year_composite": "Report only the original 2021–2023 equal-year and claim-weighted metrics as a concentration sensitivity. 2024 uses a stricter eligibility definition.",
+  "time_integrity": "This is retrospective. Use the original frozen matrices including loss-year annual CPI on coverage. They cannot attest intake vintages or the availability at intake of the completed annual CPI; make no deployment or prospective performance claim. No 2025 loss records.",
+  "property_integrity": "The public source ID denotes a claim record. No property-key inference or substitution.",
+  "decision_policy": "Descriptive held-out comparison only. No threshold, feature, filter or model changes based on evaluated payments or errors."
+}

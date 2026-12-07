@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-11-29T23:35:00.955401+00:00",
+  "release": {
+    "name": "NfipClaims",
+    "version": 3,
+    "recordCount": 2731064,
+    "lastDataSetRefresh": "2026-11-16T19:24:11.425Z",
+    "hash": "9eaf194937eba43e6df9f1809f311d2c63058c81"
+  },
+  "query": "yearOfLoss eq 2024 and amountPaidOnBuildingClaim gt 0 and floodEvent eq 'Tropical Cyclone Eight'",
+  "page": {
+    "file": "nationwide_attribution/b131f05af567_000000.json.gz",
+    "sha256": "cb20f2f93941ffe46a7fa42bac32c887d7d34df797ed8bbbdd877d40ce5d2e81",
+    "source": "/api/open/v3/NfipClaims?%24filter=yearOfLoss+eq+2024+and+amountPaidOnBuildingClaim+gt+0+and+floodEvent+eq+%27Tropical+Cyclone+Eight%27&%24top=5000&%24orderby=id+asc&%24skip=0&%24select=id%2Cstate%2CyearOfLoss%2CfloodEvent%2CasOfDate&%24inlinecount=allpages"
+  },
+  "rows": 642,
+  "state_counts": {
+    "NC": 642
+  },
+  "complete_locally_scored_cohort_in_exact_tags": true,
+  "payment_amounts_downloaded": false,
+  "scope": "Exact FEMA event tag in all U.S. states, 2024 positive building payments, any opening date."
+}
