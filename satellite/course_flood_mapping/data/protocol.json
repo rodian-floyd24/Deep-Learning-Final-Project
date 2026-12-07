@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-29T23:37:42.457758+00:00",
+  "source": "https://github.com/cloudtostreet/Sen1Floods11",
+  "dataset": "Sen1Floods11 v1.1",
+  "bucket": "gs://sen1floods11/v1.1/data/flood_events/HandLabeled",
+  "layers": [
+    "S1Hand",
+    "LabelHand"
+  ],
+  "selection": "All public paired hand-labeled chips. No imagery or label distributions inspected before freezing this event assignment.",
+  "rationale": {
+    "test": "Keep Bolivia from the publisher geographic holdout, hold out USA for proximity to the existing NFIP project, and hold out Sri-Lanka as an additional distinct Asian event with 42 tiles.",
+    "validation": "Spain and Ghana provide 83 tiles across two distinct climate/geographic contexts.",
+    "train": "All six remaining events."
+  },
+  "events": {
+    "train": [
+      "India",
+      "Mekong",
+      "Nigeria",
+      "Pakistan",
+      "Paraguay",
+      "Somalia"
+    ],
+    "validation": [
+      "Ghana",
+      "Spain"
+    ],
+    "test": [
+      "Bolivia",
+      "Sri-Lanka",
+      "USA"
+    ]
+  },
+  "tile_counts": {
+    "train": 237,
+    "validation": 83,
+    "test": 126
+  },
+  "bands": [
+    "VV",
+    "VH"
+  ],
+  "units": "decibels, supplied by publisher",
+  "resolution": {
+    "source_shape": [
+      512,
+      512
+    ],
+    "study_shape": [
+      128,
+      128
+    ],
+    "block_size": 4
+  },
+  "target": "Hand-labeled visible surface water (can include permanent water); land = 0, water = 1, missing/uninterpretable = -1."
+}

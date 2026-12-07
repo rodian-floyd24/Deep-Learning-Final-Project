@@ -1,0 +1,27 @@
+{
+  "tile_counts": {
+    "train": 286,
+    "validation": 66,
+    "test": 140
+  },
+  "event_counts": {
+    "train": 12,
+    "validation": 6,
+    "test": 10
+  },
+  "development_label_counts": {
+    "train": {
+      "-1": 97683,
+      "0": 2901251,
+      "1": 145384,
+      "2": 443266
+    },
+    "validation": {
+      "-1": 95060,
+      "0": 680545,
+      "1": 26670,
+      "2": 25629
+    }
+  },
+  "test_labels_decoded": false
+}

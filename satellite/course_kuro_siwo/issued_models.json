@@ -1,0 +1,122 @@
+{
+  "logistic_post": {
+    "freeze": "baselines/freeze.json",
+    "predictions": "baselines/test_predictions.npz",
+    "validation_flood_iou": 0.2927937840778115,
+    "threshold": 0.15,
+    "mask_key": "logistic_post",
+    "score_key": "logistic_post_score",
+    "additional_files": [
+      "artifact",
+      "receipt"
+    ],
+    "artifact": "baselines/models.joblib",
+    "receipt": "baselines/issue.json",
+    "sha256": {
+      "freeze": "6ffcf02e1da4c233ea615a1ee2db17234ef7acece93ae55a65b23b0afd865fba",
+      "predictions": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+      "artifact": "b228a57be9db78b1bdad3638870d982a297948f833e92f15ecabfd0a1e68e427",
+      "receipt": "3cd79fc16ee5a98170cf8aa1a60ab7e999f0b2d03171770f92256224294d2672"
+    }
+  },
+  "logistic_paired": {
+    "freeze": "baselines/freeze.json",
+    "predictions": "baselines/test_predictions.npz",
+    "validation_flood_iou": 0.3879246408476443,
+    "threshold": 0.35,
+    "mask_key": "logistic_paired",
+    "score_key": "logistic_paired_score",
+    "additional_files": [
+      "artifact",
+      "receipt"
+    ],
+    "artifact": "baselines/models.joblib",
+    "receipt": "baselines/issue.json",
+    "sha256": {
+      "freeze": "6ffcf02e1da4c233ea615a1ee2db17234ef7acece93ae55a65b23b0afd865fba",
+      "predictions": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+      "artifact": "b228a57be9db78b1bdad3638870d982a297948f833e92f15ecabfd0a1e68e427",
+      "receipt": "3cd79fc16ee5a98170cf8aa1a60ab7e999f0b2d03171770f92256224294d2672"
+    }
+  },
+  "spatial_post": {
+    "freeze": "baselines/freeze.json",
+    "predictions": "baselines/test_predictions.npz",
+    "validation_flood_iou": 0.3036539216401556,
+    "threshold": 0.2,
+    "mask_key": "spatial_post",
+    "score_key": "spatial_post_score",
+    "additional_files": [
+      "artifact",
+      "receipt"
+    ],
+    "artifact": "baselines/models.joblib",
+    "receipt": "baselines/issue.json",
+    "sha256": {
+      "freeze": "6ffcf02e1da4c233ea615a1ee2db17234ef7acece93ae55a65b23b0afd865fba",
+      "predictions": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+      "artifact": "b228a57be9db78b1bdad3638870d982a297948f833e92f15ecabfd0a1e68e427",
+      "receipt": "3cd79fc16ee5a98170cf8aa1a60ab7e999f0b2d03171770f92256224294d2672"
+    }
+  },
+  "spatial_paired": {
+    "freeze": "baselines/freeze.json",
+    "predictions": "baselines/test_predictions.npz",
+    "validation_flood_iou": 0.44133762090301143,
+    "threshold": 0.45,
+    "mask_key": "spatial_paired",
+    "score_key": "spatial_paired_score",
+    "additional_files": [
+      "artifact",
+      "receipt"
+    ],
+    "artifact": "baselines/models.joblib",
+    "receipt": "baselines/issue.json",
+    "sha256": {
+      "freeze": "6ffcf02e1da4c233ea615a1ee2db17234ef7acece93ae55a65b23b0afd865fba",
+      "predictions": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+      "artifact": "b228a57be9db78b1bdad3638870d982a297948f833e92f15ecabfd0a1e68e427",
+      "receipt": "3cd79fc16ee5a98170cf8aa1a60ab7e999f0b2d03171770f92256224294d2672"
+    }
+  },
+  "cnn_post": {
+    "freeze": "cnn/post/freeze.json",
+    "predictions": "cnn/post/predictions.npz",
+    "validation_flood_iou": 0.25573459946212396,
+    "threshold": 0.35,
+    "mask_key": "mask",
+    "score_key": "water_probability",
+    "additional_files": [
+      "checkpoint",
+      "receipt"
+    ],
+    "checkpoint": "cnn/post/checkpoint.pt",
+    "receipt": "cnn/post/receipt.json",
+    "sha256": {
+      "freeze": "fc86da0766f3117685ccf028f71883f3782c20b4f97ec74dc073c818cc809688",
+      "predictions": "194d0210361a9c3bddadb15ede936ad605c514d98f7768082b608a40d285a9f3",
+      "checkpoint": "b50a6058143c17396aa2d8935b804484d37d7b02d08073da37f235760e474b98",
+      "receipt": "1ee45d08baa065056dc6a321bb113caef4e2d06767dccedc5a15424271cdf2ec"
+    }
+  },
+  "cnn_paired": {
+    "freeze": "cnn/paired/freeze.json",
+    "predictions": "cnn/paired/predictions.npz",
+    "validation_flood_iou": 0.3150255089140112,
+    "threshold": 0.3,
+    "mask_key": "mask",
+    "score_key": "water_probability",
+    "additional_files": [
+      "checkpoint",
+      "receipt"
+    ],
+    "checkpoint": "cnn/paired/checkpoint.pt",
+    "receipt": "cnn/paired/receipt.json",
+    "sha256": {
+      "freeze": "b9116f82188ebe00cbb0c704cf36ab70062286a6165a24d1a0e832e3fd58a600",
+      "predictions": "6fa1d94516004b5af003e3897704f1e2a0791fe472323f19df1c833992337326",
+      "checkpoint": "a7bf683b5fec515a1c5c83577582829b531f78f318437c3fec55861cb84bd9ff",
+      "receipt": "3fe21370f5c843e557ec8151af50c3844f0bdaf17497b8051720ba1dbba33ae8"
+    }
+  }
+}

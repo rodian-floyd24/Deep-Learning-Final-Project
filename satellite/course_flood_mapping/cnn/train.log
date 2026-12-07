@@ -1,0 +1,8 @@
+{"epoch": 1, "train_loss": 0.7345382660627365, "validation_event_macro_water_iou": 0.12173033400595015, "threshold": 0.45, "validation_iou_Ghana": 0.08080626644903824, "validation_iou_Spain": 0.16265440156286207}
+{"epoch": 2, "train_loss": 0.701716062426567, "validation_event_macro_water_iou": 0.1688956178886627, "threshold": 0.55, "validation_iou_Ghana": 0.11715440790108629, "validation_iou_Spain": 0.22063682787623912}
+{"epoch": 3, "train_loss": 0.6752799928188324, "validation_event_macro_water_iou": 0.2957125325352261, "threshold": 0.55, "validation_iou_Ghana": 0.2360707972327099, "validation_iou_Spain": 0.3553542678377423}
+{"epoch": 4, "train_loss": 0.6463409125804901, "validation_event_macro_water_iou": 0.3019147801468167, "threshold": 0.5, "validation_iou_Ghana": 0.22403230490520115, "validation_iou_Spain": 0.37979725538843234}
+{"epoch": 5, "train_loss": 0.6173446327447891, "validation_event_macro_water_iou": 0.43259307360031757, "threshold": 0.5, "validation_iou_Ghana": 0.35330058985265433, "validation_iou_Spain": 0.5118855573479808}
+{"epoch": 6, "train_loss": 0.591672596335411, "validation_event_macro_water_iou": 0.5103577275765953, "threshold": 0.5, "validation_iou_Ghana": 0.43095302210580433, "validation_iou_Spain": 0.5897624330473862}
+{"epoch": 7, "train_loss": 0.56291523873806, "validation_event_macro_water_iou": 0.5313687944008061, "threshold": 0.45, "validation_iou_Ghana": 0.4675828542046464, "validation_iou_Spain": 0.5951547345969657}
+{"epoch": 8, "train_loss": 0.5346804216504097, "validation_event_macro_water_iou": 0.6079162833151301, "threshold": 0.5, "validation_iou_Ghana": 0.5591281531946235, "validation_iou_Spain": 0.6567044134356369}

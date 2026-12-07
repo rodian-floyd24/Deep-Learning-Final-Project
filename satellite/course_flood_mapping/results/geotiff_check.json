@@ -1,0 +1,16 @@
+{
+  "source": "data/raw/S1Hand/USA_778194_S1Hand.tif",
+  "tile_id": "USA_778194",
+  "crs": "EPSG:4326",
+  "ground_bounds": [
+    -94.70111590410725,
+    38.6807374819593,
+    -94.65512216156033,
+    38.72673122450622
+  ],
+  "outputs": {
+    "cnn": "example_cnn.tif",
+    "logistic": "example_logistic.tif",
+    "spatial_tree": "example_spatial_tree.tif"
+  }
+}

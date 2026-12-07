@@ -1,0 +1,53 @@
+{
+  "verified_utc": "2026-12-05T00:33:56.471503+00:00",
+  "model": "Kuro Siwo paired binary U-Net",
+  "command": "OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 python3 -u cnn.py --arm paired --threads 2 --output <new-scratch-directory>",
+  "initialization_seed": 2026,
+  "torch_version": "2.2.2",
+  "training_data_sha256": "0f1b590a21a00d7792898d0f6e68f04ddf29897d571c72e09e45951333f50702",
+  "tile_counts": {
+    "train": 286,
+    "validation": 66,
+    "test": 140
+  },
+  "flood_activation_counts": {
+    "train": 12,
+    "validation": 6,
+    "test": 10
+  },
+  "fitting_archive_test_labels_all_masked": true,
+  "epochs_reproduced": 10,
+  "initial_and_final_training_loss": [
+    0.7132237023777432,
+    0.29770056737793815
+  ],
+  "validation_selected_epoch": 8,
+  "reproduced_artifacts": {
+    "history.csv": {
+      "original_sha256": "6cd56b3b418bb5d6395be6ee69f982090fe943900e16ba6c78a2ef656a937e83",
+      "rerun_sha256": "6cd56b3b418bb5d6395be6ee69f982090fe943900e16ba6c78a2ef656a937e83",
+      "byte_for_byte_match": true
+    },
+    "checkpoint.pt": {
+      "original_sha256": "a7bf683b5fec515a1c5c83577582829b531f78f318437c3fec55861cb84bd9ff",
+      "rerun_sha256": "a7bf683b5fec515a1c5c83577582829b531f78f318437c3fec55861cb84bd9ff",
+      "byte_for_byte_match": true
+    },
+    "predictions.npz": {
+      "original_sha256": "6fa1d94516004b5af003e3897704f1e2a0791fe472323f19df1c833992337326",
+      "rerun_sha256": "6fa1d94516004b5af003e3897704f1e2a0791fe472323f19df1c833992337326",
+      "byte_for_byte_match": true
+    },
+    "freeze.json": {
+      "original_sha256": "b9116f82188ebe00cbb0c704cf36ab70062286a6165a24d1a0e832e3fd58a600",
+      "rerun_sha256": "b9116f82188ebe00cbb0c704cf36ab70062286a6165a24d1a0e832e3fd58a600",
+      "byte_for_byte_match": true
+    },
+    "receipt.json": {
+      "original_sha256": "3fe21370f5c843e557ec8151af50c3844f0bdaf17497b8051720ba1dbba33ae8",
+      "rerun_sha256": "3fe21370f5c843e557ec8151af50c3844f0bdaf17497b8051720ba1dbba33ae8",
+      "byte_for_byte_match": true
+    }
+  },
+  "scope": "This fresh run verified the paired binary model. The other CNNs were checked against their original epoch histories and fingerprints."
+}

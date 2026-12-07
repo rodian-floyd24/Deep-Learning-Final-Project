@@ -1,0 +1,75 @@
+{
+  "protocol_sha256": "e25d0d10d8848f1b48c19ee0c7381705c80323dc3be9e2def8b8b45d0bc6bbcc",
+  "dataset_sha256": "9bf504a16fa655902269c5033846277eeb0a3f4b2eadf7e50ea344acfb05cfea",
+  "withheld_label_sha256": "c9ab495a0a5626c3074c4e8d69da662662828c19442b314ad3732dccff7f81c6",
+  "issued_baselines_sha256": "25654d0d4fbfe27e5f2692b28e9f8f160716ae3102b024215eb7ebd59b0e8e57",
+  "issued_neural_sha256": "ae2b777eb8c9478c319c2be78ceb41687f646b4d9cbfe4a43d3ec453d811076b",
+  "test_tiles": 126,
+  "test_events": [
+    "Bolivia",
+    "Sri-Lanka",
+    "USA"
+  ],
+  "cnn_threshold": 0.5,
+  "scores": {
+    "otsu": {
+      "equal_event_iou": 0.2615397092765732,
+      "scoreable_events": 3,
+      "valid_pixels": 1896592,
+      "reference_water_pixels": 146490,
+      "tp": 114445,
+      "fp": 507769,
+      "fn": 32045,
+      "tn": 1242333,
+      "iou": 0.17492308092055286,
+      "precision": 0.18393189481432434,
+      "recall": 0.7812478667485835
+    },
+    "logistic": {
+      "equal_event_iou": 0.5697024744748257,
+      "scoreable_events": 3,
+      "valid_pixels": 1896592,
+      "reference_water_pixels": 146490,
+      "tp": 118746,
+      "fp": 88180,
+      "fn": 27744,
+      "tn": 1661922,
+      "iou": 0.5060126986832574,
+      "precision": 0.5738573209746479,
+      "recall": 0.8106082326438665
+    },
+    "spatial_tree": {
+      "equal_event_iou": 0.47883508359400934,
+      "scoreable_events": 3,
+      "valid_pixels": 1896592,
+      "reference_water_pixels": 146490,
+      "tp": 98111,
+      "fp": 69258,
+      "fn": 48379,
+      "tn": 1680844,
+      "iou": 0.4547481320800193,
+      "precision": 0.5861957710209178,
+      "recall": 0.669745375110929
+    },
+    "cnn": {
+      "equal_event_iou": 0.45093584204584863,
+      "scoreable_events": 3,
+      "valid_pixels": 1896592,
+      "reference_water_pixels": 146490,
+      "tp": 96097,
+      "fp": 112351,
+      "fn": 50393,
+      "tn": 1637751,
+      "iou": 0.3712588036671161,
+      "precision": 0.4610118590727664,
+      "recall": 0.6559969963820056
+    }
+  },
+  "strongest_baseline": "logistic",
+  "cnn_minus_strongest_baseline_iou": -0.11876663242897706,
+  "map_example_ids": [
+    "Bolivia_290290",
+    "Sri-Lanka_956740",
+    "USA_778194"
+  ]
+}

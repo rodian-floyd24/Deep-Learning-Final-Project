@@ -1,0 +1,54 @@
+{
+  "otsu": {
+    "equal_event_iou": 0.2615397092765732,
+    "scoreable_events": 3,
+    "valid_pixels": 1896592,
+    "reference_water_pixels": 146490,
+    "tp": 114445,
+    "fp": 507769,
+    "fn": 32045,
+    "tn": 1242333,
+    "iou": 0.17492308092055286,
+    "precision": 0.18393189481432434,
+    "recall": 0.7812478667485835
+  },
+  "logistic": {
+    "equal_event_iou": 0.5697024744748257,
+    "scoreable_events": 3,
+    "valid_pixels": 1896592,
+    "reference_water_pixels": 146490,
+    "tp": 118746,
+    "fp": 88180,
+    "fn": 27744,
+    "tn": 1661922,
+    "iou": 0.5060126986832574,
+    "precision": 0.5738573209746479,
+    "recall": 0.8106082326438665
+  },
+  "spatial_tree": {
+    "equal_event_iou": 0.47883508359400934,
+    "scoreable_events": 3,
+    "valid_pixels": 1896592,
+    "reference_water_pixels": 146490,
+    "tp": 98111,
+    "fp": 69258,
+    "fn": 48379,
+    "tn": 1680844,
+    "iou": 0.4547481320800193,
+    "precision": 0.5861957710209178,
+    "recall": 0.669745375110929
+  },
+  "cnn": {
+    "equal_event_iou": 0.45093584204584863,
+    "scoreable_events": 3,
+    "valid_pixels": 1896592,
+    "reference_water_pixels": 146490,
+    "tp": 96097,
+    "fp": 112351,
+    "fn": 50393,
+    "tn": 1637751,
+    "iou": 0.3712588036671161,
+    "precision": 0.4610118590727664,
+    "recall": 0.6559969963820056
+  }
+}

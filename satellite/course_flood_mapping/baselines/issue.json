@@ -1,0 +1,12 @@
+{
+  "issued_utc": "2026-11-29T23:53:39.056698+00:00",
+  "tiles": 126,
+  "test_events": [
+    "Bolivia",
+    "Sri-Lanka",
+    "USA"
+  ],
+  "test_labels_opened": false,
+  "predictions_sha256": "25654d0d4fbfe27e5f2692b28e9f8f160716ae3102b024215eb7ebd59b0e8e57",
+  "freeze_sha256": "032e25320cc52d343180ba28d924adbbaca8c5b792d5814add9c81a3111f9c7d"
+}

@@ -1,0 +1,26 @@
+{
+  "arm": "spatial_paired",
+  "selected_from": "Prespecified equal-event held-out flood IoU",
+  "validation_choice": "spatial_paired",
+  "flood_iou": 0.6099444487770416,
+  "permanent_water_fpr": 0.21850240632158544,
+  "input_shape": [
+    4,
+    112,
+    112
+  ],
+  "channel_order": [
+    "pre_vv",
+    "pre_vh",
+    "post_vv",
+    "post_vh"
+  ],
+  "input_units": "dB after the common source-grid pooling",
+  "threshold": 0.45,
+  "freeze": "freeze.json",
+  "artifact": "models.joblib",
+  "artifact_sha256": {
+    "freeze.json": "6ffcf02e1da4c233ea615a1ee2db17234ef7acece93ae55a65b23b0afd865fba",
+    "models.joblib": "b228a57be9db78b1bdad3638870d982a297948f833e92f15ecabfd0a1e68e427"
+  }
+}

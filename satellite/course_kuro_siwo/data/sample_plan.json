@@ -1,0 +1,400 @@
+{
+  "frozen_utc": "2026-11-30T00:23:32.613632+00:00",
+  "model_input_uses_outcomes": false,
+  "activation_inventory_sha256": "e7147718c9de0a7ae1ce7b7afe928e7380372a658dd00afd62aaa0a65482e2b2",
+  "config_source": "https://raw.githubusercontent.com/Orion-AI-Lab/KuroSiwo/4347ed173c4e48f5a9d578bb5fe8453706b08e5e/configs/train/data_config.json",
+  "config_sha256": "9d692b3650d3b54b6e7309a009d420342d1c3a44c7a56ca2266fa1cbe74971cc",
+  "description": "Official train/validation/test activation groups, sampled from a pinned public GRD release. The tar folder names alone overlap by activation and must not define the split.",
+  "sample_selection": "Choose TAR windows anchored by metadata-only probes, with up to two separated windows per activation. Use SHA-256 ordering of eligible unique grid IDs per event to cap spatial samples. Only dates, geography, IDs and membership enter selection. Ignore publisher per-tile water/flood fractions.",
+  "events": {
+    "train": [
+      "118",
+      "147",
+      "174",
+      "275",
+      "324",
+      "470",
+      "502",
+      "554",
+      "1111004",
+      "1111005",
+      "1111009",
+      "1111011"
+    ],
+    "validation": [
+      "279",
+      "437",
+      "520",
+      "559",
+      "1111003",
+      "1111008"
+    ],
+    "test": [
+      "205",
+      "277",
+      "321",
+      "411",
+      "445",
+      "561",
+      "562",
+      "1111002",
+      "1111007",
+      "1111013"
+    ]
+  },
+  "official_event_membership": {
+    "train": [
+      "118",
+      "130",
+      "147",
+      "174",
+      "267",
+      "273",
+      "275",
+      "324",
+      "417",
+      "421",
+      "427",
+      "470",
+      "492",
+      "496",
+      "497",
+      "498",
+      "502",
+      "518",
+      "554",
+      "555",
+      "567",
+      "1111004",
+      "1111005",
+      "1111006",
+      "1111009",
+      "1111010",
+      "1111011"
+    ],
+    "validation": [
+      "279",
+      "437",
+      "514",
+      "520",
+      "559",
+      "1111003",
+      "1111008"
+    ],
+    "test": [
+      "205",
+      "277",
+      "321",
+      "411",
+      "445",
+      "561",
+      "562",
+      "1111002",
+      "1111007",
+      "1111013"
+    ]
+  },
+  "event_regions": {
+    "118": "Spain",
+    "147": "Cumbria",
+    "174": "Skopje",
+    "275": "Croatia",
+    "324": "France",
+    "470": "Togo",
+    "502": "Ireland",
+    "554": "Australia",
+    "1111004": "USA",
+    "1111005": "Madagascar",
+    "1111009": "Pakistan",
+    "1111011": "Philippines",
+    "279": "Spain",
+    "437": "France",
+    "520": "Netherlands",
+    "559": "Madagascar",
+    "1111003": "Djibouti",
+    "1111008": "Nicaragua",
+    "205": "SriLanka",
+    "277": "Greece",
+    "321": "Honduras",
+    "411": "France",
+    "445": "Romania",
+    "561": "Malawi",
+    "562": "Australia",
+    "1111002": "Cameroon",
+    "1111007": "Nepal",
+    "1111013": "USA"
+  },
+  "max_tiles_per_event": {
+    "train": 24,
+    "validation": 12,
+    "test": 14
+  },
+  "window_requests": [
+    {
+      "split": "train",
+      "event": "118",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 0,
+      "length": 52784640
+    },
+    {
+      "split": "train",
+      "event": "147",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 1736056320,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "147",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 4517515264,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "174",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 4974114304,
+      "length": 52784640
+    },
+    {
+      "split": "train",
+      "event": "275",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 7193473024,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "275",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 9048991744,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "324",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 7193531392,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "324",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 7655591936,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "470",
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 0,
+      "length": 52784640
+    },
+    {
+      "split": "train",
+      "event": "502",
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 1736061952,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "502",
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 2434618880,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "554",
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 6747808768,
+      "length": 52784640
+    },
+    {
+      "split": "train",
+      "event": "1111004",
+      "shard": "train_GRD/shard-00000.tar",
+      "offset": 5447143424,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "1111004",
+      "shard": "train_GRD/shard-00001.tar",
+      "offset": 0,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "1111005",
+      "shard": "train_GRD/shard-00001.tar",
+      "offset": 1728806400,
+      "length": 52784640
+    },
+    {
+      "split": "train",
+      "event": "1111009",
+      "shard": "train_GRD/shard-00001.tar",
+      "offset": 9049092096,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "1111009",
+      "shard": "train_GRD/shard-00002.tar",
+      "offset": 9049029120,
+      "length": 30942720
+    },
+    {
+      "split": "train",
+      "event": "1111011",
+      "shard": "train_GRD/shard-00003.tar",
+      "offset": 1728797696,
+      "length": 52784640
+    },
+    {
+      "split": "validation",
+      "event": "279",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 1739706368,
+      "length": 20021760
+    },
+    {
+      "split": "validation",
+      "event": "279",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 5450788864,
+      "length": 20021760
+    },
+    {
+      "split": "validation",
+      "event": "437",
+      "shard": "test_GRD/shard-00002.tar",
+      "offset": 8119404544,
+      "length": 30942720
+    },
+    {
+      "split": "validation",
+      "event": "520",
+      "shard": "test_GRD/shard-00003.tar",
+      "offset": 6534972416,
+      "length": 30942720
+    },
+    {
+      "split": "validation",
+      "event": "559",
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1297655296,
+      "length": 30942720
+    },
+    {
+      "split": "validation",
+      "event": "1111003",
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1819759104,
+      "length": 30942720
+    },
+    {
+      "split": "validation",
+      "event": "1111008",
+      "shard": "test_GRD/shard-00006.tar",
+      "offset": 424467968,
+      "length": 30942720
+    },
+    {
+      "split": "test",
+      "event": "205",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 5211211776,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "277",
+      "shard": "test_GRD/shard-00000.tar",
+      "offset": 10852992512,
+      "length": 21841920
+    },
+    {
+      "split": "test",
+      "event": "277",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 0,
+      "length": 21841920
+    },
+    {
+      "split": "test",
+      "event": "321",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 6317313536,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "411",
+      "shard": "test_GRD/shard-00001.tar",
+      "offset": 7885408768,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "445",
+      "shard": "test_GRD/shard-00002.tar",
+      "offset": 8582070784,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "561",
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1403775488,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "562",
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1514743296,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "1111002",
+      "shard": "test_GRD/shard-00004.tar",
+      "offset": 1791256576,
+      "length": 34583040
+    },
+    {
+      "split": "test",
+      "event": "1111007",
+      "shard": "test_GRD/shard-00005.tar",
+      "offset": 5450160128,
+      "length": 21841920
+    },
+    {
+      "split": "test",
+      "event": "1111007",
+      "shard": "train_GRD/shard-00001.tar",
+      "offset": 7196581888,
+      "length": 21841920
+    },
+    {
+      "split": "test",
+      "event": "1111013",
+      "shard": "test_GRD/shard-00009.tar",
+      "offset": 9052093440,
+      "length": 21841920
+    },
+    {
+      "split": "test",
+      "event": "1111013",
+      "shard": "train_GRD/shard-00004.tar",
+      "offset": 3081625088,
+      "length": 21841920
+    }
+  ]
+}

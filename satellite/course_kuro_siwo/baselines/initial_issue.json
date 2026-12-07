@@ -1,0 +1,20 @@
+{
+  "issued_utc": "2026-11-30T00:40:25.077742+00:00",
+  "tiles": 140,
+  "test_events": [
+    "1111002",
+    "1111007",
+    "1111013",
+    "205",
+    "277",
+    "321",
+    "411",
+    "445",
+    "561",
+    "562"
+  ],
+  "test_labels_opened": false,
+  "unsupported_score_value": 0.0,
+  "predictions_sha256": "e71cbb4c0abdd1e927ac31f887348e31d83750e15deaed7d66c935401ee471c4",
+  "freeze_sha256": "3a36313629ef6ad7e1f65eab146b723b97e71c25c94bf34be46a13b2df70cb4b"
+}

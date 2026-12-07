@@ -1,0 +1,11 @@
+{
+  "arm": "paired",
+  "freeze_sha256": "b9116f82188ebe00cbb0c704cf36ab70062286a6165a24d1a0e832e3fd58a600",
+  "predictions_sha256": "6fa1d94516004b5af003e3897704f1e2a0791fe472323f19df1c833992337326",
+  "data_sha256": "0f1b590a21a00d7792898d0f6e68f04ddf29897d571c72e09e45951333f50702",
+  "test_labels_read": false,
+  "best_epoch": 8,
+  "epochs_run": 10,
+  "validation_tiles": 66,
+  "test_tiles": 140
+}

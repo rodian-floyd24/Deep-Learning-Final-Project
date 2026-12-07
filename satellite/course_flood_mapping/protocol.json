@@ -1,0 +1,18 @@
+{
+  "dataset": "Official Sen1Floods11 v1.1, hand-labeled Sentinel-1 VV/VH and LabelHand pairs",
+  "question": "Do learned convolutional features improve surface-water mapping on flood events absent from training compared with thresholding and strong conventional pixel models?",
+  "target": "Water visible in the selected radar scene, including permanent water; labels are 1 water, 0 non-water, -1 ignored",
+  "event_splits": {
+    "train": ["India", "Paraguay", "Mekong", "Pakistan", "Somalia", "Nigeria"],
+    "validation": ["Ghana", "Spain"],
+    "test": ["USA", "Bolivia", "Sri-Lanka"]
+  },
+  "split_rationale": "Selected on event identities and tile availability. Include Bolivia, the dataset authors' separate geographic test, USA for the study's application context, and Sri Lanka as a third distinct test geography. Keep two separate events for development choices. Every chip is assigned by its entire event.",
+  "tile_counts_expected": {"train": 237, "validation": 83, "test": 126},
+  "input": "Two channels in VV/VH order and dB backscatter. All models receive the same 128-by-128 working grid derived from the official 512-by-512 chips.",
+  "comparisons": ["Unsupervised per-tile VH Otsu", "Raw-pixel VV/VH logistic regression", "Gradient-boosted tree with fixed neighborhood statistics", "Compact fully convolutional encoder-decoder"],
+  "primary_metric": "Equal-event mean water IoU. For each held-out event, pool TP, FP and FN over valid pixels, compute TP/(TP+FP+FN), then average events equally.",
+  "secondary_metrics": ["Pooled pixel IoU", "Per-event IoU", "Precision", "Recall"],
+  "selection": "Train on training events only and choose supervised thresholds and CNN checkpoint with validation events. Freeze model artifacts before the common test scoring. Interpret the ranking and the per-event differences without treating individual pixels as independent replicates.",
+  "scope": "Image segmentation after a radar scene is available. This experiment has no claim-dollar response and does not establish imaging availability at claim intake."
+}

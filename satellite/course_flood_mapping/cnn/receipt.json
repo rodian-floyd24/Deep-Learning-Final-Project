@@ -1,0 +1,10 @@
+{
+  "data_sha256": "9bf504a16fa655902269c5033846277eeb0a3f4b2eadf7e50ea344acfb05cfea",
+  "freeze_sha256": "bfd87defb582a1b772721b23df42d6efaa1ab154eb2af9a0398c9000c1a439d0",
+  "predictions_sha256": "ae2b777eb8c9478c319c2be78ceb41687f646b4d9cbfe4a43d3ec453d811076b",
+  "validation_tiles": 83,
+  "test_tiles": 126,
+  "test_labels_read": false,
+  "best_epoch": 8,
+  "epochs_run": 8
+}

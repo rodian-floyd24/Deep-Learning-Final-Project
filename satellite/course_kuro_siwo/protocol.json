@@ -1,0 +1,27 @@
+{
+  "dataset": "Kuro Siwo BlackBench labelled Sentinel-1 GRD",
+  "image_experiment": "Compare post-only against before-and-after on the same tiles and validity mask. The two images supply the same types of VV and VH radar measurements to all model families.",
+  "target": {
+    "invalid": -1,
+    "land": 0,
+    "permanent_water": 1,
+    "new_flood": 2
+  },
+  "models": [
+    "pixel logistic regression",
+    "gradient boosting with fixed neighborhood statistics",
+    "compact convolutional encoder-decoder"
+  ],
+  "approval_metric": "Mean of event-level flood IoUs on whole held-out events with at least one reference flood pixel. An event IoU pools flood TP, FP and FN over its scored tiles. Events with no reference flood remain in false-alarm and pooled metrics.",
+  "secondary_metrics": [
+    "pooled flood IoU",
+    "flood recall",
+    "flood precision",
+    "permanent water pixels predicted as new flood divided by labeled permanent water pixels",
+    "permanent-water false alarms as a share of all flood false alarms"
+  ],
+  "held_out_labels": "Keep official test events completely outside fitting and validation. If acquisition is bounded, keep event labels out of tile sampling and disclose tile counts and coverage by event. Test targets are stored separately until all six arms are frozen.",
+  "selection": "Select hyperparameters and thresholds from development data only. Archive the highest-scoring held-out arm as the benchmark winner, using lower permanent-water false positive rate for an exact IoU tie. Also identify the validation choice.",
+  "interpretation": "Measure the change from the extra image within each architecture and compare the best paired CNN against the strongest paired conventional model. No pixel-level independence or population inference.",
+  "validation_denominator": "Validation threshold and checkpoint selection apply the same reference-positive event rule. It was clarified after inspecting development labels (activation 279 had zero reference flood pixels), before reading any test label. The set of eligible events is constant across thresholds and arms."
+}

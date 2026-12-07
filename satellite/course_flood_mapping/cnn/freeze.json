@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "name": "small U-Net radar water segmenter",
+  "bands": [
+    "VV",
+    "VH"
+  ],
+  "radar_units": "dB",
+  "tile_shape": [
+    128,
+    128
+  ],
+  "center_db": [
+    -10.46954476159197,
+    -17.547174402144833
+  ],
+  "scale_db": [
+    4.0538185189063505,
+    4.6519886017287435
+  ],
+  "standardized_clip": [
+    -6,
+    6
+  ],
+  "base_channels": 8,
+  "seed": 2026,
+  "spatial_patch_fold": 2,
+  "thresholds": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "patience": 4,
+  "epochs_max": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "65% masked BCE and 35% soft Dice loss",
+  "early_stopping": "validation event-macro water IoU, with selected threshold per epoch; exact epoch ties keep earliest",
+  "training_augmentation": "left/right and up/down flips",
+  "batch_size": 12,
+  "torch_version": "2.2.2",
+  "threads": 2,
+  "data_sha256": "9bf504a16fa655902269c5033846277eeb0a3f4b2eadf7e50ea344acfb05cfea",
+  "train_events": [
+    "India",
+    "Mekong",
+    "Nigeria",
+    "Pakistan",
+    "Paraguay",
+    "Somalia"
+  ],
+  "validation_events": [
+    "Ghana",
+    "Spain"
+  ],
+  "withheld_events": [
+    "Bolivia",
+    "Sri-Lanka",
+    "USA"
+  ],
+  "epoch": 8,
+  "threshold": 0.5,
+  "validation_event_macro_water_iou": 0.6079162833151301,
+  "validation_event_water_iou": {
+    "Ghana": 0.5591281531946235,
+    "Spain": 0.6567044134356369
+  },
+  "parameters": 30308,
+  "training_script_sha256": "c1813218639a4682115143e5d41914d4a7e4ad5e131619b3a8fc4b194123231f",
+  "validation_only_selection": true,
+  "test_labels_read": false,
+  "checkpoint_sha256": "954a548cd9f6f9ac83f6dfb406198e1618e22e804ea99731d71d22efdd7f27c8",
+  "history_sha256": "538aaac7426916523e202a3e287c944e5b10b3c4292ce325ed728b73df153441"
+}

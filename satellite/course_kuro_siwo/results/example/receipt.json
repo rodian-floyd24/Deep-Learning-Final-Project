@@ -1,0 +1,26 @@
+{
+  "source": {
+    "event": "205",
+    "grid_id": "822d6206-e9f2-53e7-b9df-2db1dc8b2d78",
+    "event_date": "2017-05-24",
+    "aoi": "4",
+    "before_product": "sec1",
+    "before_date": "2017-01-24",
+    "after_date": "2017-05-30",
+    "geom_3857": "POLYGON ((8938655 749215, 8938655 751455, 8940895 751455, 8940895 749215, 8938655 749215))",
+    "prefix": "002878",
+    "start": 5235473408,
+    "shard": "test_GRD/shard-00000.tar",
+    "split": "test"
+  },
+  "selected_arm": "spatial_paired",
+  "crs": "EPSG:3857",
+  "native_bounds": [
+    8938655.0,
+    749215.0,
+    8940895.0,
+    751455.0
+  ],
+  "matches_frozen_model": true,
+  "choice": "Median nonzero reference flood share across scored tiles. Selection independent of the predictions."
+}
